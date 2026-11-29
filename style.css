@@ -891,3 +891,13 @@ body[data-vue="codebarre"] .outils, body[data-vue="codebarre"] .filtres { displa
 .codebarre-interpretes { color: var(--texte-2); font-style: italic; }
 .codebarre-sans-code ul { margin: 0; padding: 0; list-style: none; font-size: 14px; line-height: 1.4; }
 .codebarre-sans-code li { margin: 0 0 8px; }
+
+/* Rattachement à MusicBrainz depuis la fiche : une case par CD (16 px : pas de zoom de Safari sur iPhone) */
+.rattachement { margin-top: 10px; }
+.rattachement-saisie { margin-top: 8px; }
+.rattachement-cd { display: flex; align-items: center; gap: 8px; margin: 6px 0; }
+.rattachement-cd span { flex: 0 0 auto; min-width: 3.2em; color: var(--texte-2); font-size: 13px; }
+.rattachement-cd input {
+  flex: 1; min-width: 0; font: inherit; font-size: 16px; padding: 6px 8px;
+  background: var(--surface-2); color: var(--texte); border: 1px solid var(--bordure); border-radius: var(--rayon);
+}

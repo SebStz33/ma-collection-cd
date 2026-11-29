@@ -2771,6 +2771,7 @@ function ouvrirFiche(edition, { position = null } = {}) {
         disquesMB(edition).filter(([, d]) => d.release).map(([cd, d], i) => [i ? " · " : "",
           creer("a", { href: "https://musicbrainz.org/release/" + d.release, target: "_blank", rel: "noopener", texte: "CD " + cd + " ↗" })])) : null
     ),
+    blocRattachement(edition),
     blocSources(edition),
     jeton() && aDeuxSourcesDePhotos(edition) ? creer("p", { classe: "boutons-fiche" }, interrupteurPhoto(edition)) : null,
     creer("p", { classe: "fin-fiche" },
@@ -3213,7 +3214,13 @@ function compositeursDesDisques(plages, disques, edition) {
     const compositeurs = new Set(reelles.map((r) => r.compositeurs.join(", ")));
     const [seul] = compositeurs;
     if (compositeurs.size === 1 && seul && !seul.includes(", ")) noms.set(disque, seul);
-    else if (compositeurs.size > 1 && !compositeurs.has("")) melanges.set(disque, reelles);
+    else if (compositeurs.size > 1) {
+      // Des plages sans compositeur connu (aucune œuvre sur MusicBrainz) : le CD reçoit quand même un nom
+      // si les plages connues font au moins la moitié de sa durée.
+      const total = reelles.reduce((n, r) => n + r.poids, 0);
+      const connu = reelles.filter((r) => r.compositeurs.length).reduce((n, r) => n + r.poids, 0);
+      if (!compositeurs.has("") || connu * 2 >= total) melanges.set(disque, reelles);
+    }
   }
   const compte = new Map();
   for (const nom of noms.values()) compte.set(nom, (compte.get(nom) || 0) + 1);
@@ -4357,6 +4364,121 @@ async function enregistrerCommentaire(sorte, cle, texte, description) {
       throw new Error("GitHub a refusé l'enregistrement (code " + reponse.status + ").");
     }
   }
+}
+
+// ---------------------------------------------------------------------------
+// Rattachement manuel à MusicBrainz depuis la fiche : data/musicbrainz_manuel.json, écrit sur GitHub
+// comme les commentaires (jeton GitHub de l'appareil). La synchro suivante lit ces parutions MusicBrainz.
+//   { "<n° Discogs>": { "<n° du CD>": "<lien de parution MusicBrainz>[#n] ou ID de disque" } }
+// ---------------------------------------------------------------------------
+
+const FICHIER_MANUEL = "data/musicbrainz_manuel.json";
+// Lien ou identifiant de parution MusicBrainz (suivi de « #2 » pour son 2e CD), ou ID de disque (28 caractères).
+const RE_REFERENCE_MB = /^(?:(?:https?:\/\/)?(?:[a-z]+\.)?musicbrainz\.org\/release\/)?[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}(?:[/?][^#\s]*)?(?:\s*#\s*\d+)?$|^[A-Za-z0-9._-]{27}-$/i;
+
+async function lireManuelSurGithub() {
+  const reponse = await appelerGithub("/repos/" + DEPOT_GITHUB + "/contents/" + FICHIER_MANUEL + "?ref=main");
+  if (reponse.status === 404) return { donnees: {}, sha: null };
+  if (!reponse.ok) throw new Error("GitHub n'a pas donné les rattachements (code " + reponse.status + ").");
+  const corps = await reponse.json();
+  return { donnees: JSON.parse(base64EnTexte(corps.content)), sha: corps.sha };
+}
+
+/** Écrit les rattachements d'une édition ({ "1": lien… } ; vide : retirés). Relu juste avant, un nouvel essai si conflit. */
+async function enregistrerRattachement(edition, choix) {
+  for (let essai = 1; essai <= 2; essai++) {
+    const { donnees, sha } = await lireManuelSurGithub();
+    const cle = String(edition.release_id);
+    if (Object.keys(choix).length) donnees[cle] = choix;
+    else delete donnees[cle];
+    // Un objet JavaScript range toujours les clés numériques en premier : on écrit le texte à la main
+    // pour garder « _explication » en tête, puis les éditions.
+    const cles = [...Object.keys(donnees).filter((c) => !/^\d+$/.test(c)), ...Object.keys(donnees).filter((c) => /^\d+$/.test(c))];
+    const contenu = "{\n" + cles.map((c) => "  " + JSON.stringify(c) + ": "
+      + JSON.stringify(donnees[c], null, 2).replace(/\n/g, "\n  ")).join(",\n") + "\n}\n";
+    const reponse = await appelerGithub("/repos/" + DEPOT_GITHUB + "/contents/" + FICHIER_MANUEL, {
+      method: "PUT",
+      body: JSON.stringify({
+        message: (Object.keys(choix).length ? "Rattachement MusicBrainz : " : "Rattachement MusicBrainz retiré : ") + edition.titre,
+        content: texteEnBase64(contenu), branch: "main", ...(sha ? { sha } : {}),
+      }),
+    });
+    if (reponse.ok) return;
+    if (!(reponse.status === 409 || reponse.status === 422) || essai === 2) {
+      throw new Error("GitHub a refusé l'enregistrement (code " + reponse.status + ").");
+    }
+  }
+}
+
+/**
+ * Bas de la fiche, avec un jeton GitHub : « 🔗 Rattacher à MusicBrainz ». Une case par CD (un seul pour un disque simple),
+ * pré-remplie avec le rattachement déjà enregistré ; une case vide retire le rattachement de ce CD.
+ */
+function blocRattachement(edition) {
+  if (!jetonGithub()) return null;
+  const bloc = creer("div", { classe: "rattachement" });
+  const montrer = (confirmation = "") => {
+    // replaceChildren écrirait « null » en toutes lettres : on ne lui passe que de vrais éléments.
+    bloc.replaceChildren(...[
+      creer("button", { type: "button", classe: "bouton-texte lien-fiche", texte: "🔗 Rattacher à MusicBrainz", surclic: saisir }),
+      confirmation ? creer("p", { classe: "message-edition", texte: confirmation }) : null].filter(Boolean));
+  };
+  const saisir = async () => {
+    bloc.replaceChildren(creer("p", { classe: "message-edition", texte: "Lecture des rattachements sur GitHub…" }));
+    let actuels;
+    try {
+      actuels = (await lireManuelSurGithub()).donnees[String(edition.release_id)] || {};
+    } catch (erreur) {
+      montrer(erreur.message);
+      return;
+    }
+    const nombre = Math.max(nombreDeDisques(edition), ...Object.keys(actuels).map(Number).filter(Boolean));
+    const cases = Array.from({ length: nombre }, (_, i) => {
+      const champ = creer("input", { type: "text", autocomplete: "off", value: actuels[String(i + 1)] || "",
+        placeholder: "Lien de la parution MusicBrainz (vide : aucun)", "aria-label": "CD " + (i + 1) });
+      return [String(i + 1), champ];
+    });
+    const message = creer("p", { classe: "message-edition", "aria-live": "polite" });
+    const valider = creer("button", { type: "submit", classe: "bouton bouton-principal", texte: "Enregistrer" });
+    const formulaire = creer("form", { classe: "rattachement-saisie" },
+      creer("p", { classe: "discret", texte: "Collez le lien de la version MusicBrainz voulue (si elle compte plusieurs CD, ajoutez « #2 » pour son 2e CD…). "
+        + "Pour le rattachement des œuvres, les disques sur Discogs et MusicBrainz doivent avoir les mêmes plages, dans le même ordre." }),
+      cases.map(([cd, champ]) => creer("label", { classe: "rattachement-cd" },
+        nombre > 1 ? creer("span", { texte: "CD " + cd }) : null, champ)),
+      creer("div", { classe: "boutons" },
+        creer("button", { type: "button", classe: "bouton", texte: "Annuler", surclic: () => montrer() }), valider),
+      message);
+    formulaire.addEventListener("submit", async (evenement) => {
+      evenement.preventDefault();
+      const choix = {};
+      for (const [cd, champ] of cases) {
+        const valeur = champ.value.trim();
+        if (!valeur) continue;
+        if (!RE_REFERENCE_MB.test(valeur)) {
+          message.textContent = (nombre > 1 ? "CD " + cd + " : " : "") + "ce n'est pas un lien de parution MusicBrainz.";
+          champ.focus();
+          return;
+        }
+        choix[cd] = valeur;
+      }
+      valider.disabled = true;
+      message.textContent = "Enregistrement sur GitHub…";
+      try {
+        await enregistrerRattachement(edition, choix);
+      } catch (erreur) {
+        message.textContent = erreur.message;
+        valider.disabled = false;
+        return;
+      }
+      montrer((Object.keys(choix).length ? "Rattachement enregistré" : "Rattachement retiré")
+        + " : pris en compte à la prochaine synchro (dimanche). Pour l'avoir tout de suite : Run workflow, avec "
+        + edition.release_id + " dans « Éditions à relire ».");
+    });
+    bloc.replaceChildren(formulaire);
+    cases[0][1].focus();
+  };
+  montrer();
+  return bloc;
 }
 
 /**
