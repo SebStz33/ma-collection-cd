@@ -97,7 +97,10 @@ def appeler(chemin, parametres, base=ADRESSE_API):
     if parametres:
         adresse += "?" + urllib.parse.urlencode(parametres)
     requete = urllib.request.Request(adresse, headers={"User-Agent": NOM_APPLICATION})
-    for tentative in range(1, 4):
+    # Erreur passagère du serveur (500, 502, 503, 504) ou réseau coupé : on patiente puis on réessaie,
+    # de plus en plus longtemps (5, 15, 30, 60 s), avant d'abandonner ce disque.
+    attentes = (5, 15, 30, 60)
+    for tentative in range(len(attentes) + 1):
         attente = PAUSE_ENTRE_REQUETES - (time.time() - _derniere_requete)
         if attente > 0:
             time.sleep(attente)
@@ -108,10 +111,12 @@ def appeler(chemin, parametres, base=ADRESSE_API):
         except urllib.error.HTTPError as erreur:
             if erreur.code == 404:
                 return None
-            if erreur.code == 503 and tentative < 3:  # trop de requêtes : on patiente
-                time.sleep(5 * tentative)
-                continue
-            raise
+            if erreur.code not in (500, 502, 503, 504) or tentative == len(attentes):
+                raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if tentative == len(attentes):
+                raise
+        time.sleep(attentes[tentative])
     return None
 
 
@@ -769,9 +774,13 @@ def lire_disques_manuels(plages, manuel):
             annees.extend(annees_mb)
     a_associer = plages_a_associer(plages)
     resultat_oeuvres, resultat_durees = associer_par_position(plages, oeuvres, durees, positions)
+    # Disque simple : ses positions (« 1 », « 2 »…) n'ont pas de n° de CD ; elles comptent pour le CD 1.
+    sans_cd = all((lire_position(p.get("position")) or (None,))[0] is None for p in a_associer)
+    def cd_de(plage):
+        lue = lire_position(plage.get("position"))
+        return 1 if lue and lue[0] is None and sans_cd else (lue or (None,))[0]
     for cd, detail in details.items():
-        rangs = [i for i, p in enumerate(a_associer)
-                 if (lire_position(p.get("position")) or (None,))[0] == (int(cd) if cd.isdigit() else None)]
+        rangs = [i for i, p in enumerate(a_associer) if cd_de(p) == (int(cd) if cd.isdigit() else None)]
         detail["plages_discogs"] = len(rangs)
         detail["reliees"] = sum(1 for i in rangs if resultat_oeuvres and resultat_oeuvres[i]) if resultat_oeuvres else 0
     return resultat_oeuvres, resultat_durees, ([min(annees), max(annees)] if annees else None), details

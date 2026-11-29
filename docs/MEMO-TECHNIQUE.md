@@ -1,6 +1,6 @@
 # Mémo technique : ma collection de CD
 
-> À jour au 28/11/2026 (Service Worker v105, lot « compositeurs de coffret et rattachement depuis la fiche »).
+> À jour au 29/11/2026 (Service Worker v106, lot « ratio des compositeurs et divers »).
 > Si ces numéros ne correspondent plus au code, le mémo est en retard : le mettre à jour dans la même PR.
 
 Ce mémo explique le fonctionnement de l'outil et les gestes à faire. Il ne décrit pas l'utilisation
@@ -275,7 +275,7 @@ Dossier : `~/Code/ma-collection-cd`. Python 3.9.
 
 | Symptôme | Cause probable | Que faire |
 |---|---|---|
-| Synchro en rouge dans Actions, « HTTP Error 500 » de MusicBrainz | Le serveur MusicBrainz a eu un raté (le script ne réessaie que sur 503) | Relancer la synchro un peu plus tard. Si ça se répète, demander à Claude de réessayer aussi sur 500 dans `musicbrainz.appeler` |
+| « Disque … ignoré pour MusicBrainz (HTTP Error 500/503) » dans le journal | MusicBrainz est resté indisponible malgré 4 nouveaux essais (après 5, 15, 30 et 60 s) | Relancer la synchro plus tard, avec le n° dans « Éditions à relire » |
 | « Fiche … ignorée (erreur …) » dans le journal de synchro | Une fiche Discogs n'a pas répondu | Rien de grave : elle sera relue la prochaine fois, ou avec « Éditions à relire » |
 | Synchro en rouge, erreur 401 de Discogs | Jeton `DISCOGS_TOKEN` révoqué ou changé | Générer un nouveau jeton Discogs, mettre à jour le secret (partie 2) et le `.env` du Mac |
 | Page : « Discogs refuse le jeton (code 401/403) » | Jeton Discogs de l'appareil périmé | Recoller un jeton valide (⚙︎ Jeton Discogs) |
