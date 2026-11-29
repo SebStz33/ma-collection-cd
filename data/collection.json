@@ -1,6 +1,6 @@
 {
   "utilisateur": "SebSteinmetz",
-  "genere_le": "2026-11-29T00:07:57+00:00",
+  "genere_le": "2026-11-29T00:16:03+00:00",
   "nb_disques": 572,
   "champs_perso": [
     "Photo principale",
@@ -123168,7 +123168,7 @@
         "Orchestre De Paris",
         "Daniel Barenboim"
       ],
-      "annee": null,
+      "annee": 2002,
       "labels": [
         {
           "nom": "EMI Classics",
@@ -123247,7 +123247,29 @@
               "duree": "8:03",
               "type": "plage",
               "artistes": [],
-              "credits": []
+              "credits": [],
+              "oeuvre": {
+                "id": "82ad69d4-d6d1-3c7f-9f32-61f0ae9fbaec",
+                "titre": "Requiem, op. 48: I. Introït et Kyrie",
+                "compositeur": "Gabriel Fauré",
+                "parente": {
+                  "id": "5cb34cb0-60c7-47e7-ad52-0df5681fd196",
+                  "titre": "Requiem, op. 48"
+                },
+                "artistes": [
+                  "Sheila Armstrong",
+                  "Edinburgh Festival Chorus",
+                  "Dietrich Fischer‐Dieskau",
+                  "Orchestre de Paris",
+                  "Daniel Barenboim"
+                ],
+                "roles": {
+                  "Daniel Barenboim": "conductor",
+                  "Sheila Armstrong": "soprano vocals",
+                  "Edinburgh Festival Chorus": "choir vocals",
+                  "Dietrich Fischer‐Dieskau": "baritone vocals"
+                }
+              }
             },
             {
               "position": "2",
@@ -123255,7 +123277,29 @@
               "duree": "9:59",
               "type": "plage",
               "artistes": [],
-              "credits": []
+              "credits": [],
+              "oeuvre": {
+                "id": "3099610b-1c18-3ee8-9649-246a561c94a4",
+                "titre": "Requiem, op. 48: II. Offertoire",
+                "compositeur": "Gabriel Fauré",
+                "parente": {
+                  "id": "5cb34cb0-60c7-47e7-ad52-0df5681fd196",
+                  "titre": "Requiem, op. 48"
+                },
+                "artistes": [
+                  "Sheila Armstrong",
+                  "Edinburgh Festival Chorus",
+                  "Dietrich Fischer‐Dieskau",
+                  "Orchestre de Paris",
+                  "Daniel Barenboim"
+                ],
+                "roles": {
+                  "Daniel Barenboim": "conductor",
+                  "Sheila Armstrong": "soprano vocals",
+                  "Edinburgh Festival Chorus": "choir vocals",
+                  "Dietrich Fischer‐Dieskau": "baritone vocals"
+                }
+              }
             },
             {
               "position": "3",
@@ -123263,7 +123307,29 @@
               "duree": "2:42",
               "type": "plage",
               "artistes": [],
-              "credits": []
+              "credits": [],
+              "oeuvre": {
+                "id": "97d4839c-3b4c-3fd2-89e0-50f2f3f45822",
+                "titre": "Requiem, op. 48: III. Sanctus",
+                "compositeur": "Gabriel Fauré",
+                "parente": {
+                  "id": "5cb34cb0-60c7-47e7-ad52-0df5681fd196",
+                  "titre": "Requiem, op. 48"
+                },
+                "artistes": [
+                  "Sheila Armstrong",
+                  "Edinburgh Festival Chorus",
+                  "Dietrich Fischer‐Dieskau",
+                  "Orchestre de Paris",
+                  "Daniel Barenboim"
+                ],
+                "roles": {
+                  "Daniel Barenboim": "conductor",
+                  "Sheila Armstrong": "soprano vocals",
+                  "Edinburgh Festival Chorus": "choir vocals",
+                  "Dietrich Fischer‐Dieskau": "baritone vocals"
+                }
+              }
             },
             {
               "position": "4",
@@ -123271,7 +123337,29 @@
               "duree": "3:31",
               "type": "plage",
               "artistes": [],
-              "credits": []
+              "credits": [],
+              "oeuvre": {
+                "id": "d0c70942-2cd0-33bc-b2ae-726b19b118f9",
+                "titre": "Requiem, op. 48: IV. Pie Jesu",
+                "compositeur": "Gabriel Fauré",
+                "parente": {
+                  "id": "5cb34cb0-60c7-47e7-ad52-0df5681fd196",
+                  "titre": "Requiem, op. 48"
+                },
+                "artistes": [
+                  "Sheila Armstrong",
+                  "Edinburgh Festival Chorus",
+                  "Dietrich Fischer‐Dieskau",
+                  "Orchestre de Paris",
+                  "Daniel Barenboim"
+                ],
+                "roles": {
+                  "Daniel Barenboim": "conductor",
+                  "Sheila Armstrong": "soprano vocals",
+                  "Edinburgh Festival Chorus": "choir vocals",
+                  "Dietrich Fischer‐Dieskau": "baritone vocals"
+                }
+              }
             },
             {
               "position": "5",
@@ -123279,7 +123367,29 @@
               "duree": "6:08",
               "type": "plage",
               "artistes": [],
-              "credits": []
+              "credits": [],
+              "oeuvre": {
+                "id": "2b467e89-0a1b-34a2-a141-0e557e95c4fd",
+                "titre": "Requiem, op. 48: V. Agnus Dei et Lux Aeterna",
+                "compositeur": "Gabriel Fauré",
+                "parente": {
+                  "id": "5cb34cb0-60c7-47e7-ad52-0df5681fd196",
+                  "titre": "Requiem, op. 48"
+                },
+                "artistes": [
+                  "Sheila Armstrong",
+                  "Edinburgh Festival Chorus",
+                  "Dietrich Fischer‐Dieskau",
+                  "Orchestre de Paris",
+                  "Daniel Barenboim"
+                ],
+                "roles": {
+                  "Daniel Barenboim": "conductor",
+                  "Sheila Armstrong": "soprano vocals",
+                  "Edinburgh Festival Chorus": "choir vocals",
+                  "Dietrich Fischer‐Dieskau": "baritone vocals"
+                }
+              }
             },
             {
               "position": "6",
@@ -123287,7 +123397,29 @@
               "duree": "5:12",
               "type": "plage",
               "artistes": [],
-              "credits": []
+              "credits": [],
+              "oeuvre": {
+                "id": "97ec2563-e23b-37dc-b950-eaa4eb4b12cb",
+                "titre": "Requiem, op. 48: VI. Libera me",
+                "compositeur": "Gabriel Fauré",
+                "parente": {
+                  "id": "5cb34cb0-60c7-47e7-ad52-0df5681fd196",
+                  "titre": "Requiem, op. 48"
+                },
+                "artistes": [
+                  "Sheila Armstrong",
+                  "Edinburgh Festival Chorus",
+                  "Dietrich Fischer‐Dieskau",
+                  "Orchestre de Paris",
+                  "Daniel Barenboim"
+                ],
+                "roles": {
+                  "Daniel Barenboim": "conductor",
+                  "Sheila Armstrong": "soprano vocals",
+                  "Edinburgh Festival Chorus": "choir vocals",
+                  "Dietrich Fischer‐Dieskau": "baritone vocals"
+                }
+              }
             },
             {
               "position": "7",
@@ -123295,7 +123427,29 @@
               "duree": "3:19",
               "type": "plage",
               "artistes": [],
-              "credits": []
+              "credits": [],
+              "oeuvre": {
+                "id": "da60277e-400a-3d26-8c70-c2e6ea756b1f",
+                "titre": "Requiem, op. 48: VII. In Paradisum",
+                "compositeur": "Gabriel Fauré",
+                "parente": {
+                  "id": "5cb34cb0-60c7-47e7-ad52-0df5681fd196",
+                  "titre": "Requiem, op. 48"
+                },
+                "artistes": [
+                  "Sheila Armstrong",
+                  "Edinburgh Festival Chorus",
+                  "Dietrich Fischer‐Dieskau",
+                  "Orchestre de Paris",
+                  "Daniel Barenboim"
+                ],
+                "roles": {
+                  "Daniel Barenboim": "conductor",
+                  "Sheila Armstrong": "soprano vocals",
+                  "Edinburgh Festival Chorus": "choir vocals",
+                  "Dietrich Fischer‐Dieskau": "baritone vocals"
+                }
+              }
             }
           ]
         },
@@ -123305,10 +123459,37 @@
           "duree": "6:18",
           "type": "plage",
           "artistes": [],
-          "credits": []
+          "credits": [],
+          "oeuvre": {
+            "id": "fd26fa0f-9a57-3ab3-9c3d-35b3fb057432",
+            "titre": "Pavane in F-sharp minor, op. 50",
+            "compositeur": "Gabriel Fauré",
+            "parente": null,
+            "artistes": [
+              "Edinburgh Festival Chorus",
+              "Orchestre de Paris",
+              "Daniel Barenboim"
+            ],
+            "roles": {
+              "Daniel Barenboim": "conductor",
+              "Edinburgh Festival Chorus": "choir vocals"
+            }
+          }
         }
       ],
       "images": [
+        {
+          "type": "musicbrainz",
+          "url": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/12379375794-500.jpg",
+          "original": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/12379375794.png",
+          "miniature": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/12379375794-250.jpg"
+        },
+        {
+          "type": "musicbrainz",
+          "url": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/7938682813-500.jpg",
+          "original": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/7938682813.png",
+          "miniature": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/7938682813-250.jpg"
+        },
         {
           "type": "primary",
           "url": "https://i.discogs.com/j7EDZSA44oa0UWbp02m0tecF42EW3FVf1-iizHcr_5Y/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0Mjkx/NzctMTY3MzYzNDc0/OC03NzA1LmpwZWc.jpeg",
@@ -123340,23 +123521,37 @@
       "notes_discogs": "Recorded in Paris, Salle Wagram, 31.I & 1.II.1974.\n\n℗ 1975 The copyright in this sound Recording is owned by EMI Records Ltd. Digital remastering ℗ 1987 by EMI Records Ltd.\n\nMade in Holland.",
       "details_maj": "2026-11-29",
       "plages_source": "discogs",
-      "musicbrainz": null,
-      "musicbrainz_methode": "aucune",
-      "musicbrainz_disques": null,
+      "musicbrainz": "https://musicbrainz.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007",
+      "musicbrainz_methode": "edition",
+      "musicbrainz_disques": {
+        "1": {
+          "reference": "https://musicbrainz.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007",
+          "release": "386ad60a-d8d4-4c84-bd78-1296f7bea007",
+          "titre": "Requiem",
+          "plages_mb": 8,
+          "image": {
+            "url": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/12379375794-500.jpg",
+            "original": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/12379375794.png",
+            "miniature": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/12379375794-250.jpg"
+          },
+          "plages_discogs": 0,
+          "reliees": 0
+        }
+      },
       "annees_enregistrement": [
         1974,
         1974
       ],
-      "annees_enregistrement_source": "notes_discogs",
+      "annees_enregistrement_source": "musicbrainz",
       "annees_enregistrement_auto": [
         [
           1974,
           1974
         ],
-        "notes_discogs"
+        "musicbrainz"
       ],
       "live_auto_source": null,
-      "annee_source": null
+      "annee_source": "musicbrainz"
     },
     {
       "instance_id": 2144031009,
@@ -360024,20 +360219,20 @@
               "artistes": [],
               "credits": [],
               "oeuvre": {
-                "id": "ee62e4df-fdee-3aa2-b25f-a8ecfbdabbb3",
-                "titre": "Symphony no. 35 in D major, K. 385 “Haffner”: I. Allegro con spirito",
-                "compositeur": "Wolfgang Amadeus Mozart",
-                "parente": {
-                  "id": "f45f868d-d78f-3ebf-a271-a6841c15f03b",
-                  "titre": "Symphony no. 35 in D major, K. 385 “Haffner”"
-                },
                 "artistes": [
                   "The Cleveland Orchestra",
                   "George Szell"
                 ],
+                "compositeur": "Wolfgang Amadeus Mozart",
+                "id": "ee62e4df-fdee-3aa2-b25f-a8ecfbdabbb3",
+                "parente": {
+                  "id": "f45f868d-d78f-3ebf-a271-a6841c15f03b",
+                  "titre": "Symphony no. 35 in D major, K. 385 “Haffner”"
+                },
                 "roles": {
                   "George Szell": "conductor"
-                }
+                },
+                "titre": "Symphony no. 35 in D major, K. 385 “Haffner”: I. Allegro con spirito"
               }
             },
             {
@@ -360048,20 +360243,20 @@
               "artistes": [],
               "credits": [],
               "oeuvre": {
-                "id": "da6446ed-94bd-38f3-9fce-da4c70241746",
-                "titre": "Symphony no. 35 in D major, K. 385 “Haffner”: II. Andante",
-                "compositeur": "Wolfgang Amadeus Mozart",
-                "parente": {
-                  "id": "f45f868d-d78f-3ebf-a271-a6841c15f03b",
-                  "titre": "Symphony no. 35 in D major, K. 385 “Haffner”"
-                },
                 "artistes": [
                   "The Cleveland Orchestra",
                   "George Szell"
                 ],
+                "compositeur": "Wolfgang Amadeus Mozart",
+                "id": "da6446ed-94bd-38f3-9fce-da4c70241746",
+                "parente": {
+                  "id": "f45f868d-d78f-3ebf-a271-a6841c15f03b",
+                  "titre": "Symphony no. 35 in D major, K. 385 “Haffner”"
+                },
                 "roles": {
                   "George Szell": "conductor"
-                }
+                },
+                "titre": "Symphony no. 35 in D major, K. 385 “Haffner”: II. Andante"
               }
             },
             {
@@ -360072,20 +360267,20 @@
               "artistes": [],
               "credits": [],
               "oeuvre": {
-                "id": "f38bab21-77c6-317c-ba94-01b97095a528",
-                "titre": "Symphony no. 35 in D major, K. 385 “Haffner”: III. Minuetto & Trio",
-                "compositeur": "Wolfgang Amadeus Mozart",
-                "parente": {
-                  "id": "f45f868d-d78f-3ebf-a271-a6841c15f03b",
-                  "titre": "Symphony no. 35 in D major, K. 385 “Haffner”"
-                },
                 "artistes": [
                   "The Cleveland Orchestra",
                   "George Szell"
                 ],
+                "compositeur": "Wolfgang Amadeus Mozart",
+                "id": "f38bab21-77c6-317c-ba94-01b97095a528",
+                "parente": {
+                  "id": "f45f868d-d78f-3ebf-a271-a6841c15f03b",
+                  "titre": "Symphony no. 35 in D major, K. 385 “Haffner”"
+                },
                 "roles": {
                   "George Szell": "conductor"
-                }
+                },
+                "titre": "Symphony no. 35 in D major, K. 385 “Haffner”: III. Minuetto & Trio"
               }
             },
             {
@@ -360096,20 +360291,20 @@
               "artistes": [],
               "credits": [],
               "oeuvre": {
-                "id": "eb45802c-75db-3b36-bf9a-d2fa341a4587",
-                "titre": "Symphony no. 35 in D major, K. 385 “Haffner”: IV. Presto",
-                "compositeur": "Wolfgang Amadeus Mozart",
-                "parente": {
-                  "id": "f45f868d-d78f-3ebf-a271-a6841c15f03b",
-                  "titre": "Symphony no. 35 in D major, K. 385 “Haffner”"
-                },
                 "artistes": [
                   "The Cleveland Orchestra",
                   "George Szell"
                 ],
+                "compositeur": "Wolfgang Amadeus Mozart",
+                "id": "eb45802c-75db-3b36-bf9a-d2fa341a4587",
+                "parente": {
+                  "id": "f45f868d-d78f-3ebf-a271-a6841c15f03b",
+                  "titre": "Symphony no. 35 in D major, K. 385 “Haffner”"
+                },
                 "roles": {
                   "George Szell": "conductor"
-                }
+                },
+                "titre": "Symphony no. 35 in D major, K. 385 “Haffner”: IV. Presto"
               }
             }
           ]
@@ -360130,20 +360325,20 @@
               "artistes": [],
               "credits": [],
               "oeuvre": {
-                "id": "70729fa3-654b-4a0b-85ec-5c0ba3b3fb80",
-                "titre": "Symphony no. 40 in G minor, K. 550 “Great”: I. Allegro molto",
-                "compositeur": "Wolfgang Amadeus Mozart",
-                "parente": {
-                  "id": "724cdab2-00ea-4aa2-b2b4-9d246d3672e0",
-                  "titre": "Symphony no. 40 in G minor, K. 550 “Great”"
-                },
                 "artistes": [
                   "The Cleveland Orchestra",
                   "George Szell"
                 ],
+                "compositeur": "Wolfgang Amadeus Mozart",
+                "id": "70729fa3-654b-4a0b-85ec-5c0ba3b3fb80",
+                "parente": {
+                  "id": "724cdab2-00ea-4aa2-b2b4-9d246d3672e0",
+                  "titre": "Symphony no. 40 in G minor, K. 550 “Great”"
+                },
                 "roles": {
                   "George Szell": "conductor"
-                }
+                },
+                "titre": "Symphony no. 40 in G minor, K. 550 “Great”: I. Allegro molto"
               }
             },
             {
@@ -360154,20 +360349,20 @@
               "artistes": [],
               "credits": [],
               "oeuvre": {
-                "id": "78b8b962-3bb0-3e79-884c-4e773fb0dbc7",
-                "titre": "Symphony no. 40 in G minor, K. 550 “Great”: II. Andante",
-                "compositeur": "Wolfgang Amadeus Mozart",
-                "parente": {
-                  "id": "724cdab2-00ea-4aa2-b2b4-9d246d3672e0",
-                  "titre": "Symphony no. 40 in G minor, K. 550 “Great”"
-                },
                 "artistes": [
                   "The Cleveland Orchestra",
                   "George Szell"
                 ],
+                "compositeur": "Wolfgang Amadeus Mozart",
+                "id": "78b8b962-3bb0-3e79-884c-4e773fb0dbc7",
+                "parente": {
+                  "id": "724cdab2-00ea-4aa2-b2b4-9d246d3672e0",
+                  "titre": "Symphony no. 40 in G minor, K. 550 “Great”"
+                },
                 "roles": {
                   "George Szell": "conductor"
-                }
+                },
+                "titre": "Symphony no. 40 in G minor, K. 550 “Great”: II. Andante"
               }
             },
             {
@@ -360178,20 +360373,20 @@
               "artistes": [],
               "credits": [],
               "oeuvre": {
-                "id": "0531510a-165e-369e-bfc0-27f44015df10",
-                "titre": "Symphony no. 40 in G minor, K. 550 “Great”: III. Minuetto. Allegretto & Trio",
-                "compositeur": "Wolfgang Amadeus Mozart",
-                "parente": {
-                  "id": "724cdab2-00ea-4aa2-b2b4-9d246d3672e0",
-                  "titre": "Symphony no. 40 in G minor, K. 550 “Great”"
-                },
                 "artistes": [
                   "The Cleveland Orchestra",
                   "George Szell"
                 ],
+                "compositeur": "Wolfgang Amadeus Mozart",
+                "id": "0531510a-165e-369e-bfc0-27f44015df10",
+                "parente": {
+                  "id": "724cdab2-00ea-4aa2-b2b4-9d246d3672e0",
+                  "titre": "Symphony no. 40 in G minor, K. 550 “Great”"
+                },
                 "roles": {
                   "George Szell": "conductor"
-                }
+                },
+                "titre": "Symphony no. 40 in G minor, K. 550 “Great”: III. Minuetto. Allegretto & Trio"
               }
             },
             {
@@ -360202,20 +360397,20 @@
               "artistes": [],
               "credits": [],
               "oeuvre": {
-                "id": "21fe54e0-b715-353a-a668-b7d543e8e4a8",
-                "titre": "Symphony no. 40 in G minor, K. 550 “Great”: IV. Finale. Allegro assai",
-                "compositeur": "Wolfgang Amadeus Mozart",
-                "parente": {
-                  "id": "724cdab2-00ea-4aa2-b2b4-9d246d3672e0",
-                  "titre": "Symphony no. 40 in G minor, K. 550 “Great”"
-                },
                 "artistes": [
                   "The Cleveland Orchestra",
                   "George Szell"
                 ],
+                "compositeur": "Wolfgang Amadeus Mozart",
+                "id": "21fe54e0-b715-353a-a668-b7d543e8e4a8",
+                "parente": {
+                  "id": "724cdab2-00ea-4aa2-b2b4-9d246d3672e0",
+                  "titre": "Symphony no. 40 in G minor, K. 550 “Great”"
+                },
                 "roles": {
                   "George Szell": "conductor"
-                }
+                },
+                "titre": "Symphony no. 40 in G minor, K. 550 “Great”: IV. Finale. Allegro assai"
               }
             }
           ]
@@ -360236,20 +360431,20 @@
               "artistes": [],
               "credits": [],
               "oeuvre": {
-                "id": "fc74cdb0-8f69-3b9d-b34a-1f3f39994367",
-                "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”: I. Allegro vivace",
-                "compositeur": "Wolfgang Amadeus Mozart",
-                "parente": {
-                  "id": "2590a54a-b742-39e0-9f70-f07835ba4dda",
-                  "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”"
-                },
                 "artistes": [
                   "The Cleveland Orchestra",
                   "George Szell"
                 ],
+                "compositeur": "Wolfgang Amadeus Mozart",
+                "id": "fc74cdb0-8f69-3b9d-b34a-1f3f39994367",
+                "parente": {
+                  "id": "2590a54a-b742-39e0-9f70-f07835ba4dda",
+                  "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”"
+                },
                 "roles": {
                   "George Szell": "conductor"
-                }
+                },
+                "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”: I. Allegro vivace"
               }
             },
             {
@@ -360260,20 +360455,20 @@
               "artistes": [],
               "credits": [],
               "oeuvre": {
-                "id": "b11126d8-59bf-364f-83d6-bde0d56a99f5",
-                "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”: II. Andante cantabile",
-                "compositeur": "Wolfgang Amadeus Mozart",
-                "parente": {
-                  "id": "2590a54a-b742-39e0-9f70-f07835ba4dda",
-                  "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”"
-                },
                 "artistes": [
                   "The Cleveland Orchestra",
                   "George Szell"
                 ],
+                "compositeur": "Wolfgang Amadeus Mozart",
+                "id": "b11126d8-59bf-364f-83d6-bde0d56a99f5",
+                "parente": {
+                  "id": "2590a54a-b742-39e0-9f70-f07835ba4dda",
+                  "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”"
+                },
                 "roles": {
                   "George Szell": "conductor"
-                }
+                },
+                "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”: II. Andante cantabile"
               }
             },
             {
@@ -360284,20 +360479,20 @@
               "artistes": [],
               "credits": [],
               "oeuvre": {
-                "id": "9b103fa1-0b48-3114-bfa9-76ec4c50b8d4",
-                "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”: III. Minuetto. Allegretto – Trio",
-                "compositeur": "Wolfgang Amadeus Mozart",
-                "parente": {
-                  "id": "2590a54a-b742-39e0-9f70-f07835ba4dda",
-                  "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”"
-                },
                 "artistes": [
                   "The Cleveland Orchestra",
                   "George Szell"
                 ],
+                "compositeur": "Wolfgang Amadeus Mozart",
+                "id": "9b103fa1-0b48-3114-bfa9-76ec4c50b8d4",
+                "parente": {
+                  "id": "2590a54a-b742-39e0-9f70-f07835ba4dda",
+                  "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”"
+                },
                 "roles": {
                   "George Szell": "conductor"
-                }
+                },
+                "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”: III. Minuetto. Allegretto – Trio"
               }
             },
             {
@@ -360308,20 +360503,20 @@
               "artistes": [],
               "credits": [],
               "oeuvre": {
-                "id": "6f5d3b77-3c8a-3dd6-8c65-19e099c3a632",
-                "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”: IV. Molto allegro",
-                "compositeur": "Wolfgang Amadeus Mozart",
-                "parente": {
-                  "id": "2590a54a-b742-39e0-9f70-f07835ba4dda",
-                  "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”"
-                },
                 "artistes": [
                   "The Cleveland Orchestra",
                   "George Szell"
                 ],
+                "compositeur": "Wolfgang Amadeus Mozart",
+                "id": "6f5d3b77-3c8a-3dd6-8c65-19e099c3a632",
+                "parente": {
+                  "id": "2590a54a-b742-39e0-9f70-f07835ba4dda",
+                  "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”"
+                },
                 "roles": {
                   "George Szell": "conductor"
-                }
+                },
+                "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”: IV. Molto allegro"
               }
             }
           ]

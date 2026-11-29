@@ -128593,13 +128593,229 @@
   "version": 4
  },
  "8429177": {
-  "images": [],
-  "maj": "2026-11-02",
-  "methode": "aucune",
+  "annee_parution": 2002,
+  "annees_enregistrement": [
+   1974,
+   1974
+  ],
+  "disques_mb": {
+   "1": {
+    "image": {
+     "miniature": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/12379375794-250.jpg",
+     "original": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/12379375794.png",
+     "url": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/12379375794-500.jpg"
+    },
+    "plages_discogs": 0,
+    "plages_mb": 8,
+    "reference": "https://musicbrainz.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007",
+    "release": "386ad60a-d8d4-4c84-bd78-1296f7bea007",
+    "reliees": 0,
+    "titre": "Requiem"
+   }
+  },
+  "durees": [
+   484000,
+   600000,
+   163000,
+   211000,
+   368000,
+   312000,
+   206000,
+   379000
+  ],
+  "images": [
+   {
+    "miniature": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/12379375794-250.jpg",
+    "original": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/12379375794.png",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/12379375794-500.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/7938682813-250.jpg",
+    "original": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/7938682813.png",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/7938682813-500.jpg"
+   }
+  ],
+  "maj": "2026-11-29",
+  "manuel": {
+   "1": "https://musicbrainz.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007"
+  },
+  "methode": "edition",
   "nb_plages": 8,
-  "oeuvres": null,
-  "release": null,
-  "version": 2
+  "oeuvres": [
+   {
+    "artistes": [
+     "Sheila Armstrong",
+     "Edinburgh Festival Chorus",
+     "Dietrich Fischer‐Dieskau",
+     "Orchestre de Paris",
+     "Daniel Barenboim"
+    ],
+    "compositeur": "Gabriel Fauré",
+    "id": "82ad69d4-d6d1-3c7f-9f32-61f0ae9fbaec",
+    "parente": {
+     "id": "5cb34cb0-60c7-47e7-ad52-0df5681fd196",
+     "titre": "Requiem, op. 48"
+    },
+    "roles": {
+     "Daniel Barenboim": "conductor",
+     "Dietrich Fischer‐Dieskau": "baritone vocals",
+     "Edinburgh Festival Chorus": "choir vocals",
+     "Sheila Armstrong": "soprano vocals"
+    },
+    "titre": "Requiem, op. 48: I. Introït et Kyrie"
+   },
+   {
+    "artistes": [
+     "Sheila Armstrong",
+     "Edinburgh Festival Chorus",
+     "Dietrich Fischer‐Dieskau",
+     "Orchestre de Paris",
+     "Daniel Barenboim"
+    ],
+    "compositeur": "Gabriel Fauré",
+    "id": "3099610b-1c18-3ee8-9649-246a561c94a4",
+    "parente": {
+     "id": "5cb34cb0-60c7-47e7-ad52-0df5681fd196",
+     "titre": "Requiem, op. 48"
+    },
+    "roles": {
+     "Daniel Barenboim": "conductor",
+     "Dietrich Fischer‐Dieskau": "baritone vocals",
+     "Edinburgh Festival Chorus": "choir vocals",
+     "Sheila Armstrong": "soprano vocals"
+    },
+    "titre": "Requiem, op. 48: II. Offertoire"
+   },
+   {
+    "artistes": [
+     "Sheila Armstrong",
+     "Edinburgh Festival Chorus",
+     "Dietrich Fischer‐Dieskau",
+     "Orchestre de Paris",
+     "Daniel Barenboim"
+    ],
+    "compositeur": "Gabriel Fauré",
+    "id": "97d4839c-3b4c-3fd2-89e0-50f2f3f45822",
+    "parente": {
+     "id": "5cb34cb0-60c7-47e7-ad52-0df5681fd196",
+     "titre": "Requiem, op. 48"
+    },
+    "roles": {
+     "Daniel Barenboim": "conductor",
+     "Dietrich Fischer‐Dieskau": "baritone vocals",
+     "Edinburgh Festival Chorus": "choir vocals",
+     "Sheila Armstrong": "soprano vocals"
+    },
+    "titre": "Requiem, op. 48: III. Sanctus"
+   },
+   {
+    "artistes": [
+     "Sheila Armstrong",
+     "Edinburgh Festival Chorus",
+     "Dietrich Fischer‐Dieskau",
+     "Orchestre de Paris",
+     "Daniel Barenboim"
+    ],
+    "compositeur": "Gabriel Fauré",
+    "id": "d0c70942-2cd0-33bc-b2ae-726b19b118f9",
+    "parente": {
+     "id": "5cb34cb0-60c7-47e7-ad52-0df5681fd196",
+     "titre": "Requiem, op. 48"
+    },
+    "roles": {
+     "Daniel Barenboim": "conductor",
+     "Dietrich Fischer‐Dieskau": "baritone vocals",
+     "Edinburgh Festival Chorus": "choir vocals",
+     "Sheila Armstrong": "soprano vocals"
+    },
+    "titre": "Requiem, op. 48: IV. Pie Jesu"
+   },
+   {
+    "artistes": [
+     "Sheila Armstrong",
+     "Edinburgh Festival Chorus",
+     "Dietrich Fischer‐Dieskau",
+     "Orchestre de Paris",
+     "Daniel Barenboim"
+    ],
+    "compositeur": "Gabriel Fauré",
+    "id": "2b467e89-0a1b-34a2-a141-0e557e95c4fd",
+    "parente": {
+     "id": "5cb34cb0-60c7-47e7-ad52-0df5681fd196",
+     "titre": "Requiem, op. 48"
+    },
+    "roles": {
+     "Daniel Barenboim": "conductor",
+     "Dietrich Fischer‐Dieskau": "baritone vocals",
+     "Edinburgh Festival Chorus": "choir vocals",
+     "Sheila Armstrong": "soprano vocals"
+    },
+    "titre": "Requiem, op. 48: V. Agnus Dei et Lux Aeterna"
+   },
+   {
+    "artistes": [
+     "Sheila Armstrong",
+     "Edinburgh Festival Chorus",
+     "Dietrich Fischer‐Dieskau",
+     "Orchestre de Paris",
+     "Daniel Barenboim"
+    ],
+    "compositeur": "Gabriel Fauré",
+    "id": "97ec2563-e23b-37dc-b950-eaa4eb4b12cb",
+    "parente": {
+     "id": "5cb34cb0-60c7-47e7-ad52-0df5681fd196",
+     "titre": "Requiem, op. 48"
+    },
+    "roles": {
+     "Daniel Barenboim": "conductor",
+     "Dietrich Fischer‐Dieskau": "baritone vocals",
+     "Edinburgh Festival Chorus": "choir vocals",
+     "Sheila Armstrong": "soprano vocals"
+    },
+    "titre": "Requiem, op. 48: VI. Libera me"
+   },
+   {
+    "artistes": [
+     "Sheila Armstrong",
+     "Edinburgh Festival Chorus",
+     "Dietrich Fischer‐Dieskau",
+     "Orchestre de Paris",
+     "Daniel Barenboim"
+    ],
+    "compositeur": "Gabriel Fauré",
+    "id": "da60277e-400a-3d26-8c70-c2e6ea756b1f",
+    "parente": {
+     "id": "5cb34cb0-60c7-47e7-ad52-0df5681fd196",
+     "titre": "Requiem, op. 48"
+    },
+    "roles": {
+     "Daniel Barenboim": "conductor",
+     "Dietrich Fischer‐Dieskau": "baritone vocals",
+     "Edinburgh Festival Chorus": "choir vocals",
+     "Sheila Armstrong": "soprano vocals"
+    },
+    "titre": "Requiem, op. 48: VII. In Paradisum"
+   },
+   {
+    "artistes": [
+     "Edinburgh Festival Chorus",
+     "Orchestre de Paris",
+     "Daniel Barenboim"
+    ],
+    "compositeur": "Gabriel Fauré",
+    "id": "fd26fa0f-9a57-3ab3-9c3d-35b3fb057432",
+    "parente": null,
+    "roles": {
+     "Daniel Barenboim": "conductor",
+     "Edinburgh Festival Chorus": "choir vocals"
+    },
+    "titre": "Pavane in F-sharp minor, op. 50"
+   }
+  ],
+  "release": "386ad60a-d8d4-4c84-bd78-1296f7bea007",
+  "version": 14
  },
  "8492798": {
   "annee_parution": 1991,
