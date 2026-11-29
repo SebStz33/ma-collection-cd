@@ -1,6 +1,6 @@
 # Mémo technique : ma collection de CD
 
-> À jour au 21/11/2026 (Service Worker v104, lot « onglet Scanner »).
+> À jour au 28/11/2026 (Service Worker v105, lot « compositeurs de coffret et rattachement depuis la fiche »).
 > Si ces numéros ne correspondent plus au code, le mémo est en retard : le mettre à jour dans la même PR.
 
 Ce mémo explique le fonctionnement de l'outil et les gestes à faire. Il ne décrit pas l'utilisation
@@ -133,6 +133,11 @@ chaque CD du coffret à un disque MusicBrainz séparé, dans `data/musicbrainz_m
 - C'est un **complément** : la recherche automatique se fait quand même. Les CD rattachés apportent
   pochette, œuvres et durées, et l'emportent sur l'automatique pour leur CD.
 - Si le nombre de plages diffère entre le CD et le disque rattaché, ce CD garde les œuvres de l'automatique.
+- Un disque simple sans correspondance automatique se rattache de la même façon (`"1": lien`).
+- **Depuis la fiche** (appareil avec jeton GitHub) : « 🔗 Rattacher à MusicBrainz », en bas de la fiche.
+  Une case par CD, pré-remplie avec ce qui est déjà enregistré ; une case vide retire le rattachement.
+  L'outil écrit directement dans `data/musicbrainz_manuel.json` sur `main`, comme les commentaires.
+  Pris en compte à la synchro suivante, ou tout de suite : Run workflow avec le n° dans « Éditions à relire ».
 
 ### Le circuit pour un nouveau coffret
 
