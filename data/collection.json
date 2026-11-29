@@ -1,6 +1,6 @@
 {
   "utilisateur": "SebSteinmetz",
-  "genere_le": "2026-11-29T00:16:03+00:00",
+  "genere_le": "2026-11-29T03:17:05+00:00",
   "nb_disques": 572,
   "champs_perso": [
     "Photo principale",
@@ -123523,21 +123523,7 @@
       "plages_source": "discogs",
       "musicbrainz": "https://musicbrainz.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007",
       "musicbrainz_methode": "edition",
-      "musicbrainz_disques": {
-        "1": {
-          "reference": "https://musicbrainz.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007",
-          "release": "386ad60a-d8d4-4c84-bd78-1296f7bea007",
-          "titre": "Requiem",
-          "plages_mb": 8,
-          "image": {
-            "url": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/12379375794-500.jpg",
-            "original": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/12379375794.png",
-            "miniature": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/12379375794-250.jpg"
-          },
-          "plages_discogs": 0,
-          "reliees": 0
-        }
-      },
+      "musicbrainz_disques": null,
       "annees_enregistrement": [
         1974,
         1974

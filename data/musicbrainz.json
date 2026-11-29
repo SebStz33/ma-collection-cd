@@ -128598,21 +128598,6 @@
    1974,
    1974
   ],
-  "disques_mb": {
-   "1": {
-    "image": {
-     "miniature": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/12379375794-250.jpg",
-     "original": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/12379375794.png",
-     "url": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/12379375794-500.jpg"
-    },
-    "plages_discogs": 0,
-    "plages_mb": 8,
-    "reference": "https://musicbrainz.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007",
-    "release": "386ad60a-d8d4-4c84-bd78-1296f7bea007",
-    "reliees": 0,
-    "titre": "Requiem"
-   }
-  },
   "durees": [
    484000,
    600000,
@@ -128638,9 +128623,6 @@
    }
   ],
   "maj": "2026-11-29",
-  "manuel": {
-   "1": "https://musicbrainz.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007"
-  },
   "methode": "edition",
   "nb_plages": 8,
   "oeuvres": [
