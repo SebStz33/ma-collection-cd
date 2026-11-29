@@ -72453,6 +72453,227 @@
   "release": "b8d5ea71-cfe7-4c0a-9a74-2d69c57d73cd",
   "version": 5
  },
+ "23686847": {
+  "annee_parution": null,
+  "annees_enregistrement": [
+   1960,
+   1967
+  ],
+  "durees": [
+   483400,
+   269960,
+   188373,
+   224266,
+   494933,
+   525026,
+   296306,
+   283733,
+   500960,
+   456040,
+   276026,
+   359800
+  ],
+  "images": [],
+  "maj": "2026-11-29",
+  "methode": "code_barre",
+  "nb_plages": 12,
+  "oeuvres": [
+   {
+    "artistes": [
+     "The Cleveland Orchestra",
+     "George Szell"
+    ],
+    "compositeur": "Wolfgang Amadeus Mozart",
+    "id": "ee62e4df-fdee-3aa2-b25f-a8ecfbdabbb3",
+    "parente": {
+     "id": "f45f868d-d78f-3ebf-a271-a6841c15f03b",
+     "titre": "Symphony no. 35 in D major, K. 385 “Haffner”"
+    },
+    "roles": {
+     "George Szell": "conductor"
+    },
+    "titre": "Symphony no. 35 in D major, K. 385 “Haffner”: I. Allegro con spirito"
+   },
+   {
+    "artistes": [
+     "The Cleveland Orchestra",
+     "George Szell"
+    ],
+    "compositeur": "Wolfgang Amadeus Mozart",
+    "id": "da6446ed-94bd-38f3-9fce-da4c70241746",
+    "parente": {
+     "id": "f45f868d-d78f-3ebf-a271-a6841c15f03b",
+     "titre": "Symphony no. 35 in D major, K. 385 “Haffner”"
+    },
+    "roles": {
+     "George Szell": "conductor"
+    },
+    "titre": "Symphony no. 35 in D major, K. 385 “Haffner”: II. Andante"
+   },
+   {
+    "artistes": [
+     "The Cleveland Orchestra",
+     "George Szell"
+    ],
+    "compositeur": "Wolfgang Amadeus Mozart",
+    "id": "f38bab21-77c6-317c-ba94-01b97095a528",
+    "parente": {
+     "id": "f45f868d-d78f-3ebf-a271-a6841c15f03b",
+     "titre": "Symphony no. 35 in D major, K. 385 “Haffner”"
+    },
+    "roles": {
+     "George Szell": "conductor"
+    },
+    "titre": "Symphony no. 35 in D major, K. 385 “Haffner”: III. Minuetto & Trio"
+   },
+   {
+    "artistes": [
+     "The Cleveland Orchestra",
+     "George Szell"
+    ],
+    "compositeur": "Wolfgang Amadeus Mozart",
+    "id": "eb45802c-75db-3b36-bf9a-d2fa341a4587",
+    "parente": {
+     "id": "f45f868d-d78f-3ebf-a271-a6841c15f03b",
+     "titre": "Symphony no. 35 in D major, K. 385 “Haffner”"
+    },
+    "roles": {
+     "George Szell": "conductor"
+    },
+    "titre": "Symphony no. 35 in D major, K. 385 “Haffner”: IV. Presto"
+   },
+   {
+    "artistes": [
+     "The Cleveland Orchestra",
+     "George Szell"
+    ],
+    "compositeur": "Wolfgang Amadeus Mozart",
+    "id": "70729fa3-654b-4a0b-85ec-5c0ba3b3fb80",
+    "parente": {
+     "id": "724cdab2-00ea-4aa2-b2b4-9d246d3672e0",
+     "titre": "Symphony no. 40 in G minor, K. 550 “Great”"
+    },
+    "roles": {
+     "George Szell": "conductor"
+    },
+    "titre": "Symphony no. 40 in G minor, K. 550 “Great”: I. Allegro molto"
+   },
+   {
+    "artistes": [
+     "The Cleveland Orchestra",
+     "George Szell"
+    ],
+    "compositeur": "Wolfgang Amadeus Mozart",
+    "id": "78b8b962-3bb0-3e79-884c-4e773fb0dbc7",
+    "parente": {
+     "id": "724cdab2-00ea-4aa2-b2b4-9d246d3672e0",
+     "titre": "Symphony no. 40 in G minor, K. 550 “Great”"
+    },
+    "roles": {
+     "George Szell": "conductor"
+    },
+    "titre": "Symphony no. 40 in G minor, K. 550 “Great”: II. Andante"
+   },
+   {
+    "artistes": [
+     "The Cleveland Orchestra",
+     "George Szell"
+    ],
+    "compositeur": "Wolfgang Amadeus Mozart",
+    "id": "0531510a-165e-369e-bfc0-27f44015df10",
+    "parente": {
+     "id": "724cdab2-00ea-4aa2-b2b4-9d246d3672e0",
+     "titre": "Symphony no. 40 in G minor, K. 550 “Great”"
+    },
+    "roles": {
+     "George Szell": "conductor"
+    },
+    "titre": "Symphony no. 40 in G minor, K. 550 “Great”: III. Minuetto. Allegretto & Trio"
+   },
+   {
+    "artistes": [
+     "The Cleveland Orchestra",
+     "George Szell"
+    ],
+    "compositeur": "Wolfgang Amadeus Mozart",
+    "id": "21fe54e0-b715-353a-a668-b7d543e8e4a8",
+    "parente": {
+     "id": "724cdab2-00ea-4aa2-b2b4-9d246d3672e0",
+     "titre": "Symphony no. 40 in G minor, K. 550 “Great”"
+    },
+    "roles": {
+     "George Szell": "conductor"
+    },
+    "titre": "Symphony no. 40 in G minor, K. 550 “Great”: IV. Finale. Allegro assai"
+   },
+   {
+    "artistes": [
+     "The Cleveland Orchestra",
+     "George Szell"
+    ],
+    "compositeur": "Wolfgang Amadeus Mozart",
+    "id": "fc74cdb0-8f69-3b9d-b34a-1f3f39994367",
+    "parente": {
+     "id": "2590a54a-b742-39e0-9f70-f07835ba4dda",
+     "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”"
+    },
+    "roles": {
+     "George Szell": "conductor"
+    },
+    "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”: I. Allegro vivace"
+   },
+   {
+    "artistes": [
+     "The Cleveland Orchestra",
+     "George Szell"
+    ],
+    "compositeur": "Wolfgang Amadeus Mozart",
+    "id": "b11126d8-59bf-364f-83d6-bde0d56a99f5",
+    "parente": {
+     "id": "2590a54a-b742-39e0-9f70-f07835ba4dda",
+     "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”"
+    },
+    "roles": {
+     "George Szell": "conductor"
+    },
+    "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”: II. Andante cantabile"
+   },
+   {
+    "artistes": [
+     "The Cleveland Orchestra",
+     "George Szell"
+    ],
+    "compositeur": "Wolfgang Amadeus Mozart",
+    "id": "9b103fa1-0b48-3114-bfa9-76ec4c50b8d4",
+    "parente": {
+     "id": "2590a54a-b742-39e0-9f70-f07835ba4dda",
+     "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”"
+    },
+    "roles": {
+     "George Szell": "conductor"
+    },
+    "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”: III. Minuetto. Allegretto – Trio"
+   },
+   {
+    "artistes": [
+     "The Cleveland Orchestra",
+     "George Szell"
+    ],
+    "compositeur": "Wolfgang Amadeus Mozart",
+    "id": "6f5d3b77-3c8a-3dd6-8c65-19e099c3a632",
+    "parente": {
+     "id": "2590a54a-b742-39e0-9f70-f07835ba4dda",
+     "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”"
+    },
+    "roles": {
+     "George Szell": "conductor"
+    },
+    "titre": "Symphony no. 41 in C major, K. 551 “Jupiter”: IV. Molto allegro"
+   }
+  ],
+  "release": "257607ac-7061-4c20-b28f-16632f446bdd",
+  "version": 14
+ },
  "23866520": {
   "images": [],
   "maj": "2026-11-01",
