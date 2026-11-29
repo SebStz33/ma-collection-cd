@@ -44854,6 +44854,374 @@
   "release": null,
   "version": 2
  },
+ "1829371": {
+  "annee_parution": 1982,
+  "annees_enregistrement": [
+   1982,
+   1982
+  ],
+  "durees": [
+   364000,
+   261000,
+   222000,
+   359000,
+   259000,
+   294000,
+   246000,
+   239000,
+   300000
+  ],
+  "images": [
+   {
+    "miniature": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942161332-250.jpg",
+    "original": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942161332.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942161332-500.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942163616-250.jpg",
+    "original": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942163616.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942163616-500.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942164754-250.jpg",
+    "original": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942164754.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942164754-500.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942165796-250.jpg",
+    "original": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942165796.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942165796-500.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942166689-250.jpg",
+    "original": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942166689.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942166689-500.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942167556-250.jpg",
+    "original": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942167556.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942167556-500.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942168567-250.jpg",
+    "original": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942168567.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942168567-500.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942169182-250.jpg",
+    "original": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942169182.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942169182-500.jpg"
+   }
+  ],
+  "maj": "2026-11-29",
+  "methode": "edition",
+  "nb_plages": 9,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Michael Jackson",
+     "Michael Boddicker",
+     "Paulinho da Costa",
+     "Gary Grant",
+     "Nelson Hayes",
+     "Jerry Hey",
+     "Louis Johnson",
+     "Greg Phillinganes",
+     "Steven Ray",
+     "Bill Reichenbach, Jr.",
+     "David Williams",
+     "Larry Williams",
+     "Bill Wolfer",
+     "Bunny Hull",
+     "James Ingram",
+     "Becky Lopez",
+     "Julia Waters",
+     "Maxine Waters",
+     "Oren Waters"
+    ],
+    "compositeur": "Michael Jackson",
+    "id": "afec4a5d-5ac6-309a-be7c-ee4f919730c3",
+    "parente": {
+     "id": "6794f846-d487-4418-876e-658c77f2ace0",
+     "titre": "MJ: The Musical"
+    },
+    "roles": {
+     "Becky Lopez": "background vocals",
+     "Bill Reichenbach, Jr.": "trombone",
+     "Bill Wolfer": "synthesizer",
+     "Bunny Hull": "background vocals",
+     "David Williams": "guitar",
+     "Gary Grant": "flugelhorn, trumpet",
+     "Greg Phillinganes": "Rhodes piano, synthesizer",
+     "James Ingram": "background vocals",
+     "Jerry Hey": "flugelhorn, trumpet",
+     "Julia Waters": "background vocals",
+     "Larry Williams": "flute, saxophone",
+     "Louis Johnson": "electric bass guitar",
+     "Maxine Waters": "background vocals",
+     "Michael Boddicker": "synthesizer",
+     "Michael Jackson": "foot stomps",
+     "Nelson Hayes": "foot stomps",
+     "Oren Waters": "background vocals",
+     "Paulinho da Costa": "percussion",
+     "Steven Ray": "foot stomps"
+    },
+    "titre": "Wanna Be Startin’ Somethin’"
+   },
+   {
+    "artistes": [
+     "Michael Jackson",
+     "Michael Boddicker",
+     "Leon Ndugu Chancler",
+     "Gary Grant",
+     "Jerry Hey",
+     "David Paich",
+     "Greg Phillinganes",
+     "Bill Reichenbach, Jr.",
+     "David Williams",
+     "Larry Williams"
+    ],
+    "compositeur": "Rod Temperton",
+    "id": "793d07f4-4502-382f-8619-0172d1fddc76",
+    "parente": null,
+    "roles": {
+     "Bill Reichenbach, Jr.": "trombone",
+     "David Paich": "synthesizer",
+     "David Williams": "guitar",
+     "Gary Grant": "flugelhorn, trumpet",
+     "Greg Phillinganes": "keyboard, synthesizer",
+     "Jerry Hey": "flugelhorn, trumpet",
+     "Larry Williams": "flute, saxophone",
+     "Leon Ndugu Chancler": "drums (drum set)",
+     "Michael Boddicker": "synthesizer",
+     "Michael Jackson": "lead vocals"
+    },
+    "titre": "Baby Be Mine"
+   },
+   {
+    "artistes": [
+     "Michael Jackson",
+     "Paul McCartney",
+     "Jerry Hey",
+     "David Walter Foster",
+     "Louis Johnson",
+     "Steve Lukather",
+     "David Paich",
+     "Dean Parks",
+     "Greg Phillinganes",
+     "Jeff Porcaro",
+     "Gerald Vinci"
+    ],
+    "compositeur": "Michael Jackson",
+    "id": "8140a4c8-41e1-3872-af15-5d4c4baa2b77",
+    "parente": null,
+    "roles": {
+     "David Paich": "piano",
+     "David Walter Foster": "synthesizer",
+     "Dean Parks": "guitar",
+     "Gerald Vinci": "violin",
+     "Greg Phillinganes": "Rhodes piano",
+     "Jeff Porcaro": "drums (drum set)",
+     "Jerry Hey": "conductor",
+     "Louis Johnson": "electric bass guitar",
+     "Michael Jackson": "lead vocals",
+     "Paul McCartney": "lead vocals",
+     "Steve Lukather": "guitar"
+    },
+    "titre": "The Girl Is Mine"
+   },
+   {
+    "artistes": [
+     "Michael Jackson",
+     "Brian Banks",
+     "Gary Grant",
+     "Jerry Hey",
+     "Greg Phillinganes",
+     "Bill Reichenbach, Jr.",
+     "Rod Temperton",
+     "David Williams",
+     "Larry Williams",
+     "Vincent Price"
+    ],
+    "compositeur": "Rod Temperton",
+    "id": "9e9bccf9-41d6-33b8-b2da-6a5c418b3132",
+    "parente": {
+     "id": "6794f846-d487-4418-876e-658c77f2ace0",
+     "titre": "MJ: The Musical"
+    },
+    "roles": {
+     "Bill Reichenbach, Jr.": "trombone",
+     "Brian Banks": "synthesizer",
+     "David Williams": "guitar",
+     "Gary Grant": "flugelhorn, trumpet",
+     "Greg Phillinganes": "synthesizer",
+     "Jerry Hey": "flugelhorn, trumpet",
+     "Larry Williams": "flute, saxophone",
+     "Michael Jackson": "drum machine",
+     "Rod Temperton": "synthesizer",
+     "Vincent Price": "spoken vocals"
+    },
+    "titre": "Thriller"
+   },
+   {
+    "artistes": [
+     "Michael Jackson",
+     "Tom Bahler",
+     "Paul Jackson, Jr.",
+     "Steve Lukather",
+     "Greg Phillinganes",
+     "Jeff Porcaro",
+     "Steve Porcaro",
+     "Chris Shepard",
+     "Greg Smith",
+     "Edward Van Halen",
+     "Bill Wolfer"
+    ],
+    "compositeur": "Michael Jackson",
+    "id": "8fc1410a-81ac-342b-ae0a-66b9102c141a",
+    "parente": {
+     "id": "6794f846-d487-4418-876e-658c77f2ace0",
+     "titre": "MJ: The Musical"
+    },
+    "roles": {
+     "Bill Wolfer": "keyboard",
+     "Chris Shepard": "vibraslap",
+     "Edward Van Halen": "electric guitar",
+     "Greg Phillinganes": "Rhodes piano, synthesizer",
+     "Greg Smith": "synthesizer",
+     "Jeff Porcaro": "drums (drum set)",
+     "Michael Jackson": "percussion",
+     "Paul Jackson, Jr.": "guitar",
+     "Steve Lukather": "electric bass guitar, electric guitar",
+     "Steve Porcaro": "synthesizer",
+     "Tom Bahler": "synclavier"
+    },
+    "titre": "Beat It"
+   },
+   {
+    "artistes": [
+     "Michael Jackson",
+     "Jeremy Lubbock",
+     "Leon Ndugu Chancler",
+     "Louis Johnson",
+     "Greg Phillinganes",
+     "David Williams",
+     "Bill Wolfer"
+    ],
+    "compositeur": "Michael Jackson",
+    "id": "19fff9d4-5a0b-3afd-ba7b-eb59d5f09d08",
+    "parente": {
+     "id": "6794f846-d487-4418-876e-658c77f2ace0",
+     "titre": "MJ: The Musical"
+    },
+    "roles": {
+     "Bill Wolfer": "synthesizer",
+     "David Williams": "guitar",
+     "Greg Phillinganes": "Rhodes piano, synthesizer",
+     "Jeremy Lubbock": "conductor",
+     "Leon Ndugu Chancler": "drums (drum set)",
+     "Louis Johnson": "bass guitar",
+     "Michael Jackson": "lead vocals"
+    },
+    "titre": "Billie Jean"
+   },
+   {
+    "artistes": [
+     "Michael Jackson",
+     "Paulinho da Costa",
+     "Steve Lukather",
+     "David Paich",
+     "Jeff Porcaro",
+     "Steve Porcaro"
+    ],
+    "compositeur": "Steve Porcaro",
+    "id": "9c0e7ae1-775f-3e71-b430-4e7e82b52edc",
+    "parente": {
+     "id": "6794f846-d487-4418-876e-658c77f2ace0",
+     "titre": "MJ: The Musical"
+    },
+    "roles": {
+     "David Paich": "synthesizer",
+     "Jeff Porcaro": "drums (drum set)",
+     "Michael Jackson": "lead vocals",
+     "Paulinho da Costa": "percussion",
+     "Steve Lukather": "guitar",
+     "Steve Porcaro": "synthesizer"
+    },
+    "titre": "Human Nature"
+   },
+   {
+    "artistes": [
+     "Michael Jackson",
+     "Michael Boddicker",
+     "Leon Ndugu Chancler",
+     "James Ingram",
+     "Paul Jackson, Jr.",
+     "Louis Johnson",
+     "Greg Phillinganes",
+     "Steven Ray",
+     "Howard Hewett",
+     "Bunny Hull",
+     "Janet Jackson",
+     "La Toya Jackson",
+     "Becky Lopez"
+    ],
+    "compositeur": "James Ingram, Quincy Jones",
+    "id": "5e7be0b3-ae9b-37b2-b75c-5e37853d7c2e",
+    "parente": null,
+    "roles": {
+     "Becky Lopez": "background vocals",
+     "Bunny Hull": "background vocals",
+     "Greg Phillinganes": "handclaps, synthesizer",
+     "Howard Hewett": "background vocals",
+     "James Ingram": "handclaps, keyboard",
+     "Janet Jackson": "background vocals",
+     "La Toya Jackson": "background vocals",
+     "Leon Ndugu Chancler": "drums (drum set)",
+     "Louis Johnson": "electric bass guitar",
+     "Michael Boddicker": "vocoder",
+     "Michael Jackson": "handclaps",
+     "Paul Jackson, Jr.": "guitar",
+     "Steven Ray": "handclaps"
+    },
+    "titre": "P.Y.T. (Pretty Young Thing)"
+   },
+   {
+    "artistes": [
+     "Michael Jackson",
+     "Paul Jackson, Jr.",
+     "Louis Johnson",
+     "David Paich",
+     "Greg Phillinganes",
+     "Jeff Porcaro",
+     "Steve Porcaro"
+    ],
+    "compositeur": "Rod Temperton",
+    "id": "acfd6bd3-9444-30d2-945b-fbe068d999f3",
+    "parente": null,
+    "roles": {
+     "David Paich": "synthesizer",
+     "Greg Phillinganes": "Rhodes piano",
+     "Jeff Porcaro": "drums (drum set)",
+     "Louis Johnson": "bass guitar",
+     "Michael Jackson": "lead vocals",
+     "Paul Jackson, Jr.": "guitar",
+     "Steve Porcaro": "synthesizer"
+    },
+    "titre": "The Lady in My Life"
+   }
+  ],
+  "release": "da0cca22-ddb1-4b5b-8021-cae686c37675",
+  "version": 14
+ },
  "1832455": {
   "annee_parution": 2003,
   "annees_enregistrement": null,
@@ -87624,7 +87992,7 @@
     "url": "https://coverartarchive.org/release/05ffffa2-66d5-32a5-994b-9922b620c46d/43075776514-1200.jpg"
    }
   ],
-  "maj": "2026-11-28",
+  "maj": "2026-11-29",
   "methode": "edition",
   "nb_plages": 16,
   "oeuvres": [
@@ -92007,7 +92375,20 @@
     },
     "titre": "Atys: Acte V, Scène dernière. \"Que le malheur d'Atys\" (Cybèle, Chœur des Divinités des bois et des eaux, Chœur des Coribantes)"
    },
-   null,
+   {
+    "artistes": [
+     "Marin Marais",
+     "Charles Medlam",
+     "London Baroque"
+    ],
+    "compositeur": "Marin Marais",
+    "id": "07f4150a-2a13-4710-a763-14a3a17bf8f5",
+    "parente": null,
+    "roles": {
+     "Charles Medlam": "conductor"
+    },
+    "titre": "La Gamme en forme de petit Opera"
+   },
    {
     "artistes": [
      "Concerto Soave"
