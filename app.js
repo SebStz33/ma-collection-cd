@@ -1448,7 +1448,9 @@ function ligneVersion(version, dureeMax, numero, oeuvre) {
     annees ? (edition.periodes_enregistrement ? "Enregistré en " + texteAnneesEnregistrement(edition)
       : (annees[0] === annees[1] ? "Enregistré en " : "Enregistré de ") + textePeriode(annees).replace(" – ", " à ")) : null,
     edition.annee ? "parution " + edition.annee : null,
-    (edition.labels || [])[0] ? edition.labels[0].nom : null,
+    // Le label, puis où est le disque : « EMI Classics (Montpellier) », « (Paris, Montpellier) » s'il y en a deux.
+    [(edition.labels || [])[0] ? edition.labels[0].nom : null,
+      edition.localisations.length ? "(" + edition.localisations.join(", ") + ")" : null].filter(Boolean).join(" ") || null,
   ].filter(Boolean).join(" · ");
   const nbParties = [...parties.keys()].filter((id) => id !== "entiere").length;
   return creer("li", {},
@@ -2692,7 +2694,7 @@ function ouvrirFiche(edition, { position = null } = {}) {
   // Plages, avec un intertitre et un lien par disque pour un coffret.
   const tracklist = listePlagesParDisque(edition.plages || [], { precedente: null, edition });
   // Disque simple (pas d'en-tête de CD) : « ↑ Début » à droite du titre, pour remonter en haut de la fiche.
-  const titrePlages = tracklist.disques.length ? creer("h3", { texte: "Plages" })
+  const titrePlages = tracklist.disques.length ? creer("h3", { classe: "titre-liste-disques", texte: "Plages" })
     : creer("div", { classe: "titre-plages" }, creer("h3", { texte: "Plages" }),
       creer("button", { type: "button", classe: "bouton-texte lien-fiche", texte: "↑ Début", title: "Haut de la fiche",
         surclic: () => $("fiche").scrollTo({ top: 0, behavior: "smooth" }) }));
@@ -3203,24 +3205,20 @@ function listePlagesParDisque(plages, suivi) {
  * « Field… » (le plus présent) pour un CD à plusieurs compositeurs. Si un compositeur occupe plus de la moitié des CD, on ne l'écrit pas (Symphonies de Mozart : rien, sauf
  * sur un CD d'un autre compositeur). Renvoie Map disque -> nom (« Chopin »).
  */
+const PART_COMPOSITEUR = 0.26;   // part de la durée d'un CD au-delà de laquelle un compositeur est nommé
+
 function compositeursDesDisques(plages, disques, edition) {
   const noms = new Map();
   if (!estClassique(edition)) return noms;
   // Plages réelles de chaque CD, avec leurs compositeurs (MusicBrainz, à défaut Discogs) et leur poids (durée).
   const parDisque = new Map(disques.map((disque) => [disque,
     compositeursDesPlages(plages.filter((p) => disqueDeLaPlage(p) === disque))]));
-  const melanges = new Map();   // CD dont toutes les plages ont un compositeur, mais pas le même : ses plages
+  const melanges = new Map();   // CD à plusieurs compositeurs (ou en partie inconnus) : ses plages
   for (const [disque, reelles] of parDisque) {
     const compositeurs = new Set(reelles.map((r) => r.compositeurs.join(", ")));
     const [seul] = compositeurs;
     if (compositeurs.size === 1 && seul && !seul.includes(", ")) noms.set(disque, seul);
-    else if (compositeurs.size > 1) {
-      // Des plages sans compositeur connu (aucune œuvre sur MusicBrainz) : le CD reçoit quand même un nom
-      // si les plages connues font au moins la moitié de sa durée.
-      const total = reelles.reduce((n, r) => n + r.poids, 0);
-      const connu = reelles.filter((r) => r.compositeurs.length).reduce((n, r) => n + r.poids, 0);
-      if (!compositeurs.has("") || connu * 2 >= total) melanges.set(disque, reelles);
-    }
+    else if (compositeurs.size > 1) melanges.set(disque, reelles);
   }
   const compte = new Map();
   for (const nom of noms.values()) compte.set(nom, (compte.get(nom) || 0) + 1);
@@ -3235,13 +3233,25 @@ function compositeursDesDisques(plages, disques, edition) {
     for (const r of reelles) for (const nom of r.compositeurs) poids.set(cle(nom), (poids.get(cle(nom)) || 0) + r.poids);
     return [...poids].sort((a, b) => b[1] - a[1] || comparerTextes(a[0], b[0]));
   };
-  // CD à plusieurs compositeurs, seulement si d'autres CD portent un nom : le compositeur le plus présent
-  // (en durée, à défaut en nombre de plages) suivi de « … » ; à égalité, les deux premiers par ordre alphabétique.
+  // CD à plusieurs compositeurs, seulement si d'autres CD portent un nom : chaque compositeur qui dépasse
+  // PART_COMPOSITEUR (26 %) de la durée totale du CD (plages inconnues comprises ; donc 3 noms au plus),
+  // du plus présent au moins présent, et « … » s'il reste autre chose. Si aucun ne dépasse 26 % : le plus
+  // présent suivi de « … » (à égalité, les deux premiers par ordre alphabétique), et seulement si au moins
+  // la moitié du CD a un compositeur connu.
   if (noms.size) {
     for (const [disque, reelles] of melanges) {
       const tries = poidsDe(reelles, court);
-      const premiers = tries.filter(([, n]) => n === tries[0][1]).slice(0, 2).map(([nom]) => nom);
-      noms.set(disque, premiers.join(", ") + "…");
+      if (!tries.length) continue;
+      const total = reelles.reduce((n, r) => n + r.poids, 0);
+      const connu = reelles.filter((r) => r.compositeurs.length).reduce((n, r) => n + r.poids, 0);
+      const forts = tries.filter(([, n]) => n > total * PART_COMPOSITEUR);
+      if (forts.length) {
+        const reste = forts.length < tries.length || connu < total;
+        noms.set(disque, forts.map(([nom]) => nom).join(", ") + (reste ? "…" : ""));
+      } else if (connu * 2 >= total) {
+        const premiers = tries.filter(([, n]) => n === tries[0][1]).slice(0, 2).map(([nom]) => nom);
+        noms.set(disque, premiers.join(", ") + "…");
+      }
     }
   }
   // En-tête de chaque CD à plusieurs compositeurs : tous, du plus présent au moins présent (en durée),
@@ -3409,8 +3419,8 @@ function ligneInterpretesDeLOeuvre(plage, edition, dejaDits) {
 }
 
 /**
- * Intertitre « CD 2 » d'un coffret, avec à droite « ↑↑ ↑ Préc. » (sauf au début)
- * et « ↓ Suiv. ↓↓ » (sauf à la fin), pour passer d'un disque à l'autre ou aller au premier / dernier.
+ * Intertitre « CD 2 » d'un coffret, avec à droite « ↑↑ » (titre « Plages » et liste des CD), « ↑ Préc. »
+ * et « ↓ Suiv. ↓↓ » (sauf à la fin), pour passer d'un disque à l'autre, revenir à la liste ou aller au dernier.
  */
 function intertitreDisque(disques, disque, duree = "", interpretes = [], compositeur = null, pochettes = []) {
   const pochette = pochettes.find((p) => p.disque === disque);
@@ -3433,9 +3443,10 @@ function intertitreDisque(disques, disque, duree = "", interpretes = [], composi
     duree ? creer("span", { classe: "duree-disque", texte: duree }) : null,
     interpretes && interpretes.length ? creer("span", { classe: "interpretes-disque", texte: texteInterpretes(interpretes),
       title: "Sur tout le disque : " + texteInterpretes(interpretes, true) }) : null,
-    // ↑↑ (premier disque) et ↓↓ (dernier) seulement s'ils mènent ailleurs que « Préc. » et « Suiv. ».
+    // ↑↑ : la liste des CD, sur chaque CD ; ↓↓ (dernier disque) seulement s'il mène ailleurs que « Suiv. ».
     creer("span", { classe: "navigation-disques" },
-      numero > 1 ? lien("↑↑", disques[0], "Premier disque", "fleche-double") : null,
+      creer("button", { type: "button", classe: "bouton-texte lien-fiche fleche-double", texte: "↑↑", title: "Liste des CD",
+        surclic: () => defilerFicheVers($("fiche").querySelector(".titre-liste-disques")) }),
       numero > 0 ? lien("↑ Préc.", disques[numero - 1], "Disque précédent")
         : creer("button", { type: "button", classe: "bouton-texte lien-fiche", texte: "↑ Début", title: "Haut de la fiche",
           surclic: () => $("fiche").scrollTo({ top: 0, behavior: "smooth" }) }),
