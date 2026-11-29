@@ -1,12 +1,5 @@
 {
   "_explication": "Coffrets absents de MusicBrainz, rattachés disque par disque. Numéro Discogs du coffret, puis pour chaque CD : l'ID de disque MusicBrainz (onglet « ID de disque ») ou un lien de parution MusicBrainz, suivi de #2 pour son 2e CD.",
-  "13301735": {
-    "1": "T3DV0ZJ6EcUi83z3suZYSaBfFnQ-",
-    "2": "JIuEG2m6ydB8hK55wgQ7tn.bu9Q-",
-    "3": "jWhiBIDCHs1cWO1a9A.SwzlXXG8-",
-    "4": "MTS4YoCLgMS6BS0R763G1yujGFU-",
-    "5": "Q8mFXPoTUd21iri2hbgDxgmNeCY-"
-  },
   "2070889": {
     "1": "https://musicbrainz.org/release/2331d5ea-33e1-495d-a1c9-e5a93a0e20e2",
     "2": "https://musicbrainz.org/release/24dcb5e6-62c0-4350-9af8-362df3776156",
@@ -63,5 +56,15 @@
     "53": "https://musicbrainz.org/release/dca2f704-d555-4022-b44b-1205cbf71de3",
     "54": "https://musicbrainz.org/release/73053be0-4f72-45c7-9781-a8be8bb2fe05",
     "55": "https://musicbrainz.org/release/95c17836-7a17-3535-af4b-20a5dda44681"
+  },
+  "8429177": {
+    "1": "https://musicbrainz.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007"
+  },
+  "13301735": {
+    "1": "T3DV0ZJ6EcUi83z3suZYSaBfFnQ-",
+    "2": "JIuEG2m6ydB8hK55wgQ7tn.bu9Q-",
+    "3": "jWhiBIDCHs1cWO1a9A.SwzlXXG8-",
+    "4": "MTS4YoCLgMS6BS0R763G1yujGFU-",
+    "5": "Q8mFXPoTUd21iri2hbgDxgmNeCY-"
   }
 }
