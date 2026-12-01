@@ -1,13 +1,13 @@
-Rapport des années d'enregistrement et des disques live, le 2026-11-29
+Rapport des années d'enregistrement et des disques live, le 2026-12-01
 
-Sources des années d'enregistrement (569 éditions) :
-  saisie manuelle                    117
-  MB sur édition exacte              253
-  MB sur autre édition de l'album    17
-  notes Discogs                      73
+Sources des années d'enregistrement (581 éditions) :
+  saisie manuelle                    119
+  MB sur édition exacte              258
+  MB sur autre édition de l'album    18
+  notes Discogs                      74
   titre                              3
   « à trouver »                      0
-  aucune année                       106
+  aucune année                       109
 
 1. Années tirées des notes Discogs (affichées ; à corriger dans le champ manuel si besoin)
 
@@ -98,9 +98,6 @@ Johann Sebastian Bach, Andreas Scholl, Barbara Schlick, Christoph Prégardien, G
 Johann Sebastian Bach, Barbara Schlick, Andreas Scholl, Christoph Prégardien, Gotthold Schwarz, Ensemble Baroque De Limoges, Concerto Vocale Leipzig, Christophe Coin — Cantates BWV 180, 49, 115 (édition 4748253)
     1993   « Recorded at Ponitz Church (Thüringen - Germany) in November 1993 »
 
-Johann Sebastian Bach, Gustav Leonhardt — French Suites - Inventions & Sinfonias - Italian Concerto Etc. (édition 7809501)
-    1974 – 1975   « Recording: Doopsgezinde Kerk, Haarlem, The Netherlands, February & December 1975 (CD1) , November 1974 (CD2) . »
-
 Johann Sebastian Bach, Glenn Gould, András Schiff — Glenn Gould & András Schiff Play Bach (édition 6998918)
     1955 – 1978   « recorded in 1955 (when Gould was 23) / recorded in 1978 »
 
@@ -136,6 +133,9 @@ Louis Couperin, Blandine Verlet — Les Piéces De Clavessin De Mr. Louis Couper
 
 Louis-Nicolas Clérambault, Les Demoiselles De Saint-Cyr, Emmanuel Mandrin — Chants Et Motets Pour La Royale Maison De Saint-Louis (édition 11908366)
     1993   « Recorded 20-24 June 1993. »
+
+Ludwig van Beethoven, Piotr Anderszewski — Diabelli Variations (édition 1000096)
+    2000   « Recorded during the production of the film "Piotr Anderszewski plays the Diabelli Variations" directed by Bruno Montsaingeon, from July 29 to August 3, 2000, at »
 
 Ludwig van Beethoven, Royal Philharmonic Orchestra, Barry Wordsworth — Symphony No. 1 In C Major, Opus 21 / Symphony No. 7 In A Major, Opus 92 (édition 1257160)
     1994   « recorded in July 1994 at C.T.S. Studios, London. »
@@ -217,6 +217,9 @@ Tigran Hamasyan — A Fable (édition 15307462)
 
 Witold Lutoslawski, Camerata Silesia, Anna Szostak, Polish National Radio Symphony Orchestra, Antoni Wit — Concerto For Orchestra, Three Poems • Mi-Parti (Orchestral Works Vol. 5) (édition 6149422)
     1996 – 1997   « Recorded at the Concert Hall of the PNRSO, Katowice, Poland, in September and December, 1996 and in January, 1997. »
+
+Wolfgang Amadeus Mozart, Jean-Pierre Rampal, Lily Laskine, Jacques Lancelot, Orchestre De Chambre Jean-François Paillard — Concerto Pour Flute & Harpe, Concerto Pour Clarinette (édition 6716579)
+    1959   « Enregistrement réalisé en / Recording : Juilley / July 1959 »
 
 Wolfgang Amadeus Mozart, English Chamber Orchestra, Murray Perahia, Radu Lupu — Concertos For Two & Three Pianos - Andante And Variations For Four Hands In G Major, K. 501 - Fantasia In F Minor, K. 608 (édition 7981634)
     1988 – 1990   « Recorded at Snape Maltings Concert Hall, Snape, England, June 23 & 24, 1988 (K. 242/365); Abbey Road Studio 1, London, June 27&30, 1990 (K. 501/608) »

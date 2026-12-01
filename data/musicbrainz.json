@@ -1,4 +1,16 @@
 {
+ "1000096": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
+  "images": [],
+  "maj": "2026-12-01",
+  "methode": "aucune",
+  "nb_plages": 34,
+  "oeuvres": null,
+  "release": null,
+  "version": 14
+ },
  "10002045": {
   "annees_enregistrement": [
    1955,
@@ -1387,13 +1399,16 @@
   "version": 14
  },
  "10165463": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 12,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "10167249": {
   "annee_parution": null,
@@ -3417,13 +3432,16 @@
   "version": 5
  },
  "10564650": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 27,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "10602519": {
   "annee_parution": 2001,
@@ -7724,6 +7742,18 @@
   "release": "7c9dfcc3-54fb-4f63-ac79-068a746f6bfb",
   "version": 5
  },
+ "11549459": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
+  "images": [],
+  "maj": "2026-12-01",
+  "methode": "aucune",
+  "nb_plages": 30,
+  "oeuvres": null,
+  "release": null,
+  "version": 14
+ },
  "1158558": {
   "annee_parution": 1998,
   "annees_enregistrement": null,
@@ -8353,22 +8383,28 @@
   "version": 4
  },
  "11821235": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 23,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "11908366": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 12,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "1207358": {
   "annee_parution": 1998,
@@ -10080,13 +10116,16 @@
   "version": 4
  },
  "12487094": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 9,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "12515270": {
   "annees_enregistrement": null,
@@ -34706,13 +34745,16 @@
   "version": 4
  },
  "13567090": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 15,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "13567589": {
   "annee_parution": 1988,
@@ -38225,13 +38267,16 @@
   "version": 14
  },
  "14092159": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 6,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "14157154": {
   "annee_parution": null,
@@ -38607,13 +38652,16 @@
   "version": 14
  },
  "14462014": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 15,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "14464478": {
   "annee_parution": 1992,
@@ -39879,13 +39927,34 @@
   "version": 5
  },
  "14699850": {
-  "images": [],
-  "maj": "2026-11-01",
-  "methode": "aucune",
+  "annee_parution": 2016,
+  "annees_enregistrement": null,
+  "durees": [
+   433000,
+   550000,
+   207000,
+   476000,
+   252000,
+   262000,
+   355000,
+   233000,
+   492000,
+   197000
+  ],
+  "images": [
+   {
+    "miniature": "https://coverartarchive.org/release/7c0cda80-e5b9-4a33-bbaa-6ceb9b777197/24380527656-250.jpg",
+    "original": "https://coverartarchive.org/release/7c0cda80-e5b9-4a33-bbaa-6ceb9b777197/24380527656.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/7c0cda80-e5b9-4a33-bbaa-6ceb9b777197/24380527656-1200.jpg"
+   }
+  ],
+  "maj": "2026-12-01",
+  "methode": "edition",
   "nb_plages": 10,
   "oeuvres": null,
-  "release": null,
-  "version": 2
+  "release": "7c0cda80-e5b9-4a33-bbaa-6ceb9b777197",
+  "version": 14
  },
  "14758820": {
   "annees_enregistrement": null,
@@ -40077,13 +40146,16 @@
   "version": 5
  },
  "14892080": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 23,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "15087615": {
   "annee_parution": null,
@@ -40774,13 +40846,16 @@
   "version": 5
  },
  "15643794": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 9,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "15670909": {
   "annee_parution": 1991,
@@ -42068,13 +42143,16 @@
   "version": 11
  },
  "15970155": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 28,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "16003225": {
   "annees_enregistrement": [
@@ -46199,13 +46277,16 @@
   "version": 5
  },
  "18769333": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 19,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "18823477": {
   "annee_parution": 1998,
@@ -46266,13 +46347,16 @@
   "version": 5
  },
  "19128700": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 24,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "19533991": {
   "annee_parution": 1992,
@@ -50904,13 +50988,16 @@
   "version": 14
  },
  "20485585": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 8,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "2050803": {
   "annees_enregistrement": null,
@@ -70157,13 +70244,16 @@
   "version": 5
  },
  "20949256": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 11,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "2110092": {
   "annees_enregistrement": [
@@ -70287,6 +70377,390 @@
   ],
   "release": "cbaf7f7d-bc37-4ef3-a714-5825af05f2c9",
   "version": 4
+ },
+ "2116866": {
+  "annee_parution": 1994,
+  "annees_enregistrement": [
+   1993,
+   1993
+  ],
+  "durees": [
+   290000,
+   62000,
+   566000,
+   248560,
+   61106,
+   360333,
+   103000,
+   493000,
+   36826,
+   159173,
+   41666,
+   286333,
+   128000,
+   215000,
+   337000,
+   69200,
+   446533,
+   134266,
+   488933,
+   53066
+  ],
+  "images": [
+   {
+    "miniature": "https://coverartarchive.org/release/6180d314-c1c0-4e1f-a579-69ec745fabe8/15447042905-250.jpg",
+    "original": "https://coverartarchive.org/release/6180d314-c1c0-4e1f-a579-69ec745fabe8/15447042905.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/6180d314-c1c0-4e1f-a579-69ec745fabe8/15447042905-1200.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/6180d314-c1c0-4e1f-a579-69ec745fabe8/19940731777-250.jpg",
+    "original": "https://coverartarchive.org/release/6180d314-c1c0-4e1f-a579-69ec745fabe8/19940731777.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/6180d314-c1c0-4e1f-a579-69ec745fabe8/19940731777-1200.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/6180d314-c1c0-4e1f-a579-69ec745fabe8/19940732418-250.jpg",
+    "original": "https://coverartarchive.org/release/6180d314-c1c0-4e1f-a579-69ec745fabe8/19940732418.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/6180d314-c1c0-4e1f-a579-69ec745fabe8/19940732418-1200.jpg"
+   }
+  ],
+  "maj": "2026-12-01",
+  "methode": "edition",
+  "nb_plages": 20,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Anne Sofie von Otter",
+     "Musica Antiqua Köln",
+     "Reinhard Goebel"
+    ],
+    "compositeur": "George Frideric Handel",
+    "id": "41bd5be0-4e1f-4480-a03f-d1831997f5b7",
+    "parente": null,
+    "roles": {
+     "Anne Sofie von Otter": "mezzo-soprano vocals",
+     "Reinhard Goebel": "conductor"
+    },
+    "titre": "Haec est Regina virginum, HWV 235"
+   },
+   {
+    "artistes": [
+     "Anne Sofie von Otter",
+     "Musica Antiqua Köln",
+     "Reinhard Goebel"
+    ],
+    "compositeur": "George Frideric Handel",
+    "id": "3ba20d68-bf41-46ff-be80-432950588426",
+    "parente": null,
+    "roles": {
+     "Anne Sofie von Otter": "mezzo-soprano vocals",
+     "Reinhard Goebel": "conductor"
+    },
+    "titre": "Ah! che troppo ineguali, HWV 230"
+   },
+   {
+    "artistes": [
+     "Anne Sofie von Otter",
+     "Musica Antiqua Köln",
+     "Reinhard Goebel"
+    ],
+    "compositeur": "George Frideric Handel",
+    "id": "3ba20d68-bf41-46ff-be80-432950588426",
+    "parente": null,
+    "roles": {
+     "Anne Sofie von Otter": "mezzo-soprano vocals",
+     "Reinhard Goebel": "conductor"
+    },
+    "titre": "Ah! che troppo ineguali, HWV 230"
+   },
+   {
+    "artistes": [
+     "Anne Sofie von Otter",
+     "Musica Antiqua Köln",
+     "Reinhard Goebel"
+    ],
+    "compositeur": "George Frideric Handel",
+    "id": "c426cb87-bd79-443c-9f49-b5e885d76100",
+    "parente": null,
+    "roles": {
+     "Anne Sofie von Otter": "mezzo-soprano vocals",
+     "Reinhard Goebel": "conductor"
+    },
+    "titre": "Donna, che in ciel, HWV 233"
+   },
+   {
+    "artistes": [
+     "Anne Sofie von Otter",
+     "Musica Antiqua Köln",
+     "Reinhard Goebel"
+    ],
+    "compositeur": "George Frideric Handel",
+    "id": "c426cb87-bd79-443c-9f49-b5e885d76100",
+    "parente": null,
+    "roles": {
+     "Anne Sofie von Otter": "mezzo-soprano vocals",
+     "Reinhard Goebel": "conductor"
+    },
+    "titre": "Donna, che in ciel, HWV 233"
+   },
+   {
+    "artistes": [
+     "Anne Sofie von Otter",
+     "Musica Antiqua Köln",
+     "Reinhard Goebel"
+    ],
+    "compositeur": "George Frideric Handel",
+    "id": "c426cb87-bd79-443c-9f49-b5e885d76100",
+    "parente": null,
+    "roles": {
+     "Anne Sofie von Otter": "mezzo-soprano vocals",
+     "Reinhard Goebel": "conductor"
+    },
+    "titre": "Donna, che in ciel, HWV 233"
+   },
+   {
+    "artistes": [
+     "Anne Sofie von Otter",
+     "Musica Antiqua Köln",
+     "Reinhard Goebel"
+    ],
+    "compositeur": "George Frideric Handel",
+    "id": "c426cb87-bd79-443c-9f49-b5e885d76100",
+    "parente": null,
+    "roles": {
+     "Anne Sofie von Otter": "mezzo-soprano vocals",
+     "Reinhard Goebel": "conductor"
+    },
+    "titre": "Donna, che in ciel, HWV 233"
+   },
+   {
+    "artistes": [
+     "Anne Sofie von Otter",
+     "Musica Antiqua Köln",
+     "Reinhard Goebel"
+    ],
+    "compositeur": "George Frideric Handel",
+    "id": "c426cb87-bd79-443c-9f49-b5e885d76100",
+    "parente": null,
+    "roles": {
+     "Anne Sofie von Otter": "mezzo-soprano vocals",
+     "Reinhard Goebel": "conductor"
+    },
+    "titre": "Donna, che in ciel, HWV 233"
+   },
+   {
+    "artistes": [
+     "Anne Sofie von Otter",
+     "Musica Antiqua Köln",
+     "Reinhard Goebel"
+    ],
+    "compositeur": "George Frideric Handel",
+    "id": "c426cb87-bd79-443c-9f49-b5e885d76100",
+    "parente": null,
+    "roles": {
+     "Anne Sofie von Otter": "mezzo-soprano vocals",
+     "Reinhard Goebel": "conductor"
+    },
+    "titre": "Donna, che in ciel, HWV 233"
+   },
+   {
+    "artistes": [
+     "Anne Sofie von Otter",
+     "Musica Antiqua Köln",
+     "Reinhard Goebel"
+    ],
+    "compositeur": "George Frideric Handel",
+    "id": "c426cb87-bd79-443c-9f49-b5e885d76100",
+    "parente": null,
+    "roles": {
+     "Anne Sofie von Otter": "mezzo-soprano vocals",
+     "Reinhard Goebel": "conductor"
+    },
+    "titre": "Donna, che in ciel, HWV 233"
+   },
+   {
+    "artistes": [
+     "Anne Sofie von Otter",
+     "Musica Antiqua Köln",
+     "Reinhard Goebel"
+    ],
+    "compositeur": "George Frideric Handel",
+    "id": "c426cb87-bd79-443c-9f49-b5e885d76100",
+    "parente": null,
+    "roles": {
+     "Anne Sofie von Otter": "mezzo-soprano vocals",
+     "Reinhard Goebel": "conductor"
+    },
+    "titre": "Donna, che in ciel, HWV 233"
+   },
+   {
+    "artistes": [
+     "Anne Sofie von Otter",
+     "Musica Antiqua Köln",
+     "Reinhard Goebel",
+     "Dagmar Brinken",
+     "Konrad Buers",
+     "Frank Fabian",
+     "Michael Gräf",
+     "Christoph Heimbucher",
+     "Bernd Heyder",
+     "Susanne Jötten",
+     "Stephan MacLeod",
+     "Andrea Mutert",
+     "Claudia Rott",
+     "Christina Schulz",
+     "Florian Simson",
+     "Helga Späth",
+     "Andrea Wahl"
+    ],
+    "compositeur": "George Frideric Handel",
+    "id": "c426cb87-bd79-443c-9f49-b5e885d76100",
+    "parente": null,
+    "roles": {
+     "Andrea Mutert": "alto vocals",
+     "Andrea Wahl": "alto vocals",
+     "Anne Sofie von Otter": "mezzo-soprano vocals",
+     "Bernd Heyder": "bass vocals",
+     "Christina Schulz": "soprano vocals",
+     "Christoph Heimbucher": "bass vocals",
+     "Claudia Rott": "soprano vocals",
+     "Dagmar Brinken": "alto vocals",
+     "Florian Simson": "tenor vocals",
+     "Frank Fabian": "tenor vocals",
+     "Helga Späth": "soprano vocals",
+     "Konrad Buers": "tenor vocals",
+     "Michael Gräf": "bass vocals",
+     "Reinhard Goebel": "conductor",
+     "Stephan MacLeod": "bass vocals",
+     "Susanne Jötten": "soprano vocals"
+    },
+    "titre": "Donna, che in ciel, HWV 233"
+   },
+   {
+    "artistes": [
+     "Anne Sofie von Otter",
+     "Musica Antiqua Köln",
+     "Reinhard Goebel"
+    ],
+    "compositeur": "Giovanni Battista Ferrandini",
+    "id": "b2a6589f-015e-413b-93a0-4e245e04eb51",
+    "parente": null,
+    "roles": {
+     "Anne Sofie von Otter": "mezzo-soprano vocals",
+     "Reinhard Goebel": "conductor"
+    },
+    "titre": "Il pianto di Maria, HWV 234"
+   },
+   {
+    "artistes": [
+     "Anne Sofie von Otter",
+     "Musica Antiqua Köln",
+     "Reinhard Goebel"
+    ],
+    "compositeur": "Giovanni Battista Ferrandini",
+    "id": "b2a6589f-015e-413b-93a0-4e245e04eb51",
+    "parente": null,
+    "roles": {
+     "Anne Sofie von Otter": "mezzo-soprano vocals",
+     "Reinhard Goebel": "conductor"
+    },
+    "titre": "Il pianto di Maria, HWV 234"
+   },
+   {
+    "artistes": [
+     "Anne Sofie von Otter",
+     "Musica Antiqua Köln",
+     "Reinhard Goebel"
+    ],
+    "compositeur": "Giovanni Battista Ferrandini",
+    "id": "b2a6589f-015e-413b-93a0-4e245e04eb51",
+    "parente": null,
+    "roles": {
+     "Anne Sofie von Otter": "mezzo-soprano vocals",
+     "Reinhard Goebel": "conductor"
+    },
+    "titre": "Il pianto di Maria, HWV 234"
+   },
+   {
+    "artistes": [
+     "Anne Sofie von Otter",
+     "Musica Antiqua Köln",
+     "Reinhard Goebel"
+    ],
+    "compositeur": "Giovanni Battista Ferrandini",
+    "id": "b2a6589f-015e-413b-93a0-4e245e04eb51",
+    "parente": null,
+    "roles": {
+     "Anne Sofie von Otter": "mezzo-soprano vocals",
+     "Reinhard Goebel": "conductor"
+    },
+    "titre": "Il pianto di Maria, HWV 234"
+   },
+   {
+    "artistes": [
+     "Anne Sofie von Otter",
+     "Musica Antiqua Köln",
+     "Reinhard Goebel"
+    ],
+    "compositeur": "Giovanni Battista Ferrandini",
+    "id": "b2a6589f-015e-413b-93a0-4e245e04eb51",
+    "parente": null,
+    "roles": {
+     "Anne Sofie von Otter": "mezzo-soprano vocals",
+     "Reinhard Goebel": "conductor"
+    },
+    "titre": "Il pianto di Maria, HWV 234"
+   },
+   {
+    "artistes": [
+     "Anne Sofie von Otter",
+     "Musica Antiqua Köln",
+     "Reinhard Goebel"
+    ],
+    "compositeur": "Giovanni Battista Ferrandini",
+    "id": "b2a6589f-015e-413b-93a0-4e245e04eb51",
+    "parente": null,
+    "roles": {
+     "Anne Sofie von Otter": "mezzo-soprano vocals",
+     "Reinhard Goebel": "conductor"
+    },
+    "titre": "Il pianto di Maria, HWV 234"
+   },
+   {
+    "artistes": [
+     "Anne Sofie von Otter",
+     "Musica Antiqua Köln",
+     "Reinhard Goebel"
+    ],
+    "compositeur": "Giovanni Battista Ferrandini",
+    "id": "b2a6589f-015e-413b-93a0-4e245e04eb51",
+    "parente": null,
+    "roles": {
+     "Anne Sofie von Otter": "mezzo-soprano vocals",
+     "Reinhard Goebel": "conductor"
+    },
+    "titre": "Il pianto di Maria, HWV 234"
+   },
+   {
+    "artistes": [
+     "Anne Sofie von Otter",
+     "Musica Antiqua Köln",
+     "Reinhard Goebel"
+    ],
+    "compositeur": "Giovanni Battista Ferrandini",
+    "id": "b2a6589f-015e-413b-93a0-4e245e04eb51",
+    "parente": null,
+    "roles": {
+     "Anne Sofie von Otter": "mezzo-soprano vocals",
+     "Reinhard Goebel": "conductor"
+    },
+    "titre": "Il pianto di Maria, HWV 234"
+   }
+  ],
+  "release": "6180d314-c1c0-4e1f-a579-69ec745fabe8",
+  "version": 14
  },
  "2129302": {
   "annee_parution": 1988,
@@ -70706,13 +71180,16 @@
   "version": 11
  },
  "21442324": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 7,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "2156676": {
   "annee_parution": 1999,
@@ -71100,13 +71577,16 @@
   "version": 14
  },
  "22144207": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 23,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "2228994": {
   "annees_enregistrement": null,
@@ -72465,13 +72945,16 @@
   "version": 4
  },
  "22909949": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 13,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "230457": {
   "annee_parution": null,
@@ -73043,13 +73526,16 @@
   "version": 14
  },
  "23866520": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 14,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "2394117": {
   "annee_parution": 2009,
@@ -74692,13 +75178,16 @@
   "version": 14
  },
  "2514215": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 18,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "2521976": {
   "annees_enregistrement": [
@@ -76032,13 +76521,355 @@
   "version": 14
  },
  "26513576": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 15,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
+ },
+ "26564075": {
+  "annee_parution": null,
+  "annees_enregistrement": [
+   1993,
+   1994
+  ],
+  "durees": [
+   442000,
+   118000,
+   310000,
+   189000,
+   225000,
+   180000,
+   112000,
+   338000,
+   91000,
+   273000,
+   362000,
+   430000,
+   412000,
+   222000,
+   190000
+  ],
+  "images": [
+   {
+    "miniature": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/21855121916-250.jpg",
+    "original": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/21855121916.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/21855121916-1200.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/22771216423-250.jpg",
+    "original": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/22771216423.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/22771216423-1200.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/36019535754-250.jpg",
+    "original": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/36019535754.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/36019535754-1200.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/36019536097-250.jpg",
+    "original": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/36019536097.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/36019536097-1200.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/36019536514-250.jpg",
+    "original": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/36019536514.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/36019536514-1200.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/36019537098-250.jpg",
+    "original": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/36019537098.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/36019537098-1200.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/36019537445-250.jpg",
+    "original": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/36019537445.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/36019537445-1200.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/36019537747-250.jpg",
+    "original": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/36019537747.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/36019537747-1200.jpg"
+   }
+  ],
+  "maj": "2026-12-01",
+  "methode": "edition",
+  "nb_plages": 15,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Ольга Бородина",
+     "Vladimir Mostovoy",
+     "St. Petersburg Chamber Choir",
+     "Николай Корнев"
+    ],
+    "compositeur": "Сергей Васильевич Рахманинов",
+    "id": "b0d23c87-c845-4989-b2c6-38803fcee6db",
+    "parente": null,
+    "roles": {
+     "St. Petersburg Chamber Choir": "vocals",
+     "Vladimir Mostovoy": "tenor vocals",
+     "Николай Корнев": "conductor",
+     "Ольга Бородина": "mezzo-soprano vocals"
+    },
+    "titre": "Всенощное бдение, op. 37"
+   },
+   {
+    "artistes": [
+     "Ольга Бородина",
+     "Vladimir Mostovoy",
+     "St. Petersburg Chamber Choir",
+     "Николай Корнев"
+    ],
+    "compositeur": "Сергей Васильевич Рахманинов",
+    "id": "b0d23c87-c845-4989-b2c6-38803fcee6db",
+    "parente": null,
+    "roles": {
+     "St. Petersburg Chamber Choir": "vocals",
+     "Vladimir Mostovoy": "tenor vocals",
+     "Николай Корнев": "conductor",
+     "Ольга Бородина": "mezzo-soprano vocals"
+    },
+    "titre": "Всенощное бдение, op. 37"
+   },
+   {
+    "artistes": [
+     "Ольга Бородина",
+     "Vladimir Mostovoy",
+     "St. Petersburg Chamber Choir",
+     "Николай Корнев"
+    ],
+    "compositeur": "Сергей Васильевич Рахманинов",
+    "id": "b0d23c87-c845-4989-b2c6-38803fcee6db",
+    "parente": null,
+    "roles": {
+     "St. Petersburg Chamber Choir": "vocals",
+     "Vladimir Mostovoy": "tenor vocals",
+     "Николай Корнев": "conductor",
+     "Ольга Бородина": "mezzo-soprano vocals"
+    },
+    "titre": "Всенощное бдение, op. 37"
+   },
+   {
+    "artistes": [
+     "Ольга Бородина",
+     "Vladimir Mostovoy",
+     "St. Petersburg Chamber Choir",
+     "Николай Корнев"
+    ],
+    "compositeur": "Сергей Васильевич Рахманинов",
+    "id": "b0d23c87-c845-4989-b2c6-38803fcee6db",
+    "parente": null,
+    "roles": {
+     "St. Petersburg Chamber Choir": "vocals",
+     "Vladimir Mostovoy": "tenor vocals",
+     "Николай Корнев": "conductor",
+     "Ольга Бородина": "mezzo-soprano vocals"
+    },
+    "titre": "Всенощное бдение, op. 37"
+   },
+   {
+    "artistes": [
+     "Ольга Бородина",
+     "Vladimir Mostovoy",
+     "St. Petersburg Chamber Choir",
+     "Николай Корнев"
+    ],
+    "compositeur": "Сергей Васильевич Рахманинов",
+    "id": "b0d23c87-c845-4989-b2c6-38803fcee6db",
+    "parente": null,
+    "roles": {
+     "St. Petersburg Chamber Choir": "vocals",
+     "Vladimir Mostovoy": "tenor vocals",
+     "Николай Корнев": "conductor",
+     "Ольга Бородина": "mezzo-soprano vocals"
+    },
+    "titre": "Всенощное бдение, op. 37"
+   },
+   {
+    "artistes": [
+     "Ольга Бородина",
+     "Vladimir Mostovoy",
+     "St. Petersburg Chamber Choir",
+     "Николай Корнев"
+    ],
+    "compositeur": "Сергей Васильевич Рахманинов",
+    "id": "b0d23c87-c845-4989-b2c6-38803fcee6db",
+    "parente": null,
+    "roles": {
+     "St. Petersburg Chamber Choir": "vocals",
+     "Vladimir Mostovoy": "tenor vocals",
+     "Николай Корнев": "conductor",
+     "Ольга Бородина": "mezzo-soprano vocals"
+    },
+    "titre": "Всенощное бдение, op. 37"
+   },
+   {
+    "artistes": [
+     "Ольга Бородина",
+     "Vladimir Mostovoy",
+     "St. Petersburg Chamber Choir",
+     "Николай Корнев"
+    ],
+    "compositeur": "Сергей Васильевич Рахманинов",
+    "id": "b0d23c87-c845-4989-b2c6-38803fcee6db",
+    "parente": null,
+    "roles": {
+     "St. Petersburg Chamber Choir": "vocals",
+     "Vladimir Mostovoy": "tenor vocals",
+     "Николай Корнев": "conductor",
+     "Ольга Бородина": "mezzo-soprano vocals"
+    },
+    "titre": "Всенощное бдение, op. 37"
+   },
+   {
+    "artistes": [
+     "Ольга Бородина",
+     "Vladimir Mostovoy",
+     "St. Petersburg Chamber Choir",
+     "Николай Корнев"
+    ],
+    "compositeur": "Сергей Васильевич Рахманинов",
+    "id": "b0d23c87-c845-4989-b2c6-38803fcee6db",
+    "parente": null,
+    "roles": {
+     "St. Petersburg Chamber Choir": "vocals",
+     "Vladimir Mostovoy": "tenor vocals",
+     "Николай Корнев": "conductor",
+     "Ольга Бородина": "mezzo-soprano vocals"
+    },
+    "titre": "Всенощное бдение, op. 37"
+   },
+   {
+    "artistes": [
+     "St. Petersburg Chamber Choir",
+     "Николай Корнев",
+     "Ольга Бородина",
+     "Vladimir Mostovoy"
+    ],
+    "compositeur": "Сергей Васильевич Рахманинов",
+    "id": "b0d23c87-c845-4989-b2c6-38803fcee6db",
+    "parente": null,
+    "roles": {
+     "St. Petersburg Chamber Choir": "choir vocals",
+     "Vladimir Mostovoy": "tenor vocals",
+     "Николай Корнев": "conductor",
+     "Ольга Бородина": "mezzo-soprano vocals"
+    },
+    "titre": "Всенощное бдение, op. 37"
+   },
+   {
+    "artistes": [
+     "St. Petersburg Chamber Choir",
+     "Николай Корнев"
+    ],
+    "compositeur": "Сергей Васильевич Рахманинов",
+    "id": "fad2ed54-95c8-42a8-be72-b7e968c5ecec",
+    "parente": null,
+    "roles": {
+     "St. Petersburg Chamber Choir": "choir vocals",
+     "Николай Корнев": "conductor"
+    },
+    "titre": "Liturgy of St. John Chrysostom, op. 31"
+   },
+   {
+    "artistes": [
+     "St. Petersburg Chamber Choir",
+     "Николай Корнев"
+    ],
+    "compositeur": "Сергей Васильевич Рахманинов",
+    "id": "fad2ed54-95c8-42a8-be72-b7e968c5ecec",
+    "parente": null,
+    "roles": {
+     "St. Petersburg Chamber Choir": "choir vocals",
+     "Николай Корнев": "conductor"
+    },
+    "titre": "Liturgy of St. John Chrysostom, op. 31"
+   },
+   {
+    "artistes": [
+     "Alexander Ranne",
+     "Sergey Tsipcalo",
+     "St. Petersburg Chamber Choir",
+     "Николай Корнев"
+    ],
+    "compositeur": "Сергей Васильевич Рахманинов",
+    "id": "fad2ed54-95c8-42a8-be72-b7e968c5ecec",
+    "parente": null,
+    "roles": {
+     "Alexander Ranne": "tenor vocals",
+     "Sergey Tsipcalo": "baritone vocals",
+     "St. Petersburg Chamber Choir": "choir vocals",
+     "Николай Корнев": "conductor"
+    },
+    "titre": "Liturgy of St. John Chrysostom, op. 31"
+   },
+   {
+    "artistes": [
+     "Alexander Ranne",
+     "Sergey Tsipcalo",
+     "St. Petersburg Chamber Choir",
+     "Николай Корнев"
+    ],
+    "compositeur": "Сергей Васильевич Рахманинов",
+    "id": "fad2ed54-95c8-42a8-be72-b7e968c5ecec",
+    "parente": null,
+    "roles": {
+     "Alexander Ranne": "tenor vocals",
+     "Sergey Tsipcalo": "baritone vocals",
+     "St. Petersburg Chamber Choir": "choir vocals",
+     "Николай Корнев": "conductor"
+    },
+    "titre": "Liturgy of St. John Chrysostom, op. 31"
+   },
+   {
+    "artistes": [
+     "Natalia Kornieva",
+     "St. Petersburg Chamber Choir",
+     "Николай Корнев"
+    ],
+    "compositeur": "Сергей Васильевич Рахманинов",
+    "id": "fad2ed54-95c8-42a8-be72-b7e968c5ecec",
+    "parente": null,
+    "roles": {
+     "Natalia Kornieva": "soprano vocals",
+     "St. Petersburg Chamber Choir": "choir vocals",
+     "Николай Корнев": "chorus master"
+    },
+    "titre": "Liturgy of St. John Chrysostom, op. 31"
+   },
+   {
+    "artistes": [
+     "Alexander Ranne",
+     "St. Petersburg Chamber Choir",
+     "Николай Корнев"
+    ],
+    "compositeur": "Сергей Васильевич Рахманинов",
+    "id": "fad2ed54-95c8-42a8-be72-b7e968c5ecec",
+    "parente": null,
+    "roles": {
+     "Alexander Ranne": "tenor vocals",
+     "St. Petersburg Chamber Choir": "choir vocals",
+     "Николай Корнев": "conductor"
+    },
+    "titre": "Liturgy of St. John Chrysostom, op. 31"
+   }
+  ],
+  "release": "02b4b1ea-b059-48e7-867a-41f35c4a173c",
+  "version": 14
  },
  "26574995": {
   "annee_parution": 2023,
@@ -78293,13 +79124,16 @@
   "version": 12
  },
  "2992592": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 9,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "29986834": {
   "images": [],
@@ -79808,13 +80642,28 @@
   "version": 5
  },
  "31263949": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 10,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
+ },
+ "31369123": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
+  "images": [],
+  "maj": "2026-12-01",
+  "methode": "aucune",
+  "nb_plages": 18,
+  "oeuvres": null,
+  "release": null,
+  "version": 14
  },
  "31546186": {
   "annee_parution": null,
@@ -79826,6 +80675,48 @@
   "nb_plages": 14,
   "oeuvres": null,
   "release": null,
+  "version": 14
+ },
+ "31603318": {
+  "annee_parution": 2024,
+  "annees_enregistrement": [
+   1961,
+   1961
+  ],
+  "durees": [
+   598000,
+   868000,
+   590000,
+   347000,
+   413000,
+   704000,
+   619000
+  ],
+  "images": [
+   {
+    "miniature": "https://coverartarchive.org/release/33bfcb1d-8f21-4fbf-8aee-ff714b02a924/39844167251-250.jpg",
+    "original": "https://coverartarchive.org/release/33bfcb1d-8f21-4fbf-8aee-ff714b02a924/39844167251.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/33bfcb1d-8f21-4fbf-8aee-ff714b02a924/39844167251-1200.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/33bfcb1d-8f21-4fbf-8aee-ff714b02a924/39844169482-250.jpg",
+    "original": "https://coverartarchive.org/release/33bfcb1d-8f21-4fbf-8aee-ff714b02a924/39844169482.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/33bfcb1d-8f21-4fbf-8aee-ff714b02a924/39844169482-1200.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/33bfcb1d-8f21-4fbf-8aee-ff714b02a924/39844172380-250.jpg",
+    "original": "https://coverartarchive.org/release/33bfcb1d-8f21-4fbf-8aee-ff714b02a924/39844172380.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/33bfcb1d-8f21-4fbf-8aee-ff714b02a924/39844172380-1200.jpg"
+   }
+  ],
+  "maj": "2026-12-01",
+  "methode": "code_barre",
+  "nb_plages": 7,
+  "oeuvres": null,
+  "release": "33bfcb1d-8f21-4fbf-8aee-ff714b02a924",
   "version": 14
  },
  "31706591": {
@@ -82978,22 +83869,28 @@
   "version": 14
  },
  "33367019": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 6,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "33707808": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 25,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "33763557": {
   "annee_parution": 2003,
@@ -83367,13 +84264,16 @@
   "version": 5
  },
  "34224352": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 9,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "3428020": {
   "annee_parution": 1990,
@@ -83475,22 +84375,28 @@
   "version": 11
  },
  "34724037": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 18,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "34884392": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 16,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "3493036": {
   "annee_parution": null,
@@ -83795,13 +84701,16 @@
   "version": 5
  },
  "35615785": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 9,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "3571061": {
   "annee_parution": 2002,
@@ -84310,13 +85219,16 @@
   "version": 2
  },
  "36014728": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 9,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "36227095": {
   "images": [],
@@ -84400,13 +85312,16 @@
   "version": 8
  },
  "36751258": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 8,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "3687983": {
   "annees_enregistrement": [
@@ -84829,13 +85744,16 @@
   "version": 11
  },
  "37318365": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 13,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "37394148": {
   "annee_parution": null,
@@ -84943,13 +85861,16 @@
   "version": 14
  },
  "37583475": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 31,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "3809481": {
   "annee_parution": null,
@@ -86819,13 +87740,16 @@
   "version": 14
  },
  "4224187": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 25,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "4224257": {
   "annees_enregistrement": [
@@ -104279,6 +105203,195 @@
   "release": "47be2321-d594-4762-8190-e37531368151",
   "version": 4
  },
+ "4648513": {
+  "annee_parution": 1987,
+  "annees_enregistrement": [
+   1967,
+   1974
+  ],
+  "durees": [
+   487000,
+   541666,
+   241000,
+   378666,
+   400666,
+   564000,
+   241000,
+   179466,
+   217533
+  ],
+  "images": [
+   {
+    "miniature": "https://coverartarchive.org/release/00346d00-ef39-49ca-926c-cb7aac830f4d/25801626815-250.jpg",
+    "original": "https://coverartarchive.org/release/00346d00-ef39-49ca-926c-cb7aac830f4d/25801626815.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/00346d00-ef39-49ca-926c-cb7aac830f4d/25801626815-1200.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/00346d00-ef39-49ca-926c-cb7aac830f4d/16252421622-250.jpg",
+    "original": "https://coverartarchive.org/release/00346d00-ef39-49ca-926c-cb7aac830f4d/16252421622.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/00346d00-ef39-49ca-926c-cb7aac830f4d/16252421622-1200.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/00346d00-ef39-49ca-926c-cb7aac830f4d/25801580738-250.jpg",
+    "original": "https://coverartarchive.org/release/00346d00-ef39-49ca-926c-cb7aac830f4d/25801580738.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/00346d00-ef39-49ca-926c-cb7aac830f4d/25801580738-1200.jpg"
+   }
+  ],
+  "maj": "2026-12-01",
+  "methode": "edition",
+  "nb_plages": 9,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Martha Argerich",
+     "Berliner Philharmoniker",
+     "Claudio Abbado"
+    ],
+    "compositeur": "Maurice Ravel",
+    "id": "4b81c3ce-7c5e-3dbd-a0a5-d3744b867d2d",
+    "parente": {
+     "id": "191c0821-e4da-4333-afa5-e5ebe2497308",
+     "titre": "Piano Concerto in G major, M. 83"
+    },
+    "roles": {
+     "Claudio Abbado": "conductor",
+     "Martha Argerich": "piano"
+    },
+    "titre": "Piano Concerto in G major, M. 83: I. Allegramente"
+   },
+   {
+    "artistes": [
+     "Martha Argerich",
+     "Berliner Philharmoniker",
+     "Claudio Abbado"
+    ],
+    "compositeur": "Maurice Ravel",
+    "id": "9cd60669-5784-3eba-b475-871f7bbaa4cb",
+    "parente": {
+     "id": "191c0821-e4da-4333-afa5-e5ebe2497308",
+     "titre": "Piano Concerto in G major, M. 83"
+    },
+    "roles": {
+     "Claudio Abbado": "conductor",
+     "Martha Argerich": "piano"
+    },
+    "titre": "Piano Concerto in G major, M. 83: II. Adagio assai"
+   },
+   {
+    "artistes": [
+     "Martha Argerich",
+     "Berliner Philharmoniker",
+     "Claudio Abbado"
+    ],
+    "compositeur": "Maurice Ravel",
+    "id": "95399729-16ca-349c-93f5-c92666a299c1",
+    "parente": {
+     "id": "191c0821-e4da-4333-afa5-e5ebe2497308",
+     "titre": "Piano Concerto in G major, M. 83"
+    },
+    "roles": {
+     "Claudio Abbado": "conductor",
+     "Martha Argerich": "piano"
+    },
+    "titre": "Piano Concerto in G major, M. 83: III. Presto"
+   },
+   {
+    "artistes": [
+     "Martha Argerich"
+    ],
+    "compositeur": "Maurice Ravel",
+    "id": "e0b05037-708c-3a2f-83e5-25561e9e168d",
+    "parente": {
+     "id": "ecccf74c-4bd0-402c-8b7d-e3a4dd47ae08",
+     "titre": "Gaspard de la nuit (Trois poèmes pour piano d'après Aloysius Bertrand)"
+    },
+    "roles": {
+     "Martha Argerich": "piano"
+    },
+    "titre": "Gaspard de la nuit (Trois poèmes pour piano d'après Aloysius Bertrand): I. Ondine"
+   },
+   {
+    "artistes": [
+     "Martha Argerich"
+    ],
+    "compositeur": "Maurice Ravel",
+    "id": "56151945-72df-39a3-b9e1-e2c8c7fb6ce9",
+    "parente": {
+     "id": "ecccf74c-4bd0-402c-8b7d-e3a4dd47ae08",
+     "titre": "Gaspard de la nuit (Trois poèmes pour piano d'après Aloysius Bertrand)"
+    },
+    "roles": {
+     "Martha Argerich": "piano"
+    },
+    "titre": "Gaspard de la nuit (Trois poèmes pour piano d'après Aloysius Bertrand): II. Le Gibet"
+   },
+   {
+    "artistes": [
+     "Martha Argerich"
+    ],
+    "compositeur": "Maurice Ravel",
+    "id": "0733823f-530a-3da0-98a0-6d697b07474d",
+    "parente": {
+     "id": "ecccf74c-4bd0-402c-8b7d-e3a4dd47ae08",
+     "titre": "Gaspard de la nuit (Trois poèmes pour piano d'après Aloysius Bertrand)"
+    },
+    "roles": {
+     "Martha Argerich": "piano"
+    },
+    "titre": "Gaspard de la nuit (Trois poèmes pour piano d'après Aloysius Bertrand): III. Scarbo"
+   },
+   {
+    "artistes": [
+     "Martha Argerich"
+    ],
+    "compositeur": "Maurice Ravel",
+    "id": "3a14be5f-8c33-3c4e-bb43-6c148e0bee2d",
+    "parente": {
+     "id": "1b581055-38b8-444d-806a-d9d357b4bdaf",
+     "titre": "Sonatine"
+    },
+    "roles": {
+     "Martha Argerich": "piano"
+    },
+    "titre": "Sonatine: I. Modéré"
+   },
+   {
+    "artistes": [
+     "Martha Argerich"
+    ],
+    "compositeur": "Maurice Ravel",
+    "id": "ae99b5ef-ec85-321e-a4bd-9ce2279f6fe3",
+    "parente": {
+     "id": "1b581055-38b8-444d-806a-d9d357b4bdaf",
+     "titre": "Sonatine"
+    },
+    "roles": {
+     "Martha Argerich": "piano"
+    },
+    "titre": "Sonatine: II. Mouvement de menuet"
+   },
+   {
+    "artistes": [
+     "Martha Argerich"
+    ],
+    "compositeur": "Maurice Ravel",
+    "id": "9f528941-6bf2-3d03-aa96-48b698328c29",
+    "parente": {
+     "id": "1b581055-38b8-444d-806a-d9d357b4bdaf",
+     "titre": "Sonatine"
+    },
+    "roles": {
+     "Martha Argerich": "piano"
+    },
+    "titre": "Sonatine: III. Animé"
+   }
+  ],
+  "release": "00346d00-ef39-49ca-926c-cb7aac830f4d",
+  "version": 14
+ },
  "4658378": {
   "annee_parution": 2007,
   "annees_enregistrement": null,
@@ -105009,13 +106122,16 @@
   "version": 4
  },
  "4780223": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 19,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "4780740": {
   "annee_parution": 1988,
@@ -105425,6 +106541,18 @@
   ],
   "release": "c6cce39f-791e-3c65-914b-0fb09ca0e38e",
   "version": 5
+ },
+ "493104": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
+  "images": [],
+  "maj": "2026-12-01",
+  "methode": "aucune",
+  "nb_plages": 14,
+  "oeuvres": null,
+  "release": null,
+  "version": 14
  },
  "493612": {
   "annee_parution": 2003,
@@ -109198,13 +110326,16 @@
   "version": 5
  },
  "5569033": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 7,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "5575647": {
   "annee_parution": 1993,
@@ -110375,13 +111506,16 @@
   "version": 10
  },
  "5585885": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 9,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "5623621": {
   "annees_enregistrement": [
@@ -110507,13 +111641,16 @@
   "version": 4
  },
  "5663298": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 11,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "573716": {
   "annee_parution": 1998,
@@ -111260,6 +112397,257 @@
   "release": null,
   "version": 14
  },
+ "5945239": {
+  "annee_parution": null,
+  "annees_enregistrement": [
+   1966,
+   1966
+  ],
+  "durees": null,
+  "images": [],
+  "maj": "2026-12-01",
+  "methode": "album",
+  "nb_plages": 24,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Otis Redding"
+    ],
+    "compositeur": "Jerry Butler, Otis Redding",
+    "id": "a574d9bd-b3f3-3498-aa17-a21f2200d213",
+    "parente": null,
+    "titre": "I’ve Been Loving You Too Long"
+   },
+   {
+    "artistes": [
+     "Otis Redding"
+    ],
+    "compositeur": "Otis Redding",
+    "id": "b4604daa-dde1-3b97-9c3b-616f1f5eda55",
+    "parente": null,
+    "titre": "These Arms of Mine"
+   },
+   {
+    "artistes": [
+     "Otis Redding"
+    ],
+    "compositeur": "Naomi Neville",
+    "id": "6fd787db-6b7b-411b-ade6-4034603f7fd9",
+    "parente": null,
+    "titre": "Pain in My Heart"
+   },
+   {
+    "artistes": [
+     "Otis Redding"
+    ],
+    "compositeur": "Otis Redding",
+    "id": "62cd9af9-435f-3632-b885-f7d4685211a4",
+    "parente": null,
+    "titre": "Respect"
+   },
+   {
+    "artistes": [
+     "Otis Redding"
+    ],
+    "compositeur": "Steve Cropper, Otis Redding",
+    "id": "1b1091b7-603c-3b22-8c45-6e818b444ede",
+    "parente": null,
+    "titre": "Mr. Pitiful"
+   },
+   {
+    "artistes": [
+     "Otis Redding"
+    ],
+    "compositeur": "Joe Bihari, B.B. King",
+    "id": "373790c8-380d-3236-b591-837a40336595",
+    "parente": null,
+    "titre": "Rock Me Baby"
+   },
+   null,
+   {
+    "artistes": [
+     "Otis Redding"
+    ],
+    "compositeur": "Otis Redding",
+    "id": "964f8103-9cc3-4480-ab39-29690b5f3a89",
+    "parente": null,
+    "titre": "Security"
+   },
+   {
+    "artistes": [
+     "Otis Redding"
+    ],
+    "compositeur": "Richard Berry",
+    "id": "d09c6013-caa7-357a-946a-bae2c124e942",
+    "parente": {
+     "id": "68460f29-af35-45f4-a86d-f5a79efb3efd",
+     "titre": "Baby It’s You!"
+    },
+    "titre": "Louie Louie"
+   },
+   {
+    "artistes": [
+     "Otis Redding"
+    ],
+    "compositeur": "Smokey Robinson, Ronald White",
+    "id": "e8f22db4-6ee7-3c9c-a3ac-84d0f9215a1b",
+    "parente": null,
+    "titre": "My Girl"
+   },
+   {
+    "artistes": [
+     "Otis Redding"
+    ],
+    "compositeur": "Otis Redding",
+    "id": "4687cb45-4bf7-4d03-b075-f16e651746fe",
+    "parente": null,
+    "titre": "My Lover’s Prayer"
+   },
+   {
+    "artistes": [
+     "Otis Redding",
+     "Gilbert Caples",
+     "Steve Cropper",
+     "Donald “Duck” Dunn",
+     "Al Jackson, Jr.",
+     "Wayne Jackson",
+     "Andrew Love"
+    ],
+    "compositeur": "Chuck Willis",
+    "id": "690fc2fc-8502-4db0-a23b-36917c33e659",
+    "parente": null,
+    "roles": {
+     "Al Jackson, Jr.": "drums (drum set)",
+     "Andrew Love": "tenor saxophone",
+     "Donald “Duck” Dunn": "electric bass guitar",
+     "Gilbert Caples": "tenor saxophone",
+     "Otis Redding": "vocals",
+     "Steve Cropper": "guitar",
+     "Wayne Jackson": "trumpet"
+    },
+    "titre": "You’re Still My Baby"
+   },
+   null,
+   {
+    "artistes": [
+     "Otis Redding"
+    ],
+    "compositeur": "Otis Redding",
+    "id": "980182eb-61d8-4710-92c3-543b8bf90831",
+    "parente": null,
+    "titre": "I’m Coming Home"
+   },
+   {
+    "artistes": [
+     "Otis Redding"
+    ],
+    "compositeur": "Steve Cropper, David Porter, Otis Redding",
+    "id": "04a97e85-640d-44fb-80a0-67c551bc1648",
+    "parente": null,
+    "titre": "I’m Sick Y’all"
+   },
+   {
+    "artistes": [
+     "Otis Redding"
+    ],
+    "compositeur": "Otis Redding",
+    "id": "f1bd1622-9cff-31b9-8f6a-cc9b87202e23",
+    "parente": null,
+    "titre": "Ole Man Trouble"
+   },
+   {
+    "artistes": [
+     "Otis Redding"
+    ],
+    "compositeur": "Eddie Floyd, Booker T. Jones",
+    "id": "25b90602-65d7-4da4-882d-1323ef531a19",
+    "parente": null,
+    "titre": "I Love You More Than Words Can Say"
+   },
+   {
+    "artistes": [
+     "Otis Redding"
+    ],
+    "compositeur": "Billy Hill",
+    "id": "0670e9d1-fa2e-3aa7-b9df-74f0338d2f41",
+    "parente": null,
+    "titre": "The Glory of Love"
+   },
+   {
+    "artistes": [
+     "Otis Redding"
+    ],
+    "compositeur": "John Lennon, Paul McCartney",
+    "id": "a48b1cf5-345e-37a5-aac3-10b1e1b9b69b",
+    "parente": null,
+    "titre": "Day Tripper"
+   },
+   {
+    "artistes": [
+     "Otis Redding"
+    ],
+    "compositeur": "Sam Cooke",
+    "id": "5740e2cf-979d-32ca-8ff3-7036e0bf4cef",
+    "parente": null,
+    "titre": "Shake"
+   },
+   {
+    "artistes": [
+     "Otis Redding"
+    ],
+    "compositeur": "Otis Redding",
+    "id": "62fb58ab-f576-3c3d-adf7-74f2fb1cc5fc",
+    "parente": null,
+    "titre": "I Can’t Turn You Loose"
+   },
+   {
+    "artistes": [
+     "Otis Redding"
+    ],
+    "compositeur": "Lowell Fulson, Jimmy McCracklin",
+    "id": "8d630ea0-84f1-46a2-b383-1d0be09d9aa0",
+    "parente": null,
+    "titre": "Tramp"
+   },
+   {
+    "artistes": [
+     "Otis Redding"
+    ],
+    "compositeur": "Otis Redding",
+    "id": "8c084a67-96fb-4478-8b16-58750f836133",
+    "parente": null,
+    "titre": "Hawg for You"
+   },
+   {
+    "artistes": [
+     "Otis Redding",
+     "Gil Caple",
+     "Steve Cropper",
+     "Donald “Duck” Dunn",
+     "Al Jackson, Jr.",
+     "Wayne Jackson",
+     "Booker T. Jones",
+     "Andrew Love"
+    ],
+    "compositeur": "Harry M. Woods",
+    "id": "8bb1de84-474b-3092-a779-5c21c77a77be",
+    "parente": null,
+    "roles": {
+     "Al Jackson, Jr.": "drums (drum set)",
+     "Andrew Love": "tenor saxophone",
+     "Booker T. Jones": "organ",
+     "Donald “Duck” Dunn": "bass guitar",
+     "Gil Caple": "tenor saxophone",
+     "Otis Redding": "vocals",
+     "Steve Cropper": "guitar",
+     "Wayne Jackson": "trumpet"
+    },
+    "titre": "Try a Little Tenderness"
+   }
+  ],
+  "release": "0a47e7ba-eca9-4971-97d0-a8da36251a69",
+  "version": 14
+ },
  "5965929": {
   "annee_parution": 1995,
   "annees_enregistrement": [
@@ -111369,13 +112757,16 @@
   "version": 11
  },
  "6070583": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 16,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "6143092": {
   "annee_parution": 1988,
@@ -119376,13 +120767,16 @@
   "version": 5
  },
  "6478348": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 12,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "6517195": {
   "annee_parution": 2015,
@@ -121235,13 +122629,28 @@
   "version": 10
  },
  "666189": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 30,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
+ },
+ "6716579": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
+  "images": [],
+  "maj": "2026-12-01",
+  "methode": "aucune",
+  "nb_plages": 6,
+  "oeuvres": null,
+  "release": null,
+  "version": 14
  },
  "6751716": {
   "annees_enregistrement": [
@@ -122507,22 +123916,28 @@
   "version": 14
  },
  "6957128": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 14,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "6998918": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 47,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "7002653": {
   "annees_enregistrement": [
@@ -122844,13 +124259,16 @@
   "version": 8
  },
  "7034057": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 13,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "7055920": {
   "images": [],
@@ -122922,13 +124340,16 @@
   "version": 14
  },
  "7155380": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 14,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "716122": {
   "annees_enregistrement": null,
@@ -125365,13 +126786,19 @@
   "version": 14
  },
  "7809501": {
+  "annee_parution": 2012,
+  "annees_enregistrement": [
+   1974,
+   1979
+  ],
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
-  "methode": "aucune",
+  "maj": "2026-12-01",
+  "methode": "edition",
   "nb_plages": 11,
   "oeuvres": null,
-  "release": null,
-  "version": 2
+  "release": "40b6c1f8-5c63-4118-a323-c18e037e07c2",
+  "version": 14
  },
  "7881553": {
   "annee_parution": 1990,
@@ -126145,13 +127572,16 @@
   "version": 11
  },
  "7981634": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 15,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "7984655": {
   "annee_parution": 1983,
@@ -126714,13 +128144,16 @@
   "version": 2
  },
  "8049334": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 20,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "804977": {
   "annee_parution": 2006,
@@ -126827,6 +128260,335 @@
    null
   ],
   "release": "f86f595d-0211-4ac7-9e1f-a99634215fe0",
+  "version": 14
+ },
+ "8067173": {
+  "annee_parution": 2013,
+  "annees_enregistrement": null,
+  "durees": [
+   203120,
+   186546,
+   138146,
+   271520,
+   159346,
+   249320,
+   186213,
+   117226,
+   471520,
+   205040,
+   204333,
+   122893,
+   374080,
+   184386,
+   122533,
+   175853,
+   304680,
+   253600
+  ],
+  "images": [],
+  "maj": "2026-12-01",
+  "methode": "code_barre",
+  "nb_plages": 18,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Natalie Dessay",
+     "Pierre Boussaguet",
+     "François Laizeau",
+     "Michel Legrand"
+    ],
+    "compositeur": "Michel Legrand",
+    "id": "4ad9bf11-b6b0-4ca5-8c6c-05316aac058a",
+    "parente": null,
+    "roles": {
+     "François Laizeau": "membranophone",
+     "Michel Legrand": "piano",
+     "Natalie Dessay": "soprano vocals",
+     "Pierre Boussaguet": "double bass"
+    },
+    "titre": "Chanson de Delphine"
+   },
+   {
+    "artistes": [
+     "Natalie Dessay",
+     "Pierre Boussaguet",
+     "François Laizeau",
+     "Michel Legrand"
+    ],
+    "compositeur": "Michel Legrand",
+    "id": "e39fbcad-9908-3057-95aa-201703d8dce6",
+    "parente": null,
+    "roles": {
+     "François Laizeau": "membranophone",
+     "Michel Legrand": "piano",
+     "Natalie Dessay": "soprano vocals",
+     "Pierre Boussaguet": "double bass"
+    },
+    "titre": "Le Cinéma"
+   },
+   {
+    "artistes": [
+     "Natalie Dessay",
+     "Pierre Boussaguet",
+     "François Laizeau",
+     "Michel Legrand"
+    ],
+    "compositeur": "Michel Legrand",
+    "id": "9586d478-d4b4-4689-a1c3-18278bd89d6f",
+    "parente": null,
+    "roles": {
+     "François Laizeau": "membranophone",
+     "Michel Legrand": "piano",
+     "Natalie Dessay": "lead vocals",
+     "Pierre Boussaguet": "double bass"
+    },
+    "titre": "Chanson de Delphine à Lancien"
+   },
+   {
+    "artistes": [
+     "Natalie Dessay",
+     "Pierre Boussaguet",
+     "François Laizeau",
+     "Michel Legrand"
+    ],
+    "compositeur": "Michel Legrand",
+    "id": "f97627fd-a5ed-3065-b092-ba40b77b108b",
+    "parente": null,
+    "roles": {
+     "François Laizeau": "membranophone",
+     "Michel Legrand": "piano",
+     "Natalie Dessay": "lead vocals",
+     "Pierre Boussaguet": "double bass"
+    },
+    "titre": "Papa, Can You Hear Me?"
+   },
+   {
+    "artistes": [
+     "Natalie Dessay",
+     "Pierre Boussaguet",
+     "François Laizeau",
+     "Michel Legrand"
+    ],
+    "compositeur": "Michel Legrand",
+    "id": "059fa259-2787-4b72-bc8e-bf0d36f5156c",
+    "parente": null,
+    "roles": {
+     "François Laizeau": "membranophone",
+     "Michel Legrand": "piano",
+     "Natalie Dessay": "lead vocals",
+     "Pierre Boussaguet": "double bass"
+    },
+    "titre": "Recette pour un cake d’amour"
+   },
+   {
+    "artistes": [
+     "Natalie Dessay",
+     "Michel Legrand",
+     "Pierre Boussaguet",
+     "François Laizeau"
+    ],
+    "compositeur": "Eddie Barclay, Michel Legrand",
+    "id": "d1223752-e782-3ed3-96af-83d5870fb7eb",
+    "parente": null,
+    "roles": {
+     "François Laizeau": "membranophone",
+     "Michel Legrand": "piano",
+     "Natalie Dessay": "lead vocals",
+     "Pierre Boussaguet": "double bass"
+    },
+    "titre": "La Valse des lilas"
+   },
+   {
+    "artistes": [
+     "Natalie Dessay",
+     "Pierre Boussaguet",
+     "François Laizeau",
+     "Michel Legrand"
+    ],
+    "compositeur": "Michel Legrand",
+    "id": "bb0a80d2-c606-3d13-9896-6dafed20006f",
+    "parente": null,
+    "roles": {
+     "François Laizeau": "membranophone",
+     "Michel Legrand": "piano",
+     "Natalie Dessay": "soprano vocals",
+     "Pierre Boussaguet": "double bass"
+    },
+    "titre": "Les Moulins de mon cœur"
+   },
+   {
+    "artistes": [
+     "Natalie Dessay",
+     "Pierre Boussaguet",
+     "François Laizeau",
+     "Michel Legrand"
+    ],
+    "compositeur": "Michel Legrand",
+    "id": "a58628da-e6cb-41da-a6e0-9de35b0042f8",
+    "parente": null,
+    "roles": {
+     "François Laizeau": "membranophone",
+     "Michel Legrand": "piano",
+     "Natalie Dessay": "lead vocals",
+     "Pierre Boussaguet": "double bass"
+    },
+    "titre": "L’Âme sœur à l’hameçon"
+   },
+   {
+    "artistes": [
+     "Natalie Dessay",
+     "Pierre Boussaguet",
+     "François Laizeau",
+     "Michel Legrand"
+    ],
+    "compositeur": "Michel Legrand",
+    "id": "0acc08e7-f020-33b0-b264-b8c356eb1fe5",
+    "parente": null,
+    "roles": {
+     "François Laizeau": "membranophone",
+     "Michel Legrand": "piano",
+     "Natalie Dessay": "lead vocals",
+     "Pierre Boussaguet": "double bass"
+    },
+    "titre": "What Are You Doing the Rest of Your Life?"
+   },
+   {
+    "artistes": [
+     "Natalie Dessay",
+     "Patricia Petibon",
+     "Pierre Boussaguet",
+     "François Laizeau",
+     "Michel Legrand"
+    ],
+    "compositeur": "Michel Legrand",
+    "id": "8ca66dae-c724-4a1e-8d6e-fd038b436dac",
+    "parente": null,
+    "roles": {
+     "François Laizeau": "membranophone",
+     "Michel Legrand": "piano",
+     "Natalie Dessay": "lead vocals",
+     "Patricia Petibon": "lead vocals",
+     "Pierre Boussaguet": "double bass"
+    },
+    "titre": "Chanson des jumelles"
+   },
+   {
+    "artistes": [
+     "Natalie Dessay",
+     "Pierre Boussaguet",
+     "François Laizeau",
+     "Michel Legrand"
+    ],
+    "compositeur": "Michel Legrand",
+    "id": "d4522ae3-0180-4680-a834-837be7381e74",
+    "parente": null,
+    "roles": {
+     "François Laizeau": "membranophone",
+     "Michel Legrand": "piano",
+     "Natalie Dessay": "lead vocals",
+     "Pierre Boussaguet": "double bass"
+    },
+    "titre": "Le Rouge et le noir"
+   },
+   {
+    "artistes": [
+     "Natalie Dessay",
+     "Pierre Boussaguet",
+     "François Laizeau",
+     "Michel Legrand"
+    ],
+    "compositeur": "Michel Legrand",
+    "id": "431a0545-5330-4328-a2ce-ef3fcd0ad38a",
+    "parente": null,
+    "roles": {
+     "François Laizeau": "membranophone",
+     "Michel Legrand": "piano",
+     "Natalie Dessay": "lead vocals",
+     "Pierre Boussaguet": "double bass"
+    },
+    "titre": "Conseils de la fée des lilas"
+   },
+   {
+    "artistes": [
+     "Natalie Dessay",
+     "Laurent Naouri",
+     "Pierre Boussaguet",
+     "François Laizeau",
+     "Michel Legrand"
+    ],
+    "compositeur": "Michel Legrand",
+    "id": "f75e5dde-48aa-43ef-91fb-7cccd6c636d7",
+    "parente": {
+     "id": "c94addf5-b52f-4369-99e8-31ea973b1679",
+     "titre": "Les Parapluies de Cherbourg"
+    },
+    "roles": {
+     "François Laizeau": "membranophone",
+     "Laurent Naouri": "lead vocals",
+     "Michel Legrand": "piano",
+     "Natalie Dessay": "lead vocals",
+     "Pierre Boussaguet": "double bass"
+    },
+    "titre": "Les Parapluies de Cherbourg: Duo Guy / Madeleine"
+   },
+   {
+    "artistes": [
+     "Natalie Dessay",
+     "Pierre Boussaguet",
+     "François Laizeau",
+     "Michel Legrand"
+    ],
+    "compositeur": "Michel Legrand",
+    "id": "c91a6f37-651b-4683-9ee5-054810eb7f33",
+    "parente": null,
+    "roles": {
+     "François Laizeau": "membranophone",
+     "Michel Legrand": "piano",
+     "Natalie Dessay": "lead vocals",
+     "Pierre Boussaguet": "double bass"
+    },
+    "titre": "La Chanson de Louba"
+   },
+   {
+    "artistes": [
+     "Natalie Dessay",
+     "Pierre Boussaguet",
+     "François Laizeau",
+     "Michel Legrand"
+    ],
+    "compositeur": "Michel Legrand",
+    "id": "e4654438-a0f1-340a-907d-eb58f1fb59e1",
+    "parente": null,
+    "roles": {
+     "François Laizeau": "membranophone",
+     "Michel Legrand": "piano",
+     "Natalie Dessay": "lead vocals",
+     "Pierre Boussaguet": "double bass"
+    },
+    "titre": "La Chanson"
+   },
+   null,
+   {
+    "artistes": [
+     "Natalie Dessay",
+     "Pierre Boussaguet",
+     "François Laizeau",
+     "Michel Legrand"
+    ],
+    "compositeur": "Michel Legrand",
+    "id": "9628122b-7d5e-3718-89ad-c9a5fdbdc533",
+    "parente": null,
+    "roles": {
+     "François Laizeau": "membranophone",
+     "Michel Legrand": "piano",
+     "Natalie Dessay": "lead vocals",
+     "Pierre Boussaguet": "double bass"
+    },
+    "titre": "The Summer Knows"
+   },
+   null
+  ],
+  "release": "34bb9005-f3c0-4e51-9dc5-e683ee4ee17c",
   "version": 14
  },
  "8075212": {
@@ -129790,13 +131552,118 @@
   "version": 5
  },
  "8547592": {
-  "images": [],
-  "maj": "2026-11-02",
-  "methode": "aucune",
+  "annee_parution": 2008,
+  "annees_enregistrement": null,
+  "durees": [
+   903000,
+   257560,
+   336240,
+   765226,
+   899800
+  ],
+  "images": [
+   {
+    "miniature": "https://coverartarchive.org/release/4a66c001-c1a7-4503-8988-b6f55132343f/2900962384-250.jpg",
+    "original": "https://coverartarchive.org/release/4a66c001-c1a7-4503-8988-b6f55132343f/2900962384.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/4a66c001-c1a7-4503-8988-b6f55132343f/2900962384-500.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/4a66c001-c1a7-4503-8988-b6f55132343f/2900975599-250.jpg",
+    "original": "https://coverartarchive.org/release/4a66c001-c1a7-4503-8988-b6f55132343f/2900975599.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/4a66c001-c1a7-4503-8988-b6f55132343f/2900975599-500.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/4a66c001-c1a7-4503-8988-b6f55132343f/2900995118-250.jpg",
+    "original": "https://coverartarchive.org/release/4a66c001-c1a7-4503-8988-b6f55132343f/2900995118.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/4a66c001-c1a7-4503-8988-b6f55132343f/2900995118-500.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/4a66c001-c1a7-4503-8988-b6f55132343f/2901020314-250.jpg",
+    "original": "https://coverartarchive.org/release/4a66c001-c1a7-4503-8988-b6f55132343f/2901020314.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/4a66c001-c1a7-4503-8988-b6f55132343f/2901020314-500.jpg"
+   }
+  ],
+  "maj": "2026-12-01",
+  "methode": "edition",
   "nb_plages": 12,
-  "oeuvres": null,
-  "release": null,
-  "version": 2
+  "oeuvres": [
+   {
+    "artistes": [
+     "Claude Helffer",
+     "Håkon Austbø"
+    ],
+    "compositeur": "Claude Debussy",
+    "id": "4ad4a1e9-aab4-436d-97ff-33efc3ea9440",
+    "parente": null,
+    "roles": {
+     "Claude Helffer": "piano",
+     "Håkon Austbø": "piano"
+    },
+    "titre": "En blanc et noir, L. 134, CD 142"
+   },
+   {
+    "artistes": [
+     "Claude Helffer",
+     "Håkon Austbø"
+    ],
+    "compositeur": "Claude Debussy",
+    "id": "d695a425-86ab-4b57-a881-1915652b0a76",
+    "parente": null,
+    "roles": {
+     "Claude Helffer": "piano",
+     "Håkon Austbø": "piano"
+    },
+    "titre": "Lindaraja, L. 97, CD 103"
+   },
+   {
+    "artistes": [
+     "Claude Helffer",
+     "Håkon Austbø"
+    ],
+    "compositeur": "Claude Debussy",
+    "id": "e8df18a9-f695-41fd-af7c-e890deb97093",
+    "parente": null,
+    "roles": {
+     "Claude Helffer": "piano",
+     "Håkon Austbø": "piano"
+    },
+    "titre": "Marche écossaise sur un thème populaire, L. 77, CD 83a"
+   },
+   {
+    "artistes": [
+     "Claude Helffer",
+     "Håkon Austbø"
+    ],
+    "compositeur": "Claude Debussy",
+    "id": "db6b904f-b5ee-4e3c-a172-5aab4aa526e0",
+    "parente": null,
+    "roles": {
+     "Claude Helffer": "piano",
+     "Håkon Austbø": "piano"
+    },
+    "titre": "Petite Suite, L. 65, CD 71a"
+   },
+   {
+    "artistes": [
+     "Claude Helffer",
+     "Håkon Austbø"
+    ],
+    "compositeur": "Claude Debussy",
+    "id": "c6fe453c-1b73-45ce-92b1-e51fcf1e39b7",
+    "parente": null,
+    "roles": {
+     "Claude Helffer": "piano",
+     "Håkon Austbø": "piano"
+    },
+    "titre": "Six épigraphes antiques, L. 131"
+   }
+  ],
+  "release": "4a66c001-c1a7-4503-8988-b6f55132343f",
+  "version": 14
  },
  "8551462": {
   "annees_enregistrement": [
@@ -134720,6 +136587,567 @@
   "release": null,
   "version": 2
  },
+ "9278065": {
+  "annee_parution": 1988,
+  "annees_enregistrement": [
+   1970,
+   1970
+  ],
+  "durees": [
+   42293,
+   84706,
+   72760,
+   79440,
+   56333,
+   45000,
+   79400,
+   52293,
+   81040,
+   110400,
+   32293,
+   46933,
+   48306,
+   48133,
+   201493,
+   33373,
+   51333,
+   53893,
+   76973,
+   53160,
+   110000,
+   53666,
+   38666,
+   46306,
+   96133,
+   45333,
+   50493,
+   52106,
+   53933,
+   66266,
+   128733,
+   238333,
+   160266,
+   175600
+  ],
+  "images": [],
+  "maj": "2026-12-01",
+  "methode": "code_barre",
+  "nb_plages": 34,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "8bea9d8a-6781-30a5-b1d0-e3ea2f9f950d",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Tema. Vivace"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "44c5d803-5a9e-337c-9e90-00ae043d6db6",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. I. Alla marcia maestoso"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "1f745e77-2e53-3fb7-be2e-8be4e9d31565",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. II. Poco allegro"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "327f4b14-b1a5-38f2-bd4e-aae189c3aadc",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. III. L’istesso tempo"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "c275c2f1-ed83-3d8b-8c58-d8b4dae8a01e",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. IV. Un poco più vivace"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "312867df-175f-31fa-a357-dda75c101590",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. V. Allegro vivace"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "4efaabd8-0ec7-39fa-8767-4dbb91b72fd4",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. VI. Allegro ma non troppo e serioso"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "58fefe67-b193-3e66-b9ab-336744cee2e3",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. VII. Un poco più allegro"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "04b99638-a2b9-35f8-9494-11eb992cb0a5",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. VIII. Poco vivace"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "3ad34e8d-f2be-3966-81d4-39de3f60e5a8",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. IX. Allegro pesante e risoluto"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "0cad48e1-2abe-3077-9934-4a6d886d593d",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. X. Presto"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "48647375-dfa2-31da-a669-a6bc99471fe9",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XI. Allegretto"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "fc509a13-be92-3bcf-b379-05ab1487ed22",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XII. Un poco più moto"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "c9d4dac4-f67d-329a-a53d-00ae22cc8f96",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XIII. Vivace"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "1db01cea-98cf-3584-a562-b9e47a9fd712",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XIV. Grave e maestoso"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "dfb28f0e-1102-33d8-b177-1a4786be3121",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XV. Presto scherzando"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "b86bb783-2770-3234-b0ff-4cb34488ab8b",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XVI. Allegro"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "c417ed20-b436-3a1f-8ae6-041cd58f3254",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XVII. Allegro"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "bfbb9473-0a16-383e-91ab-340146c23c46",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XVIII. Poco moderato"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "17eadc7c-6547-3a8d-a085-3aa1ef89673e",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XIX. Presto"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "f6053e30-08ee-3380-a96d-e789ef8aa97c",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XX. Andante"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "d00324e7-64d0-3195-8079-861f2b954b33",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XXI. Allegro con brio"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "1e07d033-69c3-3a54-8d92-af098de2e17e",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XXII. Allegro molto"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "0980e219-b3fe-382d-81a5-8e71deb4c664",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XXIII. Allegro assai"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "9ea1fa0f-b8e9-384f-a4f3-07e4692df967",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XXIV. Fughetta. Andante"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "4ee894a4-1156-34ea-966b-cdbc3e9153dd",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XXV. Allegro"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "f38f0c9d-e463-350e-ad53-afe98b9b2f16",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XXVI. Piacevole"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "2e34f796-1cd2-3c34-b9cb-f9a251fb9844",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XXVII. Vivace"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "3d761a25-8dd2-38b9-936b-6d6d3b8fa37c",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XXVIII. Allegro"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "9e347e86-64ee-373e-8642-eb0eff870f1e",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XXIX. Adagio ma non troppo"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "31394ac9-6986-314b-b2f6-743921f5144f",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XXX. Andante, sempre cantabile"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "70b7501c-469b-3245-b89b-b40661edf2e3",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XXXI. Largo, molto espressivo"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "edfcbfac-02e3-346e-8c6d-84aa3ebe038a",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XXXII. Fuga. Allegro – Poco adagio"
+   },
+   {
+    "artistes": [
+     "Friedrich Gulda"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "3ab39cfc-51d2-3921-bd97-cf3b5d665787",
+    "parente": {
+     "id": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+     "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120"
+    },
+    "roles": {
+     "Friedrich Gulda": "piano"
+    },
+    "titre": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XXXIII. Tempo di Menuetto moderato"
+   }
+  ],
+  "release": "896e16a2-a084-4d31-a12c-4174f98e6c21",
+  "version": 14
+ },
  "9283696": {
   "annee_parution": 1992,
   "annees_enregistrement": [
@@ -134815,13 +137243,16 @@
   "version": 5
  },
  "9286875": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 96,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  },
  "9288191": {
   "annee_parution": 1988,
@@ -137513,12 +139944,15 @@
   "version": 8
  },
  "9896650": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
   "images": [],
-  "maj": "2026-11-01",
+  "maj": "2026-12-01",
   "methode": "aucune",
   "nb_plages": 5,
   "oeuvres": null,
   "release": null,
-  "version": 2
+  "version": 14
  }
 }
