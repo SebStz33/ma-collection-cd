@@ -1367,13 +1367,28 @@ function versionsDeLOeuvre(oeuvre, liste) {
         // Plages de la version en favori (cœur sur la fiche du disque).
         favoris: plagesVersion.filter(({ plage }) => plage.position && edition.favoris.has(plage.position)).length,
         // Plusieurs versions dans la même édition : on dit sur quel disque est chacune (« CD 12 »).
+        // Le premier disque sert de clé aux commentaires (cleVersion) : ne pas le changer.
         disque: occurrences.length > 1 ? disqueDeLaPosition(plagesVersion[0].plage.position) : null,
+        // Ce qu'on affiche : « CD 40-41 » quand la version déborde sur le disque suivant (Ciccolini,
+        // Harmonies poétiques et religieuses : parties 1 à 9 au CD 40, partie 10 au CD 41).
+        disques: occurrences.length > 1 ? disquesDeLaVersion(plagesVersion) : null,
         duree: dureeTotale(plagesVersion.map(({ plage }) => plage)),
         interpretes: interpretesDeLaVersion(edition, plagesVersion, oeuvre),
         annees: edition.annees_enregistrement && edition.annees_enregistrement.length ? edition.annees_enregistrement : null,
       };
     });
   });
+}
+
+/** Disques d'une version : « CD 40 », ou « CD 40-41 » si ses plages s'étendent sur plusieurs disques. */
+function disquesDeLaVersion(plagesVersion) {
+  const premier = disqueDeLaPosition(plagesVersion[0].plage.position);
+  const dernier = disqueDeLaPosition(plagesVersion[plagesVersion.length - 1].plage.position);
+  if (!premier || !dernier || premier === dernier) return premier;
+  // « CD 40 » et « CD 41 » -> « CD 40-41 » ; types différents (CD puis DVD) : les deux noms en entier.
+  const [, type1, n1] = /^(\S+) (\d+)$/.exec(premier) || [];
+  const [, type2, n2] = /^(\S+) (\d+)$/.exec(dernier) || [];
+  return type1 && type1 === type2 ? type1 + " " + n1 + "-" + n2 : premier + "-" + dernier;
 }
 
 /** Ordre des versions : par année d'enregistrement, puis de parution ; sans année à la fin. */
@@ -1397,7 +1412,7 @@ function texteMinutes(secondes) {
 
 /** Nom court d'une version (tête de colonne) : son premier interprète, ou le titre du disque. */
 function nomCourtDeLaVersion(version) {
-  return (version.interpretes[0] || version.edition.titre) + (version.disque ? " (" + version.disque + ")" : "");
+  return (version.interpretes[0] || version.edition.titre) + (version.disques ? " (" + version.disques + ")" : "");
 }
 
 function afficherPageOeuvre(liste) {
@@ -1465,7 +1480,7 @@ function ligneVersion(version, dureeMax, numero, oeuvre) {
         creer("span", { classe: "version-interpretes",
           texte: numero + ". " + (interpretes.slice(0, INTERPRETES_VISIBLES).join(", ") || "Interprètes non indiqués")
             + (enPlus > 0 ? " +" + enPlus : "") }),
-        creer("span", { classe: "version-disque", texte: edition.titre + (version.disque ? " · " + version.disque : "") }),
+        creer("span", { classe: "version-disque", texte: edition.titre + (version.disques ? " · " + version.disques : "") }),
         dates ? creer("span", { classe: "version-dates", texte: dates }) : null,
         creer("span", { classe: "version-duree" },
           creer("span", { classe: "version-barre", style: "width:" + Math.round(duree.secondes / dureeMax * 100) + "%" }),

@@ -1,6 +1,6 @@
 # Mémo technique : ma collection de CD
 
-> À jour au 29/11/2026 (Service Worker v106, lot « ratio des compositeurs et divers »).
+> À jour au 04/12/2026 (Service Worker v107, lot « version sur deux CD »).
 > Si ces numéros ne correspondent plus au code, le mémo est en retard : le mettre à jour dans la même PR.
 
 Ce mémo explique le fonctionnement de l'outil et les gestes à faire. Il ne décrit pas l'utilisation
@@ -207,6 +207,8 @@ navigateur de l'appareil, il n'est ni dans le dépôt ni sur le site. Sans jeton
   - Noter sa **date d'expiration** : à cette date, il faut en créer un nouveau et le recoller sur chaque appareil.
 - Format du fichier : `"oeuvres"` (clé = ID MusicBrainz de l'œuvre) et `"versions"`
   (clé = `<œuvre>|<n° Discogs>` ou `<œuvre>|<n° Discogs>|<CD>`).
+  `<CD>` est le disque de la **première** plage de la version (« CD 40 »), même quand la page affiche
+  « CD 40-41 » pour une version à cheval sur deux disques (`disque` = clé, `disques` = affichage).
 
 ---
 
