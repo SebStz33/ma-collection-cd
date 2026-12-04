@@ -4880,8 +4880,57 @@ function boutonFavori(plage, edition) {
  * favoris ; un clic les ajoute tous (ou les retire tous). Seuls les mouvements sont enregistrés.
  */
 function boutonFavoriGroupe(groupe, edition) {
-  const positions = toutesLesPlages(groupe.sous_plages).map(({ plage }) => plage.position).filter(Boolean);
+  const positions = groupesDeLaMemeVersion(groupe, edition)
+    .flatMap((g) => toutesLesPlages(g.sous_plages).map(({ plage }) => plage.position)).filter(Boolean);
   return positions.length ? coeur(edition, positions, "Tous les mouvements en favoris") : creer("span");
+}
+
+/**
+ * Le groupe Discogs, avec ceux qui le prolongent sur le disque voisin : Discogs coupe parfois une œuvre
+ * en deux groupes, un par CD (Ciccolini, Harmonies poétiques et religieuses : parties 1 à 9 au CD 40,
+ * « (Suite) » avec la partie 10 au CD 41). Ils partagent alors un même cœur. Conditions : groupes qui se
+ * suivent dans la tracklist, sur deux disques différents, avec le même titre Discogs (« (Suite) » mis à part :
+ * pas Gloria + Credo de la Messe en si, ni deux numéros de La Flûte enchantée), toutes leurs plages reliées
+ * à la même œuvre MusicBrainz, et aucune partie répétée (sinon ce sont deux enregistrements différents).
+ */
+/** « Deuxième Année : L'Italie (Suite) » -> « deuxiemeanneelitalie » : pour comparer deux titres de groupes. */
+function titreSansSuite(titre) {
+  return normaliser(titre).replace(/\((suite|cont(inued|\.)?|fin)\)/g, "").replace(/[^a-z0-9]/g, "");
+}
+
+function groupesDeLaMemeVersion(groupe, edition) {
+  const liste = (edition.plages || []).filter((p) => p.type !== "intertitre");
+  const rang = liste.indexOf(groupe);
+  const plagesDu = (g) => toutesLesPlages(g && g.sous_plages).map(({ plage }) => plage);
+  // L'œuvre MusicBrainz commune à toutes les plages du groupe, ou null.
+  const oeuvreDu = (g) => {
+    const ids = new Set(plagesDu(g).map((p) => (p.oeuvre ? oeuvreDeReference(p.oeuvre).id : null)));
+    return ids.size === 1 && !ids.has(null) ? [...ids][0] : null;
+  };
+  const oeuvre = oeuvreDu(groupe);
+  if (rang < 0 || !oeuvre) return [groupe];
+  const disqueDu = (g, dernier) => {
+    const plages = plagesDu(g);
+    return disqueDeLaPosition(plages[dernier ? plages.length - 1 : 0].position);
+  };
+  const vues = new Set(plagesDu(groupe).map((p) => p.oeuvre.id));
+  const prolonge = (avant, apres) => {
+    if (!avant || !apres || !plagesDu(apres).length || !plagesDu(avant).length || oeuvreDu(apres) !== oeuvre
+      || oeuvreDu(avant) !== oeuvre) return false;
+    if (titreSansSuite(avant.titre) !== titreSansSuite(apres.titre)) return false;
+    const premierDisque = disqueDu(avant, true), secondDisque = disqueDu(apres, false);
+    return premierDisque && secondDisque && premierDisque !== secondDisque;
+  };
+  const ajouter = (g) => {
+    const parties = plagesDu(g).map((p) => p.oeuvre.id);
+    if (parties.some((id) => vues.has(id))) return false;   // partie répétée : un autre enregistrement
+    parties.forEach((id) => vues.add(id));
+    return true;
+  };
+  const groupes = [groupe];
+  for (let i = rang - 1; i >= 0 && prolonge(liste[i], liste[i + 1]) && ajouter(liste[i]); i--) groupes.unshift(liste[i]);
+  for (let i = rang + 1; i < liste.length && prolonge(liste[i - 1], liste[i]) && ajouter(liste[i]); i++) groupes.push(liste[i]);
+  return groupes;
 }
 
 /** Cœur pour une ou plusieurs positions de plages : plein si elles sont toutes favorites. */
