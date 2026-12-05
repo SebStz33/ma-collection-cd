@@ -1,5 +1,8 @@
 {
   "_explication": "Coffrets absents de MusicBrainz, rattachés disque par disque. Numéro Discogs du coffret, puis pour chaque CD : l'ID de disque MusicBrainz (onglet « ID de disque ») ou un lien de parution MusicBrainz, suivi de #2 pour son 2e CD.",
+  "1000096": {
+    "1": "https://musicbrainz.org/release/a4568c01-5bbe-4fea-a4ab-268371006d36"
+  },
   "2070889": {
     "1": "https://musicbrainz.org/release/2331d5ea-33e1-495d-a1c9-e5a93a0e20e2",
     "2": "https://musicbrainz.org/release/24dcb5e6-62c0-4350-9af8-362df3776156",
