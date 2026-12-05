@@ -609,9 +609,9 @@ input.recherche-fiche { font-size: 13px; padding: 4px 8px; }
 /* Cœur en lecture seule (page Œuvre, onglet Œuvres) : une plage en favori sur la fiche du disque. */
 .coeur-version { color: var(--accent); }
 /* Œuvre favorite : ♪ ambre, de la taille du ♥ ; sur la page Œuvre, bouton gris tant qu'elle n'est pas favorite */
-.note-favorite { color: var(--accent); font-size: 1.2em; line-height: 1; }   /* la croche est un glyphe plus petit que ♥ */
+.note-favorite { color: var(--accent); font-size: 1.5em; line-height: 1; }   /* la croche est un glyphe plus petit que ♥ */
 .bouton-note-favorite {
-  background: none; border: 0; padding: 4px 6px; margin-left: 4px; font-size: 18px; line-height: 1;   /* même allure que le ♥ de la fiche (15 px) */
+  background: none; border: 0; padding: 4px 6px; margin-left: 4px; font-size: 26px; line-height: 1;   /* la croche paraît petite : grossie pour égaler le ♥ */
   color: var(--texte-discret); opacity: .4; cursor: pointer; vertical-align: middle;
 }
 .bouton-note-favorite.actif { opacity: 1; }
