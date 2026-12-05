@@ -1,6 +1,6 @@
 # Mémo technique : ma collection de CD
 
-> À jour au 04/12/2026 (Service Worker v108, lot « œuvre sur deux CD : cœur partagé »).
+> À jour au 05/12/2026 (Service Worker v109, lot « intertitres et axe des années »).
 > Si ces numéros ne correspondent plus au code, le mémo est en retard : le mettre à jour dans la même PR.
 
 Ce mémo explique le fonctionnement de l'outil et les gestes à faire. Il ne décrit pas l'utilisation

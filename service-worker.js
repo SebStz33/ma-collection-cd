@@ -5,7 +5,7 @@
    ========================================================================== */
 
 // Changer ce numéro force le navigateur à recharger les fichiers de la page.
-const VERSION = "v108";
+const VERSION = "v109";
 const RESERVE_PAGE = "page-" + VERSION;
 const RESERVE_POCHETTES = "pochettes";
 // Le lecteur de code-barre (ZXing, environ 1 Mo) : réserve à part, gardée d'une version de la page à l'autre.

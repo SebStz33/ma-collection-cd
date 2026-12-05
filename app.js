@@ -3188,8 +3188,10 @@ function listePlagesParDisque(plages, suivi) {
   const avecInterpretes = disques.length > 1 || compilation;
   const ligne = (plage, dejaDits) => lignePlage(plage, suivi,
     avecInterpretes ? ligneInterpretesDeLOeuvre(plage, edition, dejaDits) : null);
-  if (disques.length < 2) return { liste: creer("ol", { classe: "plages" }, plages.map((plage) => ligne(plage, []))), disques: [] };
+  // Avant le cas « un seul CD » : la ligne « Œuvre » va aussi sous l'intertitre d'un disque simple
+  // (Les Voix de l'Âme : Vêpres de Rachmaninov sous « Les Vêpres, Op 37 », et non sous la plage 1).
   reperesIntertitres(plages, suivi);
+  if (disques.length < 2) return { liste: creer("ol", { classe: "plages" }, plages.map((plage) => ligne(plage, []))), disques: [] };
   const vus = new Set();
   const enTete = new Map(disques.map((disque) => [disque,
     interpretesCommuns(plages.filter((p) => disqueDeLaPlage(p) === disque), edition)]));
@@ -3994,6 +3996,27 @@ function carteAnneesEnregistrement(liste) {
   });
 }
 
+/**
+ * Axe sous l'histogramme : une case par année, alignée sur sa colonne. Repères : la première et la
+ * dernière année, puis chaque décennie (1960, 1970…) sur ordinateur ; sur téléphone, seulement la
+ * décennie du milieu (classe repere-milieu, voir style.css). Une décennie trop près d'un bout est omise.
+ */
+function axeDesAnnees(debut, fin) {
+  const milieu = (debut + fin) / 2;
+  const decennies = [];
+  for (let annee = Math.ceil((debut + 4) / 10) * 10; annee <= fin - 4; annee += 10) decennies.push(annee);
+  const centrale = decennies.reduce((proche, annee) =>
+    proche === null || Math.abs(annee - milieu) < Math.abs(proche - milieu) ? annee : proche, null);
+  const cases = [];
+  for (let annee = debut; annee <= fin; annee++) {
+    const classe = annee === debut ? "repere repere-debut" : annee === fin ? "repere repere-fin"
+      : annee === centrale ? "repere repere-decennie repere-milieu"
+      : decennies.includes(annee) ? "repere repere-decennie" : null;
+    cases.push(creer("span", { classe: "case-annee" }, classe ? creer("span", { classe, texte: annee }) : null));
+  }
+  return creer("div", { classe: "axe-annees" }, cases);
+}
+
 /** Histogramme d'années, une colonne par année ; un clic sur une colonne filtre la collection. */
 function carteHistogramme(liste, { titre, explication, anneesDe, filtrer }) {
   const compte = compter(liste, anneesDe);
@@ -4021,7 +4044,7 @@ function carteHistogramme(liste, { titre, explication, anneesDe, filtrer }) {
   }
   const infobulle = creer("div", { classe: "infobulle", hidden: true });
   const zone = creer("div", { classe: "histogramme" }, creer("div", { classe: "colonnes" }, colonnes), infobulle,
-    creer("div", { classe: "axe-annees" }, creer("span", { texte: debut }), creer("span", { texte: fin })));
+    axeDesAnnees(debut, fin));
 
   // Infobulle au survol d'une colonne
   zone.addEventListener("pointerover", (evenement) => {

@@ -458,7 +458,17 @@ input:focus-visible, select:focus-visible, button:focus-visible {
 .colonne:disabled { cursor: default; }
 .colonne-remplie { width: 100%; background: var(--accent); border-radius: 4px 4px 0 0; min-height: 0; }
 .colonne:not(:disabled):hover .colonne-remplie { background: #f3c780; }
-.axe-annees { display: flex; justify-content: space-between; font-size: 11px; color: var(--texte-discret); margin-top: 4px; }
+/* Axe : mêmes cases que les colonnes (largeur, écart), pour que chaque repère tombe sous son année. */
+.axe-annees { display: flex; justify-content: center; gap: 2px; height: 20px; font-size: 11px; color: var(--texte-discret); }
+.case-annee { flex: 1 1 0; max-width: 24px; position: relative; }
+.repere { position: absolute; top: 6px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.repere-debut { left: 0; }
+.repere-fin { right: 0; }
+.repere-decennie { left: 50%; transform: translateX(-50%); }
+/* Petit trait sous la ligne de base, à l'aplomb de la décennie */
+.repere-decennie::before {
+  content: ""; position: absolute; left: 50%; top: -6px; width: 1px; height: 4px; background: var(--bordure);
+}
 .infobulle {
   position: absolute; pointer-events: none; transform: translate(-50%, -100%);
   background: var(--surface-2); border: 1px solid var(--bordure); border-radius: 6px;
@@ -475,6 +485,7 @@ input:focus-visible, select:focus-visible, button:focus-visible {
 /* ---------- Téléphone (moins de 700 px) ---------- */
 
 @media (max-width: 700px) {
+  .repere-decennie:not(.repere-milieu) { display: none; }   /* téléphone : seule la décennie du milieu */
   .edition { padding: 16px; padding-top: calc(16px + env(safe-area-inset-top)); }
   .edition textarea, .edition select, .petite-boite input { font-size: 16px; }  /* évite le zoom automatique de l'iPhone */
   .commentaire-saisie textarea { font-size: 16px; }
