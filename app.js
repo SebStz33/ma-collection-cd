@@ -1431,12 +1431,15 @@ function afficherPageOeuvre(liste) {
   ajouterLienWikipedia(liens, oeuvre.id);
   $("vue-collection").replaceChildren(creer("article", { classe: "page-oeuvre" },
     creer("p", { classe: "oeuvre-surtitre", texte: "Œuvre" }),
-    creer("h2", { classe: "oeuvre-titre", texte: oeuvre.titre }),
+    creer("h2", { classe: "oeuvre-titre" }, oeuvre.titre, boutonOeuvreFavorite(oeuvre)),
     oeuvre.compositeur ? creer("p", { classe: "oeuvre-compositeur", texte: oeuvre.compositeur }) : null,
     liens,
     blocCommentaire(() => commentaires.oeuvres[oeuvre.id], (texte) => enregistrerCommentaire("oeuvres", oeuvre.id, texte,
       oeuvre.titre), "Commenter cette œuvre", "commentaire-oeuvre"),
-    creer("h3", { classe: "oeuvre-intertitre" }, pluriel(versions.length, "version") + " dans ma cédéthèque",
+    creer("h3", { classe: "oeuvre-intertitre" }, pluriel(versions.length, "version"),
+      versions.filter(versionEnFavori).length ? [" dont " + versions.filter(versionEnFavori).length,
+        creer("span", { classe: "coeur-version", texte: " ♥" })] : null,
+      " dans ma cédéthèque",
       creer("span", { classe: "discret", texte: " · par catégorie, puis par année d'enregistrement" })),
     [...parCategorie].map(([categorie, liste]) => [
       creer("p", { classe: "versions-categorie", texte: categorie }),
@@ -1444,6 +1447,29 @@ function afficherPageOeuvre(liste) {
     ]),
     tableauDesParties(versions)
   ));
+}
+
+/**
+ * ♪ de la page Œuvre. Avec le jeton GitHub : un bouton (gris = pas favorite, ambre = favorite) ;
+ * sans jeton : la note seule, si l'œuvre est favorite.
+ */
+function boutonOeuvreFavorite(oeuvre) {
+  const oui = estOeuvreFavorite(oeuvre);
+  if (!jetonGithub()) return noteOeuvreFavorite(oeuvre);
+  const bouton = creer("button", { type: "button", classe: "bouton-note-favorite" + (oui ? " actif" : ""), texte: "♪\uFE0E",
+    title: oui ? "Œuvre favorite (cliquer pour la retirer)" : "Mettre cette œuvre en favorite",
+    "aria-pressed": String(oui) });
+  bouton.addEventListener("click", async () => {
+    bouton.disabled = true;
+    try {
+      await enregistrerOeuvreFavorite(oeuvre, !oui);
+      afficher();
+    } catch (erreur) {
+      bouton.disabled = false;
+      window.alert("Œuvre favorite : " + erreur.message);
+    }
+  });
+  return bouton;
 }
 
 /** Catégorie d'une version : celle de son disque (la première dans l'ordre habituel s'il y en a plusieurs). */
@@ -1596,7 +1622,7 @@ const RE_CATALOGUE = /\b(BuxWV|BWV|HWV|TWV|RV|KV|K|Hob|WoO|op|D|S|L|SV|Sz|BB|FP|
 
 // Réglages de l'onglet, gardés pendant la visite (retour depuis une page Œuvre).
 // `categorie` : comme le filtre Catégorie de la Collection (« méta:Classique », un dossier, ou "" pour toutes).
-const ongletOeuvres = { recherche: "", plusieurs: false, categorie: "méta:Classique", alphabetique: false, ouverts: new Set(),
+const ongletOeuvres = { recherche: "", plusieurs: false, favorites: false, categorie: "méta:Classique", alphabetique: false, ouverts: new Set(),
   categoriesOuvertes: new Set(),   // « compositeur|catégorie » dépliés chez les compositeurs d'au moins SEUIL_CATEGORIES œuvres
   compositeur: null,               // nom du compositeur choisi dans les statistiques : lui seul est montré
   retourStats: 0 };                // défilement des statistiques, pour y revenir
@@ -1708,7 +1734,7 @@ function calculerOeuvresParCompositeur() {
     const versions = versionsDeLOeuvre(oeuvre, liste);
     // Texte où chercher : titre, compositeur et interprètes de toutes les versions (calculé une fois).
     const interpretes = [...new Set(versions.flatMap((v) => v.interpretes))];
-    parCompositeur.get(nom).push({ oeuvre, editions: liste, versions: versions.length, catalogue: catalogueDe(oeuvre.titre, nom) || catalogueDesParties(oeuvre, liste, nom),
+    parCompositeur.get(nom).push({ oeuvre, editions: liste, versions: versions.length, listeVersions: versions, catalogue: catalogueDe(oeuvre.titre, nom) || catalogueDesParties(oeuvre, liste, nom),
       classique: cotes.get(oeuvre.id), categorieParLeNom: cotes.get(oeuvre.id) ? categorieParLeNom(oeuvre.titre) : null,
       texte: normaliser([oeuvre.titre, nom, ...interpretes].join(" ")) });
   }
@@ -1740,11 +1766,14 @@ function afficherOeuvres() {
   genre.addEventListener("change", () => { ongletOeuvres.categorie = genre.value; afficherListeOeuvres(); });
   const plusieurs = creer("input", { type: "checkbox", checked: ongletOeuvres.plusieurs });
   plusieurs.addEventListener("change", () => { ongletOeuvres.plusieurs = plusieurs.checked; afficherListeOeuvres(); });
+  const favorites = creer("input", { type: "checkbox", checked: ongletOeuvres.favorites });
+  favorites.addEventListener("change", () => { ongletOeuvres.favorites = favorites.checked; afficherListeOeuvres(); });
 
   $("vue-oeuvres").replaceChildren(
     creer("div", { classe: "oeuvres-outils" },
       creer("span", { classe: "oeuvres-champ" }, ajouterCroix(recherche), boutonAide()), genre,
       creer("label", { classe: "case" }, plusieurs, " Au moins 2 versions"),
+      creer("label", { classe: "case" }, favorites, " Œuvres favorites ", creer("span", { classe: "note-favorite", texte: "♪\uFE0E" })),
       pictoDePage("♫\uFE0E", "Œuvres")),
     // Arrivée depuis les statistiques (clic sur un compositeur) : seulement lui, et de quoi revenir.
     ongletOeuvres.compositeur ? creer("p", { classe: "boutons-retour" },
@@ -1845,10 +1874,14 @@ function categorieDeLOeuvre(liste, categorie, parLeNom = null) {
   return [...compte].sort((a, b) => b[1] - a[1] || comparerCategories(a[0], b[0]))[0]?.[0] || SANS_CATEGORIE;
 }
 
-/** Vrai si une plage de l'œuvre est en favori sur l'une de ses éditions (calculé à l'affichage : toujours à jour). */
-function oeuvreEnFavori(oeuvre, editions) {
-  return editions.some((e) => e.favoris.size && plagesAvecHeritage(e.plages).some(({ plage }) =>
-    plage.position && e.favoris.has(plage.position) && plage.oeuvre && oeuvreDeReference(plage.oeuvre).id === oeuvre.id));
+/** Vrai si une plage de la version est en favori sur la fiche de son disque (calculé à l'affichage : toujours à jour). */
+function versionEnFavori(version) {
+  return version.plages.some(({ plage }) => plage.position && version.edition.favoris.has(plage.position));
+}
+
+/** « ♪ » d'une œuvre favorite, de la taille du ♥ (variante texte : pas d'emoji sur iPhone). */
+function noteOeuvreFavorite(oeuvre) {
+  return estOeuvreFavorite(oeuvre) ? creer("span", { classe: "note-favorite", texte: " ♪\uFE0E", title: "Œuvre favorite" }) : null;
 }
 
 /**
@@ -1856,13 +1889,19 @@ function oeuvreEnFavori(oeuvre, editions) {
  * chaque catégorie est un bloc repliable (déplié pendant une recherche).
  */
 function listeOeuvresDuCompositeur(oeuvres, compositeur, cherche) {
-  const ligne = ({ oeuvre, versions, editions }) => creer("li", {},
+  // « Vêpres ♪ · 3 versions dont 1 ♥ » : ♪ = œuvre favorite, ♥ = versions dont une plage est en favori.
+  const ligne = ({ oeuvre, versions, listeVersions }) => {
+    const enCoeur = listeVersions.filter(versionEnFavori).length;
+    return creer("li", {},
     creer("button", { type: "button", classe: "index-nom", surclic: () => allerVers({ ...FILTRES_VIDES, oeuvre }) },
       oeuvre.titre,
-      versions > 1 ? creer("span", { classe: "oeuvres-versions", texte: " · " + versions + " versions" }) : null,
-      oeuvreEnFavori(oeuvre, editions) ? creer("span", { classe: "coeur-version", texte: " ♥", title: "Au moins une plage en favori" }) : null,
+      noteOeuvreFavorite(oeuvre),
+      versions > 1 ? creer("span", { classe: "oeuvres-versions", texte: " · " + versions + " versions" + (enCoeur ? " dont " + enCoeur : "") }) : null,
+      enCoeur ? creer("span", { classe: "coeur-version", texte: " ♥",
+        title: versions > 1 ? pluriel(enCoeur, "version") + " avec des plages en favori" : "Plages en favori" }) : null,
       commentairesDeLOeuvre(oeuvre.id).length ? creer("span", { classe: "marque-commentaire", texte: " 💬",
         title: commentairesDeLOeuvre(oeuvre.id).join("\n\n") }) : null));
+  };
   const parCategorie = new Map();
   for (const o of oeuvres) {
     const c = categorieDeLOeuvre(o.editions, ongletOeuvres.categorie, o.categorieParLeNom);
@@ -1893,7 +1932,8 @@ function listeOeuvresDuCompositeur(oeuvres, compositeur, cherche) {
 function afficherListeOeuvres() {
   const groupes = oeuvresParCompositeur();
   const cherche = arbreDe(ongletOeuvres.recherche) !== null;
-  const garde = ({ versions, texte, editions: liste, categorieParLeNom: parLeNom }) => (!ongletOeuvres.plusieurs || versions > 1)
+  const garde = ({ oeuvre, versions, texte, editions: liste, categorieParLeNom: parLeNom }) => (!ongletOeuvres.plusieurs || versions > 1)
+    && (!ongletOeuvres.favorites || estOeuvreFavorite(oeuvre))
     && (!ongletOeuvres.categorie || liste.some((e) => editionDansCategorie(e, ongletOeuvres.categorie))
       || (parLeNom && categorieRepondAuChoix(parLeNom, ongletOeuvres.categorie)))
     && (!cherche || rechercheTrouvee(texte, ongletOeuvres.recherche));
@@ -3188,8 +3228,10 @@ function listePlagesParDisque(plages, suivi) {
   const avecInterpretes = disques.length > 1 || compilation;
   const ligne = (plage, dejaDits) => lignePlage(plage, suivi,
     avecInterpretes ? ligneInterpretesDeLOeuvre(plage, edition, dejaDits) : null);
-  if (disques.length < 2) return { liste: creer("ol", { classe: "plages" }, plages.map((plage) => ligne(plage, []))), disques: [] };
+  // Avant le cas « un seul CD » : la ligne « Œuvre » va aussi sous l'intertitre d'un disque simple
+  // (Les Voix de l'Âme : Vêpres de Rachmaninov sous « Les Vêpres, Op 37 », et non sous la plage 1).
   reperesIntertitres(plages, suivi);
+  if (disques.length < 2) return { liste: creer("ol", { classe: "plages" }, plages.map((plage) => ligne(plage, []))), disques: [] };
   const vus = new Set();
   const enTete = new Map(disques.map((disque) => [disque,
     interpretesCommuns(plages.filter((p) => disqueDeLaPlage(p) === disque), edition)]));
@@ -3549,6 +3591,7 @@ function ligneReference(oeuvre, suivi) {
     creer("button", { type: "button", classe: "bouton-texte", texte: nomOeuvre(oeuvre),
       title: versions > 1 ? "Mes " + versions + " éditions avec cette œuvre" : "Seule édition de ma cédéthèque avec cette œuvre",
       surclic: () => choisirOeuvre(oeuvre, suivi.edition) }),
+    noteOeuvreFavorite(oeuvre),
     versions > 1 ? creer("span", { classe: "discret", texte: " · " + versions + " éditions dans ma cédéthèque" }) : null,
     // Un commentaire (sur l'œuvre ou sur sa version de ce disque) : 💬, qui mène à la page Œuvre où on le lit.
     commentairesDeLOeuvre(oeuvre.id, suivi.edition).length ? creer("button", { type: "button", classe: "bouton-texte marque-commentaire",
@@ -3994,6 +4037,27 @@ function carteAnneesEnregistrement(liste) {
   });
 }
 
+/**
+ * Axe sous l'histogramme : une case par année, alignée sur sa colonne. Repères : la première et la
+ * dernière année, puis chaque décennie (1960, 1970…) sur ordinateur ; sur téléphone, seulement la
+ * décennie du milieu (classe repere-milieu, voir style.css). Une décennie trop près d'un bout est omise.
+ */
+function axeDesAnnees(debut, fin) {
+  const milieu = (debut + fin) / 2;
+  const decennies = [];
+  for (let annee = Math.ceil((debut + 4) / 10) * 10; annee <= fin - 4; annee += 10) decennies.push(annee);
+  const centrale = decennies.reduce((proche, annee) =>
+    proche === null || Math.abs(annee - milieu) < Math.abs(proche - milieu) ? annee : proche, null);
+  const cases = [];
+  for (let annee = debut; annee <= fin; annee++) {
+    const classe = annee === debut ? "repere repere-debut" : annee === fin ? "repere repere-fin"
+      : annee === centrale ? "repere repere-decennie repere-milieu"
+      : decennies.includes(annee) ? "repere repere-decennie" : null;
+    cases.push(creer("span", { classe: "case-annee" }, classe ? creer("span", { classe, texte: annee }) : null));
+  }
+  return creer("div", { classe: "axe-annees" }, cases);
+}
+
 /** Histogramme d'années, une colonne par année ; un clic sur une colonne filtre la collection. */
 function carteHistogramme(liste, { titre, explication, anneesDe, filtrer }) {
   const compte = compter(liste, anneesDe);
@@ -4021,7 +4085,7 @@ function carteHistogramme(liste, { titre, explication, anneesDe, filtrer }) {
   }
   const infobulle = creer("div", { classe: "infobulle", hidden: true });
   const zone = creer("div", { classe: "histogramme" }, creer("div", { classe: "colonnes" }, colonnes), infobulle,
-    creer("div", { classe: "axe-annees" }, creer("span", { texte: debut }), creer("span", { texte: fin })));
+    axeDesAnnees(debut, fin));
 
   // Infobulle au survol d'une colonne
   zone.addEventListener("pointerover", (evenement) => {
@@ -4281,7 +4345,8 @@ function chercherNomSansFiche(nom, role) {
 // ---------------------------------------------------------------------------
 // Commentaires sur les œuvres : data/commentaires_oeuvres.json, dans le dépôt GitHub (public)
 //   { "oeuvres":  { "<id MusicBrainz de l'œuvre>": "texte" },
-//     "versions": { "<id de l'œuvre>|<n° Discogs du disque>[|CD n]": "texte" } }
+//     "versions": { "<id de l'œuvre>|<n° Discogs du disque>[|CD n]": "texte" },
+//     "favorites": [ "<id MusicBrainz de l'œuvre>", … ] }   (œuvres favorites, signe ♪)
 // Lu au démarrage : sur GitHub directement s'il y a un jeton GitHub (toujours à jour),
 // sinon sur le site publié. Écrit sur GitHub depuis la page Œuvre, avec le jeton GitHub de l'appareil :
 // chaque enregistrement est un commit sur main, visible sur le site publié une minute plus tard.
@@ -4290,7 +4355,7 @@ function chercherNomSansFiche(nom, role) {
 const FICHIER_COMMENTAIRES = "data/commentaires_oeuvres.json";
 const DEPOT_GITHUB = "SebStz33/ma-collection-cd";
 const CLE_JETON_GITHUB = "jeton-github";
-let commentaires = { oeuvres: {}, versions: {} };
+let commentaires = { oeuvres: {}, versions: {}, favorites: [] };
 const jetonGithub = () => lireStockage(CLE_JETON_GITHUB, null);
 
 /** Clé d'une version : l'œuvre, le disque Discogs, et le CD si le disque a plusieurs versions de l'œuvre. */
@@ -4310,7 +4375,8 @@ function commentairesDeLOeuvre(oeuvreId, edition = null) {
 }
 
 function normaliserCommentaires(donnees) {
-  return { oeuvres: { ...((donnees && donnees.oeuvres) || {}) }, versions: { ...((donnees && donnees.versions) || {}) } };
+  return { oeuvres: { ...((donnees && donnees.oeuvres) || {}) }, versions: { ...((donnees && donnees.versions) || {}) },
+    favorites: [...((donnees && donnees.favorites) || [])] };
 }
 
 /** Texte (avec accents) <-> base64, le format des fichiers dans l'API GitHub. */
@@ -4368,17 +4434,38 @@ async function chargerCommentaires() {
  * qu'il a changé pendant l'écriture, on recommence une fois.
  */
 async function enregistrerCommentaire(sorte, cle, texte, description) {
-  for (let essai = 1; essai <= 2; essai++) {
-    const { donnees, sha } = await lireCommentairesSurGithub();
+  await modifierCommentaires((donnees) => {
     if (texte) donnees[sorte][cle] = texte;
     else delete donnees[sorte][cle];
+  }, (texte ? "Commentaire : " : "Commentaire retiré : ") + description);
+}
+
+/** Œuvre favorite (♪) : ajoutée ou retirée de la liste « favorites » du fichier des commentaires. */
+async function enregistrerOeuvreFavorite(oeuvre, oui) {
+  await modifierCommentaires((donnees) => {
+    donnees.favorites = donnees.favorites.filter((id) => id !== oeuvre.id);
+    if (oui) donnees.favorites.push(oeuvre.id);
+  }, (oui ? "Œuvre favorite : " : "Œuvre retirée des favorites : ") + oeuvre.titre);
+}
+
+/** Vrai si l'œuvre (son id canonique) est dans mes œuvres favorites. */
+function estOeuvreFavorite(oeuvre) {
+  return commentaires.favorites.includes(oeuvre.id);
+}
+
+/** Relit le fichier sur GitHub, le modifie (`modifier(donnees)`) et l'écrit, avec un nouvel essai en cas de conflit. */
+async function modifierCommentaires(modifier, message) {
+  for (let essai = 1; essai <= 2; essai++) {
+    const { donnees, sha } = await lireCommentairesSurGithub();
+    modifier(donnees);
     // Clés triées : le fichier reste lisible et chaque modification ne change que sa ligne.
     const trie = (objet) => Object.fromEntries(Object.entries(objet).sort(([a], [b]) => a.localeCompare(b)));
-    const contenu = JSON.stringify({ oeuvres: trie(donnees.oeuvres), versions: trie(donnees.versions) }, null, 2) + "\n";
+    const contenu = JSON.stringify({ oeuvres: trie(donnees.oeuvres), versions: trie(donnees.versions),
+      favorites: [...new Set(donnees.favorites)].sort() }, null, 2) + "\n";
     const reponse = await appelerGithub("/repos/" + DEPOT_GITHUB + "/contents/" + FICHIER_COMMENTAIRES, {
       method: "PUT",
       body: JSON.stringify({
-        message: (texte ? "Commentaire : " : "Commentaire retiré : ") + description,
+        message,
         content: texteEnBase64(contenu), branch: "main", ...(sha ? { sha } : {}),
       }),
     });
