@@ -1429,13 +1429,25 @@ function afficherPageOeuvre(liste) {
   const liens = creer("p", { classe: "oeuvre-liens" },
     creerLien(ADRESSE_MB_OEUVRE + oeuvre.id, "MusicBrainz"));
   ajouterLienWikipedia(liens, oeuvre.id);
+  // Repères (composition, première…) et liste des parties : MusicBrainz, puis Wikidata, à l'ouverture
+  // de la page (gardés ensuite dans le navigateur). En attendant, ou hors connexion : les parties de mes disques.
+  const reperes = creer("dl", { classe: "oeuvre-reperes", hidden: true });
+  const parties = creer("section", { classe: "oeuvre-parties", hidden: true });
+  remplirParties(parties, oeuvre, versions, null);
+  infosDeLOeuvre(oeuvre.id).then((infos) => {
+    remplirReperes(reperes, infos);
+    if (infos.parties && infos.parties.length) remplirParties(parties, oeuvre, versions, infos.parties);
+  }).catch(() => { /* hors connexion : la page reste sans repères */ });
   $("vue-collection").replaceChildren(creer("article", { classe: "page-oeuvre" },
     creer("p", { classe: "oeuvre-surtitre", texte: "Œuvre" }),
-    creer("h2", { classe: "oeuvre-titre" }, oeuvre.titre, boutonOeuvreFavorite(oeuvre)),
+    creer("h2", { classe: "oeuvre-titre", texte: oeuvre.titre }),
     oeuvre.compositeur ? creer("p", { classe: "oeuvre-compositeur", texte: oeuvre.compositeur }) : null,
+    ligneCategorieDeLOeuvre(oeuvre, versions),
     liens,
     blocCommentaire(() => commentaires.oeuvres[oeuvre.id], (texte) => enregistrerCommentaire("oeuvres", oeuvre.id, texte,
-      oeuvre.titre), "Commenter cette œuvre", "commentaire-oeuvre"),
+      oeuvre.titre), "Commenter cette œuvre", "commentaire-oeuvre", () => boutonOeuvreFavorite(oeuvre)),
+    reperes,
+    parties,
     creer("h3", { classe: "oeuvre-intertitre" }, pluriel(versions.length, "version"),
       versions.filter(versionEnFavori).length ? [" dont " + versions.filter(versionEnFavori).length,
         creer("span", { classe: "coeur-version", texte: " ♥" })] : null,
@@ -1450,15 +1462,15 @@ function afficherPageOeuvre(liste) {
 }
 
 /**
- * ♪ de la page Œuvre. Avec le jeton GitHub : un bouton (gris = pas favorite, ambre = favorite) ;
- * sans jeton : la note seule, si l'œuvre est favorite.
+ * « ♪ Mettre en favori » / « ♪ Œuvre favorite » sur la page Œuvre, à côté de « Commenter cette œuvre ».
+ * Avec le jeton GitHub : un bouton (un clic l'ajoute ou la retire) ; sans jeton : la mention seule, si elle est favorite.
  */
 function boutonOeuvreFavorite(oeuvre) {
   const oui = estOeuvreFavorite(oeuvre);
-  if (!jetonGithub()) return noteOeuvreFavorite(oeuvre);
-  const bouton = creer("button", { type: "button", classe: "bouton-note-favorite" + (oui ? " actif" : ""), texte: "♪\uFE0E",
-    title: oui ? "Œuvre favorite (cliquer pour la retirer)" : "Mettre cette œuvre en favorite",
-    "aria-pressed": String(oui) });
+  if (!jetonGithub()) return oui ? creer("span", { classe: "oeuvre-favorite actif", texte: "♪\uFE0E Œuvre favorite" }) : null;
+  const bouton = creer("button", { type: "button", classe: "bouton-texte oeuvre-favorite" + (oui ? " actif" : ""),
+    texte: oui ? "♪\uFE0E Œuvre favorite" : "♪\uFE0E Mettre en favori",
+    title: oui ? "Cliquer pour la retirer de mes œuvres favorites" : "Ajouter à mes œuvres favorites", "aria-pressed": String(oui) });
   bouton.addEventListener("click", async () => {
     bouton.disabled = true;
     try {
@@ -1470,6 +1482,225 @@ function boutonOeuvreFavorite(oeuvre) {
     }
   });
   return bouton;
+}
+
+/** L'entrée de l'onglet Œuvres pour cette œuvre (éditions, catégorie par le nom…), ou null. */
+function entreeDeLOeuvre(oeuvre) {
+  return oeuvresParCompositeur().flatMap((g) => g.oeuvres).find((o) => o.oeuvre.id === oeuvre.id) || null;
+}
+
+/** Catégorie choisie à la main (data/commentaires_oeuvres.json), sinon celle que donne le nom de l'œuvre, ou null. */
+function categorieImposee(entree) {
+  return commentaires.categories[entree.oeuvre.id] || entree.categorieParLeNom || null;
+}
+
+/**
+ * Catégorie de rattachement de l'œuvre, celle qui la range dans l'onglet Œuvres (menu sur « Classique »
+ * pour une œuvre classique, comme à l'ouverture de l'onglet).
+ */
+function categorieDeRattachement(oeuvre, versions) {
+  const entree = entreeDeLOeuvre(oeuvre);
+  if (!entree) return versions.length ? versions[0].categorie : SANS_CATEGORIE;
+  return categorieDeLOeuvre(entree.editions, entree.classique ? PREFIXE_META + "Classique" : "", categorieImposee(entree));
+}
+
+/** « Catégorie : Classique Voix (mon choix) ✎ » ; ✎ ouvre un menu de mes catégories (avec le jeton GitHub). */
+function ligneCategorieDeLOeuvre(oeuvre, versions) {
+  const ligne = creer("p", { classe: "oeuvre-categorie" });
+  const montrer = () => {
+    const choisie = commentaires.categories[oeuvre.id];
+    ligne.replaceChildren("Catégorie : ", creer("strong", { texte: categorieDeRattachement(oeuvre, versions) }),
+      choisie ? creer("span", { classe: "discret", texte: " (mon choix)" }) : "",
+      jetonGithub() ? creer("button", { type: "button", classe: "bouton-texte categorie-modifier", texte: " ✎",
+        title: "Changer la catégorie de cette œuvre", "aria-label": "Changer la catégorie", surclic: choisir }) : "");
+  };
+  const choisir = () => {
+    const toutes = [...new Set(editions.flatMap((e) => e.categories))].sort(comparerCategoriesParMeta);
+    const metas = [...new Set(toutes.map(metaDeCategorie))];
+    const menu = creer("select", { classe: "categorie-menu", "aria-label": "Catégorie de l'œuvre" },
+      creer("option", { value: "", texte: "Automatique (d'après le nom et mes disques)", selected: !commentaires.categories[oeuvre.id] }),
+      metas.map((meta) => creer("optgroup", { label: meta },
+        toutes.filter((c) => metaDeCategorie(c) === meta).map((c) =>
+          creer("option", { value: c, texte: c, selected: commentaires.categories[oeuvre.id] === c })))));
+    const message = creer("span", { classe: "discret" });
+    menu.addEventListener("change", async () => {
+      menu.disabled = true;
+      message.textContent = " Enregistrement sur GitHub…";
+      try {
+        await enregistrerCategorieOeuvre(oeuvre, menu.value || null);
+        afficher();
+      } catch (erreur) {
+        menu.disabled = false;
+        message.textContent = " " + erreur.message;
+      }
+    });
+    ligne.replaceChildren("Catégorie : ", menu, " ",
+      creer("button", { type: "button", classe: "bouton-texte", texte: "Annuler", surclic: montrer }), message);
+    menu.focus();
+  };
+  montrer();
+  return ligne;
+}
+
+// ---------------------------------------------------------------------------
+// Repères et parties d'une œuvre : MusicBrainz (relations « composer » datées, « premiere », « parts »,
+// tonalité), puis Wikidata en second recours (P571 date de composition, P1191 et P4647 première, P826 tonalité).
+// Demandés à l'ouverture de la page Œuvre et gardés dans le navigateur (relus au bout de JOURS_INFOS jours).
+// ---------------------------------------------------------------------------
+
+const CLE_INFOS_OEUVRES = "infos-oeuvres";   // réglage du navigateur : id d'œuvre -> { composition, premiere, …, date }
+const JOURS_INFOS = 30;
+const VERSION_INFOS = 1;                     // à augmenter si l'on change ce qui est gardé : tout est redemandé
+const fichesMusicBrainz = new Map();         // id -> promesse de la fiche MusicBrainz (une seule demande par visite)
+
+/** La fiche MusicBrainz de l'œuvre avec ses relations (une seule demande, partagée avec le lien Wikipédia). */
+function ficheMusicBrainz(id) {
+  if (!fichesMusicBrainz.has(id)) {
+    const promesse = fetch(API_MB + encodeURIComponent(id) + "?inc=url-rels+artist-rels+place-rels+area-rels+event-rels+work-rels&fmt=json",
+      { headers: { Accept: "application/json" } })
+      .then((reponse) => {
+        if (!reponse.ok) throw new Error("MusicBrainz : code " + reponse.status);
+        return reponse.json();
+      });
+    promesse.catch(() => fichesMusicBrainz.delete(id));   // on réessaiera à la prochaine ouverture
+    fichesMusicBrainz.set(id, promesse);
+  }
+  return fichesMusicBrainz.get(id);
+}
+
+/** Repères et parties de l'œuvre : ceux gardés dans le navigateur s'ils sont récents, sinon demandés. */
+async function infosDeLOeuvre(id) {
+  const reserve = lireStockage(CLE_INFOS_OEUVRES, {});
+  const gardees = reserve[id];
+  if (gardees && gardees.version === VERSION_INFOS && Date.now() - gardees.date < JOURS_INFOS * 86400000) return gardees;
+  const infos = { ...(await chercherInfos(id)), version: VERSION_INFOS, date: Date.now() };
+  ecrireStockage(CLE_INFOS_OEUVRES, { ...lireStockage(CLE_INFOS_OEUVRES, {}), [id]: infos });
+  return infos;
+}
+
+async function chercherInfos(id) {
+  const fiche = await ficheMusicBrainz(id);
+  const relations = fiche.relations || [];
+  const nomDe = (r) => (r.place || r.area || r.event || {}).name || null;
+  const infos = {};
+  // Dates de la relation « compositeur » : la période de composition.
+  const composition = relations.find((r) => r.type === "composer" && (r.begin || r.end));
+  if (composition) infos.composition = { debut: composition.begin || null, fin: composition.end || null };
+  const ecrite = relations.find((r) => /^(composed|written) (in|at)$/.test(r.type) && nomDe(r));
+  if (ecrite) infos.lieu = nomDe(ecrite);
+  const premieres = relations.filter((r) => r.type === "premiere");
+  if (premieres.length) {
+    infos.premiere = { date: (premieres.find((r) => r.begin) || {}).begin || null, lieu: premieres.map(nomDe).filter(Boolean)[0] || null };
+  }
+  const tonalite = (fiche.attributes || []).find((a) => a.type === "Key");
+  if (tonalite) infos.tonalite = tonaliteEnFrancais(tonalite.value);
+  infos.parties = relations.filter((r) => r.type === "parts" && r.direction === "forward" && r.work)
+    .sort((a, b) => (a["ordering-key"] || 0) - (b["ordering-key"] || 0))
+    .map((r) => ({ id: r.work.id, titre: r.work.title }));
+  // Wikidata pour ce qui manque.
+  const wikidata = ((relations.find((r) => r.type === "wikidata" && r.url) || { url: {} }).url.resource || "").match(/Q\d+/);
+  if (wikidata && (!infos.composition || !infos.premiere || !infos.tonalite)) {
+    try {
+      await completerParWikidata(infos, wikidata[0]);
+    } catch (erreur) { /* Wikidata indisponible : on garde MusicBrainz seul */ }
+  }
+  return infos;
+}
+
+/** Complète `infos` avec Wikidata : date de composition (P571), première (P1191, P4647), tonalité (P826). */
+async function completerParWikidata(infos, qid) {
+  const demander = async (parametres) => {
+    const reponse = await fetch(API_WIKIDATA + "?" + new URLSearchParams({ action: "wbgetentities", format: "json", origin: "*", ...parametres }));
+    if (!reponse.ok) throw new Error("Wikidata : code " + reponse.status);
+    return (await reponse.json()).entities || {};
+  };
+  const affirmations = ((await demander({ ids: qid, props: "claims" }))[qid] || {}).claims || {};
+  const valeurs = (p) => (affirmations[p] || []).map((a) => a.mainsnak && a.mainsnak.datavalue && a.mainsnak.datavalue.value).filter(Boolean);
+  const dateDe = (v) => dateWikidata(v.time, v.precision);
+  const dates = valeurs("P571").map(dateDe).filter(Boolean).sort();
+  if (!infos.composition && dates.length) infos.composition = { debut: dates[0], fin: dates[dates.length - 1] };
+  const elements = (p) => valeurs(p).map((v) => v.id).filter(Boolean);
+  const aNommer = [...(!infos.tonalite ? elements("P826").slice(0, 1) : []), ...(!infos.premiere ? elements("P4647").slice(0, 1) : [])];
+  const noms = aNommer.length ? await demander({ ids: aNommer.join("|"), props: "labels", languages: "fr|en" }) : {};
+  const nom = (q) => { const l = (noms[q] || {}).labels || {}; return (l.fr || l.en || {}).value || null; };
+  if (!infos.tonalite && elements("P826").length) infos.tonalite = nom(elements("P826")[0]);
+  if (!infos.premiere) {
+    const date = valeurs("P1191").map(dateDe).filter(Boolean).sort()[0] || null;
+    const lieu = elements("P4647").length ? nom(elements("P4647")[0]) : null;
+    if (date || lieu) infos.premiere = { date, lieu };
+  }
+}
+
+/** « +1845-06-12T00:00:00Z » (précision 9 = année, 10 = mois, 11 = jour) -> « 1845-06-12 », comme MusicBrainz. */
+function dateWikidata(temps, precision) {
+  const m = /^\+?(\d{3,4})-(\d\d)-(\d\d)/.exec(temps || "");
+  if (!m) return null;
+  const annee = m[1].padStart(4, "0");
+  return precision >= 11 ? annee + "-" + m[2] + "-" + m[3] : precision === 10 ? annee + "-" + m[2] : annee;
+}
+
+const MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+
+/** « 1845 », « 1845-06 », « 1845-06-12 » -> « 1845 », « juin 1845 », « 12 juin 1845 ». */
+function texteDate(date) {
+  const [annee, mois, jour] = String(date || "").split("-");
+  if (!annee) return "";
+  if (!mois) return String(Number(annee));
+  return (jour ? Number(jour) + (Number(jour) === 1 ? "er" : "") + " " : "") + MOIS[Number(mois) - 1] + " " + Number(annee);
+}
+
+/** « C-sharp minor » -> « do dièse mineur » ; une tonalité déjà en français (Wikidata) est gardée. */
+function tonaliteEnFrancais(texte) {
+  const m = /^([A-G])(?:[- ](sharp|flat))?\s+(major|minor)$/i.exec((texte || "").trim());
+  if (!m) return texte;
+  const notes = { C: "do", D: "ré", E: "mi", F: "fa", G: "sol", A: "la", B: "si" };
+  return [notes[m[1].toUpperCase()], m[2] ? (/sharp/i.test(m[2]) ? "dièse" : "bémol") : null,
+    /major/i.test(m[3]) ? "majeur" : "mineur"].filter(Boolean).join(" ");
+}
+
+/** Lignes « Composition », « Lieu de composition », « Première », « Tonalité » (rien si rien n'est connu). */
+function remplirReperes(bloc, infos) {
+  const lignes = [];
+  if (infos.composition) {
+    const { debut, fin } = infos.composition;
+    const [a, b] = [texteDate(debut), texteDate(fin)];
+    lignes.push(["Composition", a && b && a !== b ? a + " – " + b : a || b]);
+  }
+  if (infos.lieu) lignes.push(["Lieu de composition", infos.lieu]);
+  if (infos.premiere) lignes.push(["Première", [texteDate(infos.premiere.date), infos.premiere.lieu].filter(Boolean).join(", ")]);
+  if (infos.tonalite) lignes.push(["Tonalité", infos.tonalite]);
+  const utiles = lignes.filter(([, valeur]) => valeur);
+  bloc.replaceChildren(...utiles.flatMap(([terme, valeur]) => [creer("dt", { texte: terme }), creer("dd", { texte: valeur })]));
+  bloc.hidden = !utiles.length;
+}
+
+/**
+ * Rubrique « Parties » : la liste de MusicBrainz (`partiesMB`), celles qui ne sont sur aucun de mes disques
+ * en gris ; sans elle (en attendant, ou hors connexion), les parties présentes sur mes disques.
+ * Rien pour une œuvre d'un seul tenant.
+ */
+function remplirParties(bloc, oeuvre, versions, partiesMB) {
+  // Mes parties : par id MusicBrainz et par titre (fiches jumelles, voir idDeLaPartie).
+  const mesIds = new Set(versions.flatMap((v) => v.plages.map(({ plage }) => plage.oeuvre.id)));
+  const mesTitres = new Map();
+  for (const v of versions) for (const [cle, partie] of v.parties) if (cle !== "entiere" && !mesTitres.has(cle)) mesTitres.set(cle, partie.titre);
+  const liste = partiesMB
+    ? partiesMB.map(({ id, titre }) => {
+      const court = titreDeLaPartie(titre, oeuvre.titre);
+      return { titre: court, absente: !mesIds.has(id) && !mesTitres.has(normaliser(court)) };
+    })
+    : [...mesTitres.values()].map((titre) => ({ titre, absente: false }));
+  if (liste.length < 2) {
+    bloc.hidden = true;
+    return;
+  }
+  const absentes = liste.filter((p) => p.absente).length;
+  bloc.replaceChildren(
+    creer("h3", { classe: "oeuvre-intertitre" }, pluriel(liste.length, "partie"),
+      absentes ? creer("span", { classe: "discret", texte: " · en gris, " + pluriel(absentes, "partie") + " sur aucun de mes disques" }) : null),
+    creer("ol", { classe: "liste-parties" }, liste.map(({ titre, absente }) =>
+      creer("li", { classe: absente ? "absente" : null, texte: titre }))));
+  bloc.hidden = false;
 }
 
 /** Catégorie d'une version : celle de son disque (la première dans l'ordre habituel s'il y en a plusieurs). */
@@ -1592,9 +1823,7 @@ async function ajouterLienWikipedia(liens, id) {
 
 /** { url, langue } de l'article Wikipédia de l'œuvre MusicBrainz, ou { url: null }. */
 async function chercherArticle(id) {
-  const reponse = await fetch(API_MB + encodeURIComponent(id) + "?inc=url-rels&fmt=json", { headers: { Accept: "application/json" } });
-  if (!reponse.ok) throw new Error("MusicBrainz : code " + reponse.status);
-  const relations = (await reponse.json()).relations || [];
+  const relations = (await ficheMusicBrainz(id)).relations || [];
   const adresse = (type) => (relations.find((r) => r.type === type && r.url) || { url: {} }).url.resource;
   const wikidata = (adresse("wikidata") || "").match(/Q\d+/);
   if (wikidata) {
@@ -1798,7 +2027,9 @@ function editionDansCategorie(edition, categorie) {
 function menuCategoriesOeuvres() {
   const toutes = oeuvresParCompositeur().flatMap((g) => g.oeuvres);
   const compte = new Map();
-  for (const { editions: liste, categorieParLeNom: parLeNom } of toutes) {
+  for (const entree of toutes) {
+    const liste = entree.editions;
+    const parLeNom = categorieImposee(entree);
     const parLeNomCles = parLeNom ? [PREFIXE_META + metaDeCategorie(parLeNom), parLeNom] : [];
     for (const cle of new Set([...liste.flatMap((e) => [...e.metas.map((m) => PREFIXE_META + m), ...e.categories]), ...parLeNomCles])) {
       compte.set(cle, (compte.get(cle) || 0) + 1);
@@ -1904,7 +2135,7 @@ function listeOeuvresDuCompositeur(oeuvres, compositeur, cherche) {
   };
   const parCategorie = new Map();
   for (const o of oeuvres) {
-    const c = categorieDeLOeuvre(o.editions, ongletOeuvres.categorie, o.categorieParLeNom);
+    const c = categorieDeLOeuvre(o.editions, ongletOeuvres.categorie, categorieImposee(o));
     if (!parCategorie.has(c)) parCategorie.set(c, []);
     parCategorie.get(c).push(o);   // l'ordre du catalogue est gardé dans chaque catégorie
   }
@@ -1932,7 +2163,8 @@ function listeOeuvresDuCompositeur(oeuvres, compositeur, cherche) {
 function afficherListeOeuvres() {
   const groupes = oeuvresParCompositeur();
   const cherche = arbreDe(ongletOeuvres.recherche) !== null;
-  const garde = ({ oeuvre, versions, texte, editions: liste, categorieParLeNom: parLeNom }) => (!ongletOeuvres.plusieurs || versions > 1)
+  const garde = (entree) => gardeOeuvre(entree, categorieImposee(entree), cherche);
+  const gardeOeuvre = ({ oeuvre, versions, texte, editions: liste }, parLeNom, cherche) => (!ongletOeuvres.plusieurs || versions > 1)
     && (!ongletOeuvres.favorites || estOeuvreFavorite(oeuvre))
     && (!ongletOeuvres.categorie || liste.some((e) => editionDansCategorie(e, ongletOeuvres.categorie))
       || (parLeNom && categorieRepondAuChoix(parLeNom, ongletOeuvres.categorie)))
@@ -1953,7 +2185,7 @@ function afficherListeOeuvres() {
           : creer("button", { type: "button", classe: "bouton-texte", texte,
               surclic: () => { ongletOeuvres.alphabetique = alpha; afficherListeOeuvres(); } })])),
     creer("p", { classe: "oeuvres-explication discret",
-      texte: "Une œuvre est placée dans la catégorie de la majorité de ses disques, sauf quand son nom la désigne (voix, concerto pour piano ou pour violon, symphonie, quatuor à cordes, messe, cantate…). Sur sa page, chaque version porte la catégorie de son disque." }),
+      texte: "Une œuvre est placée dans la catégorie choisie sur sa page (✎), sinon dans celle de la majorité de ses disques, sauf quand son nom la désigne (voix, concerto pour piano ou pour violon, symphonie, quatuor à cordes, messe, cantate…). Sur sa page, chaque version porte la catégorie de son disque." }),
     ...(nbOeuvres ? [] : [creer("p", { classe: "discret", texte: "Aucune œuvre ne correspond." })]),
     ...visibles.map(({ compositeur, oeuvres }) => {
       // Ouvert si l'on cherche quelque chose, ou si on l'avait ouvert (retour depuis une page Œuvre).
@@ -4346,7 +4578,8 @@ function chercherNomSansFiche(nom, role) {
 // Commentaires sur les œuvres : data/commentaires_oeuvres.json, dans le dépôt GitHub (public)
 //   { "oeuvres":  { "<id MusicBrainz de l'œuvre>": "texte" },
 //     "versions": { "<id de l'œuvre>|<n° Discogs du disque>[|CD n]": "texte" },
-//     "favorites": [ "<id MusicBrainz de l'œuvre>", … ] }   (œuvres favorites, signe ♪)
+//     "favorites": [ "<id MusicBrainz de l'œuvre>", … ],   (œuvres favorites, signe ♪)
+//     "categories": { "<id MusicBrainz de l'œuvre>": "<catégorie>" } }   (catégorie choisie à la main)
 // Lu au démarrage : sur GitHub directement s'il y a un jeton GitHub (toujours à jour),
 // sinon sur le site publié. Écrit sur GitHub depuis la page Œuvre, avec le jeton GitHub de l'appareil :
 // chaque enregistrement est un commit sur main, visible sur le site publié une minute plus tard.
@@ -4355,7 +4588,7 @@ function chercherNomSansFiche(nom, role) {
 const FICHIER_COMMENTAIRES = "data/commentaires_oeuvres.json";
 const DEPOT_GITHUB = "SebStz33/ma-collection-cd";
 const CLE_JETON_GITHUB = "jeton-github";
-let commentaires = { oeuvres: {}, versions: {}, favorites: [] };
+let commentaires = { oeuvres: {}, versions: {}, favorites: [], categories: {} };
 const jetonGithub = () => lireStockage(CLE_JETON_GITHUB, null);
 
 /** Clé d'une version : l'œuvre, le disque Discogs, et le CD si le disque a plusieurs versions de l'œuvre. */
@@ -4376,7 +4609,7 @@ function commentairesDeLOeuvre(oeuvreId, edition = null) {
 
 function normaliserCommentaires(donnees) {
   return { oeuvres: { ...((donnees && donnees.oeuvres) || {}) }, versions: { ...((donnees && donnees.versions) || {}) },
-    favorites: [...((donnees && donnees.favorites) || [])] };
+    favorites: [...((donnees && donnees.favorites) || [])], categories: { ...((donnees && donnees.categories) || {}) } };
 }
 
 /** Texte (avec accents) <-> base64, le format des fichiers dans l'API GitHub. */
@@ -4448,6 +4681,14 @@ async function enregistrerOeuvreFavorite(oeuvre, oui) {
   }, (oui ? "Œuvre favorite : " : "Œuvre retirée des favorites : ") + oeuvre.titre);
 }
 
+/** Catégorie choisie à la main pour l'œuvre (null : automatique). */
+async function enregistrerCategorieOeuvre(oeuvre, categorie) {
+  await modifierCommentaires((donnees) => {
+    if (categorie) donnees.categories[oeuvre.id] = categorie;
+    else delete donnees.categories[oeuvre.id];
+  }, (categorie ? "Catégorie « " + categorie + " » : " : "Catégorie automatique : ") + oeuvre.titre);
+}
+
 /** Vrai si l'œuvre (son id canonique) est dans mes œuvres favorites. */
 function estOeuvreFavorite(oeuvre) {
   return commentaires.favorites.includes(oeuvre.id);
@@ -4461,7 +4702,7 @@ async function modifierCommentaires(modifier, message) {
     // Clés triées : le fichier reste lisible et chaque modification ne change que sa ligne.
     const trie = (objet) => Object.fromEntries(Object.entries(objet).sort(([a], [b]) => a.localeCompare(b)));
     const contenu = JSON.stringify({ oeuvres: trie(donnees.oeuvres), versions: trie(donnees.versions),
-      favorites: [...new Set(donnees.favorites)].sort() }, null, 2) + "\n";
+      favorites: [...new Set(donnees.favorites)].sort(), categories: trie(donnees.categories) }, null, 2) + "\n";
     const reponse = await appelerGithub("/repos/" + DEPOT_GITHUB + "/contents/" + FICHIER_COMMENTAIRES, {
       method: "PUT",
       body: JSON.stringify({
@@ -4598,14 +4839,16 @@ function blocRattachement(edition) {
  * Bloc d'un commentaire : son texte, et avec un jeton GitHub, « ✎ Commenter » ou « ✎ Modifier »
  * qui ouvre une zone de saisie (vider la zone retire le commentaire). Rien du tout sans texte ni jeton.
  */
-function blocCommentaire(lire, enregistrer, libelle, classe) {
+function blocCommentaire(lire, enregistrer, libelle, classe, aCote = null) {
   const bloc = creer("div", { classe: "commentaire " + classe });
   const montrer = (confirmation = "") => {
     const texte = lire();
+    const aCoteDuBouton = aCote ? aCote() : null;   // page Œuvre : « ♪ Mettre en favori »
     bloc.replaceChildren(...[
       texte ? creer("p", { classe: "commentaire-texte", texte }) : null,
       jetonGithub() ? creer("button", { type: "button", classe: "bouton-texte commentaire-modifier",
         texte: texte ? "✎ Modifier" : "✎ " + libelle, surclic: saisir }) : null,
+      aCoteDuBouton ? creer("span", { classe: "commentaire-a-cote" }, aCoteDuBouton) : null,
       confirmation ? creer("span", { classe: "commentaire-confirmation", texte: confirmation }) : null,
     ].filter(Boolean));
     bloc.hidden = !bloc.childNodes.length;
