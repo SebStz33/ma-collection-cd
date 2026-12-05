@@ -1,10 +1,10 @@
-Rapport des années d'enregistrement et des disques live, le 2026-12-01
+Rapport des années d'enregistrement et des disques live, le 2026-12-05
 
 Sources des années d'enregistrement (581 éditions) :
   saisie manuelle                    119
-  MB sur édition exacte              258
+  MB sur édition exacte              259
   MB sur autre édition de l'album    18
-  notes Discogs                      74
+  notes Discogs                      73
   titre                              3
   « à trouver »                      0
   aucune année                       109
@@ -133,9 +133,6 @@ Louis Couperin, Blandine Verlet — Les Piéces De Clavessin De Mr. Louis Couper
 
 Louis-Nicolas Clérambault, Les Demoiselles De Saint-Cyr, Emmanuel Mandrin — Chants Et Motets Pour La Royale Maison De Saint-Louis (édition 11908366)
     1993   « Recorded 20-24 June 1993. »
-
-Ludwig van Beethoven, Piotr Anderszewski — Diabelli Variations (édition 1000096)
-    2000   « Recorded during the production of the film "Piotr Anderszewski plays the Diabelli Variations" directed by Bruno Montsaingeon, from July 29 to August 3, 2000, at »
 
 Ludwig van Beethoven, Royal Philharmonic Orchestra, Barry Wordsworth — Symphony No. 1 In C Major, Opus 21 / Symphony No. 7 In A Major, Opus 92 (édition 1257160)
     1994   « recorded in July 1994 at C.T.S. Studios, London. »
