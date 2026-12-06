@@ -1568,12 +1568,19 @@ function ficheMusicBrainz(id) {
   return fichesMusicBrainz.get(id);
 }
 
-/** Repères et parties de l'œuvre : ceux gardés dans le navigateur s'ils sont récents, sinon demandés. */
+/** Repères et parties de l'œuvre : ceux gardés dans le navigateur s'ils sont récents, sinon demandés (et en cas d'échec, les gardés même anciens). */
 async function infosDeLOeuvre(id) {
   const reserve = lireStockage(CLE_INFOS_OEUVRES, {});
   const gardees = reserve[id];
   if (gardees && gardees.version === VERSION_INFOS && Date.now() - gardees.date < JOURS_INFOS * 86400000) return gardees;
-  const infos = { ...(await chercherInfos(id)), version: VERSION_INFOS, date: Date.now() };
+  let infos;
+  try {
+    infos = { ...(await chercherInfos(id)), version: VERSION_INFOS, date: Date.now() };
+  } catch (erreur) {
+    // Hors ligne ou MusicBrainz en panne : on montre ce qui était gardé, même trop ancien, plutôt que rien.
+    if (gardees) return gardees;
+    throw erreur;
+  }
   ecrireStockage(CLE_INFOS_OEUVRES, { ...lireStockage(CLE_INFOS_OEUVRES, {}), [id]: infos });
   return infos;
 }
