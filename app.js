@@ -1357,7 +1357,8 @@ function versionsDeLOeuvre(oeuvre, liste) {
       for (const { plage } of plagesVersion) {
         const id = idDeLaPartie(plage, oeuvre);
         const titre = plage.oeuvre.parente ? titreDeLaPartie(plage.oeuvre.titre, oeuvre.titre) : "Œuvre entière";
-        if (!parties.has(id)) parties.set(id, { titre, secondes: 0, durees: [] });
+        if (!parties.has(id)) parties.set(id, { titre, secondes: 0, durees: [], ids: new Set() });
+        parties.get(id).ids.add(plage.oeuvre.id);   // id MusicBrainz de la partie (partie favorite ♪)
         parties.get(id).secondes += secondesDe(plage.duree) || 0;
         parties.get(id).durees.push(secondesDe(plage.duree) || 0);   // 2 plages ou plus : rattachement à vérifier
         if (plage.position && edition.favoris.has(plage.position)) parties.get(id).favori = true;
@@ -1462,15 +1463,40 @@ function afficherPageOeuvre(liste) {
 }
 
 /**
+ * Au bout d'une partie, dans la liste « Parties » de la page Œuvre : un ♪ discret, un clic la met en favori
+ * (il devient le rond ambre ; un nouveau clic la retire). Sans jeton GitHub : le rond seul, si elle est favorite.
+ */
+function boutonPartieFavorite(ids, titre, oeuvre) {
+  if (!ids.length) return null;
+  const oui = estPartieFavorite(ids);
+  if (!jetonGithub()) return oui ? [" ", pictoFavori("Partie favorite")] : null;
+  const bouton = creer("button", { type: "button", classe: "bouton-texte partie-favorite" + (oui ? " actif" : ""),
+    title: oui ? "Cliquer pour la retirer de mes parties favorites" : "Mettre cette partie en favori", "aria-pressed": String(oui),
+    "aria-label": oui ? "Partie favorite" : "Mettre en favori" },
+    oui ? pictoFavori("Partie favorite") : "♪\uFE0E");
+  bouton.addEventListener("click", async () => {
+    bouton.disabled = true;
+    try {
+      await enregistrerPartieFavorite(ids, !oui, titre, oeuvre);
+      afficher();
+    } catch (erreur) {
+      bouton.disabled = false;
+      window.alert("Partie favorite : " + erreur.message);
+    }
+  });
+  return [" ", bouton];
+}
+
+/**
  * « ♪ Mettre en favori » / « ♪ Œuvre favorite » sur la page Œuvre, à côté de « Commenter cette œuvre ».
  * Avec le jeton GitHub : un bouton (un clic l'ajoute ou la retire) ; sans jeton : la mention seule, si elle est favorite.
  */
 function boutonOeuvreFavorite(oeuvre) {
   const oui = estOeuvreFavorite(oeuvre);
-  if (!jetonGithub()) return oui ? creer("span", { classe: "oeuvre-favorite actif", texte: "♪\uFE0E Œuvre favorite" }) : null;
+  if (!jetonGithub()) return oui ? creer("span", { classe: "oeuvre-favorite actif" }, pictoFavori(), " Œuvre favorite") : null;
   const bouton = creer("button", { type: "button", classe: "bouton-texte oeuvre-favorite" + (oui ? " actif" : ""),
-    texte: oui ? "♪\uFE0E Œuvre favorite" : "♪\uFE0E Mettre en favori",
-    title: oui ? "Cliquer pour la retirer de mes œuvres favorites" : "Ajouter à mes œuvres favorites", "aria-pressed": String(oui) });
+    title: oui ? "Cliquer pour la retirer de mes œuvres favorites" : "Ajouter à mes œuvres favorites", "aria-pressed": String(oui) },
+    oui ? [pictoFavori(), " Œuvre favorite"] : "♪\uFE0E Mettre en favori");
   bouton.addEventListener("click", async () => {
     bouton.disabled = true;
     try {
@@ -1690,13 +1716,22 @@ function remplirParties(bloc, oeuvre, versions, partiesMB) {
   // Mes parties : par id MusicBrainz et par titre (fiches jumelles, voir idDeLaPartie).
   const mesIds = new Set(versions.flatMap((v) => v.plages.map(({ plage }) => plage.oeuvre.id)));
   const mesTitres = new Map();
-  for (const v of versions) for (const [cle, partie] of v.parties) if (cle !== "entiere" && !mesTitres.has(cle)) mesTitres.set(cle, partie.titre);
+  const idsParTitre = new Map();   // clé de la partie -> ses ids MusicBrainz sur mes disques (fiches jumelles comprises)
+  for (const v of versions) {
+    for (const [cle, partie] of v.parties) {
+      if (cle === "entiere") continue;
+      if (!mesTitres.has(cle)) mesTitres.set(cle, partie.titre);
+      if (!idsParTitre.has(cle)) idsParTitre.set(cle, new Set());
+      for (const id of partie.ids) idsParTitre.get(cle).add(id);
+    }
+  }
   const liste = partiesMB
     ? partiesMB.map(({ id, titre }) => {
       const court = titreDeLaPartie(titre, oeuvre.titre);
-      return { titre: court, absente: !mesIds.has(id) && !mesTitres.has(normaliser(court)) };
+      const absente = !mesIds.has(id) && !mesTitres.has(normaliser(court));
+      return { titre: court, absente, ids: absente ? [] : [...new Set([id, ...(idsParTitre.get(normaliser(court)) || [])])] };
     })
-    : [...mesTitres.values()].map((titre) => ({ titre, absente: false }));
+    : [...mesTitres].map(([cle, titre]) => ({ titre, absente: false, ids: [...idsParTitre.get(cle)] }));
   if (liste.length < 2) {
     bloc.hidden = true;
     return;
@@ -1705,8 +1740,8 @@ function remplirParties(bloc, oeuvre, versions, partiesMB) {
   bloc.replaceChildren(
     creer("h3", { classe: "oeuvre-intertitre" }, pluriel(liste.length, "partie"),
       absentes ? creer("span", { classe: "discret", texte: " · en gris, " + pluriel(absentes, "partie") + " sur aucun de mes disques" }) : null),
-    creer("ol", { classe: "liste-parties" }, liste.map(({ titre, absente }) =>
-      creer("li", { classe: absente ? "absente" : null, texte: titre }))));
+    creer("ol", { classe: "liste-parties" }, liste.map(({ titre, absente, ids }) =>
+      creer("li", { classe: absente ? "absente" : null }, titre, absente ? null : boutonPartieFavorite(ids, titre, oeuvre)))));
   bloc.hidden = false;
 }
 
@@ -1772,8 +1807,14 @@ function coeurVersion(version) {
  */
 function tableauDesParties(versions) {
   const toutes = new Map();   // id -> titre, dans l'ordre de la version qui en a le plus
+  const favorites = new Set();   // parties favorites (♪), d'après les ids MusicBrainz de leurs plages
   const parNombre = [...versions].sort((a, b) => b.parties.size - a.parties.size);
-  for (const v of parNombre) for (const [id, partie] of v.parties) if (!toutes.has(id)) toutes.set(id, partie.titre);
+  for (const v of parNombre) {
+    for (const [id, partie] of v.parties) {
+      if (!toutes.has(id)) toutes.set(id, partie.titre);
+      if (id !== "entiere" && estPartieFavorite(partie.ids)) favorites.add(id);
+    }
+  }
   // Dès 2 parties, même pour une seule version : durée de chaque mouvement et plages en double.
   if (!versions.length || [...toutes.keys()].filter((id) => id !== "entiere").length < 2) return null;
   const tableau = creer("table", { classe: "tableau-parties" + (versions.length === 1 ? " une-version" : "") },
@@ -1783,7 +1824,7 @@ function tableauDesParties(versions) {
         (versions.indexOf(v) + 1) + ". " + nomCourtDeLaVersion(v), creer("span", { classe: "colonne-categorie", texte: v.categorie }),
         creer("span", { classe: "colonne-duree", texte: texteMinutes(v.duree.secondes) }))))),
     creer("tbody", {}, [...toutes].map(([id, titre]) => creer("tr", {},
-      creer("th", { texte: titre }),
+      creer("th", {}, favorites.has(id) ? [pictoFavori("Partie favorite"), " "] : null, titre),
       versions.map((v) => {
         const partie = v.parties.get(id);
         if (partie && partie.durees.length > 1) {
@@ -2009,7 +2050,8 @@ function afficherOeuvres() {
     creer("div", { classe: "oeuvres-outils" },
       creer("span", { classe: "oeuvres-champ" }, ajouterCroix(recherche), boutonAide()), genre,
       creer("label", { classe: "case" }, plusieurs, " Au moins 2 versions"),
-      creer("label", { classe: "case" }, favorites, " Œuvres favorites ", creer("span", { classe: "note-favorite", texte: "♪\uFE0E" })),
+      creer("label", { classe: "case", title: "Œuvres favorites, et œuvres dont une partie est favorite" }, favorites,
+        " Œuvres favorites", pictoFavori("Œuvres favorites")),
       pictoDePage("♫\uFE0E", "Œuvres")),
     // Arrivée depuis les statistiques (clic sur un compositeur) : seulement lui, et de quoi revenir.
     ongletOeuvres.compositeur ? creer("p", { classe: "boutons-retour" },
@@ -2117,9 +2159,18 @@ function versionEnFavori(version) {
   return version.plages.some(({ plage }) => plage.position && version.edition.favoris.has(plage.position));
 }
 
-/** « ♪ » d'une œuvre favorite, de la taille du ♥ (variante texte : pas d'emoji sur iPhone). */
+/**
+ * Le picto des favoris d'œuvres : la croche ♪ en noir dans un rond ambre, de la hauteur des lettres.
+ * Le seul endroit qui le fabrique (l'aspect est réglé dans style.css, classe « rond-favori ») :
+ * onglet Œuvres, page Œuvre, fiche. Variante texte \uFE0E : pas d'emoji sur iPhone.
+ */
+function pictoFavori(titre = "Œuvre favorite") {
+  return creer("span", { classe: "rond-favori", texte: "♪\uFE0E", title: titre });
+}
+
+/** Le picto d'une œuvre favorite (ou rien). */
 function noteOeuvreFavorite(oeuvre) {
-  return estOeuvreFavorite(oeuvre) ? creer("span", { classe: "note-favorite", texte: " ♪\uFE0E", title: "Œuvre favorite" }) : null;
+  return estOeuvreFavorite(oeuvre) ? pictoFavori() : null;
 }
 
 /**
@@ -2127,6 +2178,7 @@ function noteOeuvreFavorite(oeuvre) {
  * chaque catégorie est un bloc repliable (déplié pendant une recherche).
  */
 function listeOeuvresDuCompositeur(oeuvres, compositeur, cherche) {
+  const partiesFavorites = partiesFavoritesParOeuvre();
   // « Vêpres ♪ · 3 versions dont 1 ♥ » : ♪ = œuvre favorite, ♥ = versions dont une plage est en favori.
   const ligne = ({ oeuvre, versions, listeVersions }) => {
     const enCoeur = listeVersions.filter(versionEnFavori).length;
@@ -2134,6 +2186,10 @@ function listeOeuvresDuCompositeur(oeuvres, compositeur, cherche) {
     creer("button", { type: "button", classe: "index-nom", surclic: () => allerVers({ ...FILTRES_VIDES, oeuvre }) },
       oeuvre.titre,
       noteOeuvreFavorite(oeuvre),
+      // Œuvre non favorite dont des parties le sont : « · 2 parties ♪ ».
+      !estOeuvreFavorite(oeuvre) && partiesFavorites.get(oeuvre.id)
+        ? creer("span", { classe: "oeuvres-versions" }, " · " + pluriel(partiesFavorites.get(oeuvre.id).size, "partie"),
+          pictoFavori("Parties favorites")) : null,
       versions > 1 ? creer("span", { classe: "oeuvres-versions", texte: " · " + versions + " versions" + (enCoeur ? " dont " + enCoeur : "") }) : null,
       enCoeur ? creer("span", { classe: "coeur-version", texte: " ♥",
         title: versions > 1 ? pluriel(enCoeur, "version") + " avec des plages en favori" : "Plages en favori" }) : null,
@@ -2169,10 +2225,11 @@ function listeOeuvresDuCompositeur(oeuvres, compositeur, cherche) {
 /** Compte et compositeurs de l'onglet Œuvres, d'après la recherche et les réglages. */
 function afficherListeOeuvres() {
   const groupes = oeuvresParCompositeur();
+  const partiesFavorites = partiesFavoritesParOeuvre();
   const cherche = arbreDe(ongletOeuvres.recherche) !== null;
   const garde = (entree) => gardeOeuvre(entree, categorieImposee(entree), cherche);
   const gardeOeuvre = ({ oeuvre, versions, texte, editions: liste }, parLeNom, cherche) => (!ongletOeuvres.plusieurs || versions > 1)
-    && (!ongletOeuvres.favorites || estOeuvreFavorite(oeuvre))
+    && (!ongletOeuvres.favorites || estOeuvreFavorite(oeuvre) || partiesFavorites.has(oeuvre.id))
     && (!ongletOeuvres.categorie || liste.some((e) => editionDansCategorie(e, ongletOeuvres.categorie))
       || (parLeNom && categorieRepondAuChoix(parLeNom, ongletOeuvres.categorie)))
     && (!cherche || rechercheTrouvee(texte, ongletOeuvres.recherche));
@@ -3866,7 +3923,9 @@ function lignePlage(plage, suivi, interpretes = null) {
   return creer("li", { classe: plage.type === "oeuvre" ? "plage plage-oeuvre" : "plage", "data-position": plage.position || null },
     creer("span", { classe: "plage-position", texte: plage.position }),
     creer("div", {},
-      creer("div", { classe: "plage-titre", texte: plage.titre }),
+      creer("div", { classe: "plage-titre" },
+        plage.oeuvre && plage.oeuvre.parente && estPartieFavorite([plage.oeuvre.id]) ? [pictoFavori("Partie favorite"), " "] : null,
+        plage.titre),
       artistes.length ? creer("div", { classe: "plage-artistes", texte: artistes.join(", ") }) : null,
       // Crédits au format Discogs : « Piano – Glenn Gould · Conductor – Herbert von Karajan »
       credits.length ? creer("div", { classe: "plage-credits", texte: creditsParRole(credits) }) : null,
@@ -4699,6 +4758,42 @@ async function enregistrerCategorieOeuvre(oeuvre, categorie) {
 /** Vrai si l'œuvre (son id canonique) est dans mes œuvres favorites. */
 function estOeuvreFavorite(oeuvre) {
   return commentaires.favorites.includes(oeuvre.id);
+}
+
+/**
+ * Parties favorites : chaque partie (mouvement, pièce) est une œuvre MusicBrainz à part entière, avec son id.
+ * Elles vont dans la même liste « favorites » que les œuvres. Une partie peut avoir plusieurs ids
+ * (fiches jumelles, voir regrouperOeuvresJumelles) : elle est favorite si l'un d'eux est dans la liste.
+ */
+function estPartieFavorite(ids) {
+  for (const id of ids) if (commentaires.favorites.includes(id)) return true;
+  return false;
+}
+
+/** Partie ajoutée ou retirée des favorites (tous ses ids à la fois). */
+async function enregistrerPartieFavorite(ids, oui, titre, oeuvre) {
+  await modifierCommentaires((donnees) => {
+    donnees.favorites = donnees.favorites.filter((id) => !ids.includes(id));
+    if (oui) donnees.favorites.push(...ids);
+  }, (oui ? "Partie favorite : " : "Partie retirée des favorites : ") + titre + " (" + oeuvre.titre + ")");
+}
+
+/** Id de l'œuvre -> titres (normalisés) de ses parties favorites présentes sur mes disques. */
+function partiesFavoritesParOeuvre() {
+  const resultat = new Map();
+  if (!commentaires.favorites.length) return resultat;
+  const parcourir = (plages) => {
+    for (const plage of plages) {
+      if (plage.oeuvre && plage.oeuvre.parente && commentaires.favorites.includes(plage.oeuvre.id)) {
+        const reference = oeuvreDeReference(plage.oeuvre);
+        if (!resultat.has(reference.id)) resultat.set(reference.id, new Set());
+        resultat.get(reference.id).add(normaliser(titreDeLaPartie(plage.oeuvre.titre, plage.oeuvre.parente.titre)));
+      }
+      parcourir(plage.sous_plages || []);
+    }
+  };
+  for (const edition of editions) parcourir(edition.plages || []);
+  return resultat;
 }
 
 /** Relit le fichier sur GitHub, le modifie (`modifier(donnees)`) et l'écrit, avec un nouvel essai en cas de conflit. */

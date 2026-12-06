@@ -209,10 +209,16 @@ navigateur de l'appareil, il n'est ni dans le dépôt ni sur le site. Sans jeton
   (clé = `<œuvre>|<n° Discogs>` ou `<œuvre>|<n° Discogs>|<CD>`).
   Plus `"favorites"` : liste des ID MusicBrainz des **œuvres favorites** (signe ♪, coché sur la page Œuvre
   avec le jeton GitHub ; affiché dans l'onglet Œuvres, qui a une case « Œuvres favorites », et sur la fiche).
+  La même liste reçoit les **parties favorites** (une partie est une œuvre MusicBrainz avec son propre ID ; ♪ au bout
+  de chaque partie sur la page Œuvre ; toutes les ID d'une partie de fiches jumelles sont ajoutées ensemble).
+  Le lien œuvre -> partie vient de `parente` dans `collection.json`. Picto unique : `pictoFavori()` (rond ambre,
+  classe CSS `rond-favori`), devant la partie dans le tableau des parties et sur les plages de la fiche ;
+  onglet Œuvres : « · 2 parties ♪ » pour une œuvre non favorite (la case « Œuvres favorites » la garde).
   Et `"categories"` : catégorie choisie à la main pour une œuvre (✎ sur la page Œuvre), prioritaire sur la règle
   du nom et sur la majorité des disques.
 - Page Œuvre : repères (composition, première, tonalité) et liste complète des parties demandés à MusicBrainz
-  (puis Wikidata) à l'ouverture, gardés 30 jours dans le navigateur (clé `infos-oeuvres`, `VERSION_INFOS`).
+  (puis Wikidata) à l'ouverture, gardés 30 jours dans le navigateur (clé `infos-oeuvres`, `VERSION_INFOS`) ;
+  si la nouvelle demande échoue (hors ligne, MusicBrainz en panne), les données gardées sont montrées même plus anciennes.
   `<CD>` est le disque de la **première** plage de la version (« CD 40 »), même quand la page affiche
   « CD 40-41 » pour une version à cheval sur deux disques (`disque` = clé, `disques` = affichage).
 
