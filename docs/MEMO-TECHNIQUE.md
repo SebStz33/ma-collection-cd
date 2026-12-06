@@ -1,6 +1,6 @@
 # Mémo technique : ma collection de CD
 
-> À jour au 05/12/2026 (Service Worker v109, lot « intertitres, axe des années, œuvres favorites »).
+> À jour au 05/12/2026 (Service Worker v110, lot « nouvelle page Œuvre »).
 > Si ces numéros ne correspondent plus au code, le mémo est en retard : le mettre à jour dans la même PR.
 
 Ce mémo explique le fonctionnement de l'outil et les gestes à faire. Il ne décrit pas l'utilisation
@@ -209,6 +209,10 @@ navigateur de l'appareil, il n'est ni dans le dépôt ni sur le site. Sans jeton
   (clé = `<œuvre>|<n° Discogs>` ou `<œuvre>|<n° Discogs>|<CD>`).
   Plus `"favorites"` : liste des ID MusicBrainz des **œuvres favorites** (signe ♪, coché sur la page Œuvre
   avec le jeton GitHub ; affiché dans l'onglet Œuvres, qui a une case « Œuvres favorites », et sur la fiche).
+  Et `"categories"` : catégorie choisie à la main pour une œuvre (✎ sur la page Œuvre), prioritaire sur la règle
+  du nom et sur la majorité des disques.
+- Page Œuvre : repères (composition, première, tonalité) et liste complète des parties demandés à MusicBrainz
+  (puis Wikidata) à l'ouverture, gardés 30 jours dans le navigateur (clé `infos-oeuvres`, `VERSION_INFOS`).
   `<CD>` est le disque de la **première** plage de la version (« CD 40 »), même quand la page affiche
   « CD 40-41 » pour une version à cheval sur deux disques (`disque` = clé, `disques` = affichage).
 

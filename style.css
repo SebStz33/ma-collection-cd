@@ -489,6 +489,7 @@ input:focus-visible, select:focus-visible, button:focus-visible {
   .edition { padding: 16px; padding-top: calc(16px + env(safe-area-inset-top)); }
   .edition textarea, .edition select, .petite-boite input { font-size: 16px; }  /* évite le zoom automatique de l'iPhone */
   .commentaire-saisie textarea { font-size: 16px; }
+  .categorie-menu { font-size: 16px; }   /* évite le zoom automatique de l'iPhone */
   .commentaire-version { margin-left: 8px; }
   .entete { padding-left: 12px; padding-right: 12px; }
   .compteur { flex-basis: 100%; order: 3; }
@@ -610,13 +611,22 @@ input.recherche-fiche { font-size: 13px; padding: 4px 8px; }
 .coeur-version { color: var(--accent); }
 /* Œuvre favorite : ♪ ambre, de la taille du ♥ ; sur la page Œuvre, bouton gris tant qu'elle n'est pas favorite */
 .note-favorite { color: var(--accent); font-size: 1.5em; line-height: 1; }   /* la croche est un glyphe plus petit que ♥ */
-.bouton-note-favorite {
-  background: none; border: 0; padding: 4px 6px; margin-left: 4px; font-size: 26px; line-height: 1;   /* la croche paraît petite : grossie pour égaler le ♥ */
-  color: var(--texte-discret); opacity: .4; cursor: pointer; vertical-align: middle;
-}
-.bouton-note-favorite.actif { opacity: 1; }
-.bouton-note-favorite.actif { color: var(--accent); }
-.bouton-note-favorite:disabled { opacity: 0.5; cursor: wait; }
+.commentaire-a-cote { margin-left: 18px; }
+.oeuvre-favorite { font-size: 13px; color: var(--texte-2); }
+.oeuvre-favorite.actif { color: var(--accent); }
+.oeuvre-favorite:disabled { opacity: 0.5; cursor: wait; }
+/* Page Œuvre : catégorie de rattachement, repères (composition, première…) et liste des parties */
+.oeuvre-categorie { margin: 0 0 8px; font-size: 14px; color: var(--texte-2); }
+.oeuvre-categorie strong { color: var(--texte); font-weight: 600; }
+.categorie-modifier { font-size: 13px; }
+.categorie-menu { font-size: 14px; max-width: 100%; }
+.oeuvre-reperes { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 0 0 18px; font-size: 14px; }
+.oeuvre-reperes[hidden], .oeuvre-parties[hidden] { display: none; }
+.oeuvre-reperes dt { color: var(--texte-discret); }
+.oeuvre-reperes dd { margin: 0; }
+.liste-parties { margin: 0 0 20px; padding-left: 0; list-style: none;   /* les titres MusicBrainz portent déjà leur numéro */
+  font-size: 14px; line-height: 1.6; }
+.liste-parties .absente { color: var(--texte-discret); }
 .favori:disabled { cursor: wait; }
 
 /* Flèches de la fiche : « ↓ Fin » à droite de la recherche, « ↑ Début » tout en bas */
