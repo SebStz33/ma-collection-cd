@@ -1463,17 +1463,16 @@ function afficherPageOeuvre(liste) {
 }
 
 /**
- * Au bout d'une partie, dans la liste « Parties » de la page Œuvre : un ♪ discret, un clic la met en favori
- * (il devient le rond ambre ; un nouveau clic la retire). Sans jeton GitHub : le rond seul, si elle est favorite.
+ * Une partie dans la liste « Parties » de la page Œuvre : tout son nom est un bouton, avec un ♪ discret au bout ;
+ * un clic la met en favori (le ♪ devient le rond ambre ; un nouveau clic la retire).
+ * Sans jeton GitHub : le nom, suivi du rond si elle est favorite.
  */
 function boutonPartieFavorite(ids, titre, oeuvre) {
-  if (!ids.length) return null;
   const oui = estPartieFavorite(ids);
-  if (!jetonGithub()) return oui ? [" ", pictoFavori("Partie favorite")] : null;
-  const bouton = creer("button", { type: "button", classe: "bouton-texte partie-favorite" + (oui ? " actif" : ""),
-    title: oui ? "Cliquer pour la retirer de mes parties favorites" : "Mettre cette partie en favori", "aria-pressed": String(oui),
-    "aria-label": oui ? "Partie favorite" : "Mettre en favori" },
-    oui ? pictoFavori("Partie favorite") : "♪\uFE0E");
+  if (!ids.length || !jetonGithub()) return [titre, oui ? [" ", pictoFavori("Partie favorite")] : null];
+  const bouton = creer("button", { type: "button", classe: "partie-favorite" + (oui ? " actif" : ""),
+    title: oui ? "Cliquer pour la retirer de mes parties favorites" : "Mettre cette partie en favori", "aria-pressed": String(oui) },
+    titre, " ", oui ? pictoFavori("Partie favorite") : creer("span", { classe: "note-a-cocher", texte: "♪\uFE0E" }));
   bouton.addEventListener("click", async () => {
     bouton.disabled = true;
     try {
@@ -1484,7 +1483,7 @@ function boutonPartieFavorite(ids, titre, oeuvre) {
       window.alert("Partie favorite : " + erreur.message);
     }
   });
-  return [" ", bouton];
+  return bouton;
 }
 
 /**
@@ -1741,7 +1740,7 @@ function remplirParties(bloc, oeuvre, versions, partiesMB) {
     creer("h3", { classe: "oeuvre-intertitre" }, pluriel(liste.length, "partie"),
       absentes ? creer("span", { classe: "discret", texte: " · en gris, " + pluriel(absentes, "partie") + " sur aucun de mes disques" }) : null),
     creer("ol", { classe: "liste-parties" }, liste.map(({ titre, absente, ids }) =>
-      creer("li", { classe: absente ? "absente" : null }, titre, absente ? null : boutonPartieFavorite(ids, titre, oeuvre)))));
+      creer("li", { classe: absente ? "absente" : null }, absente ? titre : boutonPartieFavorite(ids, titre, oeuvre)))));
   bloc.hidden = false;
 }
 

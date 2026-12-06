@@ -611,12 +611,14 @@ input.recherche-fiche { font-size: 13px; padding: 4px 8px; }
 .coeur-version { color: var(--accent); }
 /* Œuvre ou partie favorite : la croche noire dans un rond ambre, de la hauteur des lettres (pictoFavori dans app.js).
    Sur la page Œuvre, bouton gris tant qu'elle n'est pas favorite. */
-.rond-favori { display: inline-block; width: 0.9em; height: 0.9em; line-height: 0.92em; border-radius: 50%;
-  background: var(--accent); color: #111; text-align: center; font-size: 1.2em; font-weight: 600;
-  vertical-align: -0.1em; margin: 0 0.15em 0 0.25em; font-style: normal; }
-.partie-favorite { font-size: 14px; color: var(--texte-discret); opacity: .45; padding: 0 4px; }
-.partie-favorite:hover, .partie-favorite:focus-visible { opacity: 1; }
-.partie-favorite.actif { opacity: 1; }
+.rond-favori { display: inline-flex; align-items: center; justify-content: center; width: 1.1em; height: 1.1em;
+  border-radius: 50%; background: var(--accent); color: #111; font-size: 1em; line-height: 1; font-weight: 600;
+  vertical-align: -0.15em; margin: 0 0.15em 0 0.25em; font-style: normal; text-indent: 0; }
+/* Liste des parties : tout le nom est cliquable, ♪ gris au bout tant que la partie n'est pas favorite */
+.partie-favorite { background: none; border: 0; padding: 2px 0; margin: 0; font: inherit; color: var(--texte);
+  text-align: left; cursor: pointer; width: 100%; }
+.partie-favorite .note-a-cocher { color: var(--texte-discret); opacity: .6; margin-left: 0.25em; }
+.partie-favorite:hover .note-a-cocher, .partie-favorite:focus-visible .note-a-cocher { opacity: 1; color: var(--accent); }
 .partie-favorite:disabled { cursor: wait; opacity: .5; }
 .commentaire-a-cote { margin-left: 18px; }
 .oeuvre-favorite { font-size: 13px; color: var(--texte-2); }
