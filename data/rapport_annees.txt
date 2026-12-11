@@ -1,13 +1,13 @@
-Rapport des années d'enregistrement et des disques live, le 2026-12-06
+Rapport des années d'enregistrement et des disques live, le 2026-12-11
 
-Sources des années d'enregistrement (581 éditions) :
-  saisie manuelle                    119
-  MB sur édition exacte              259
-  MB sur autre édition de l'album    18
-  notes Discogs                      73
+Sources des années d'enregistrement (595 éditions) :
+  saisie manuelle                    125
+  MB sur édition exacte              264
+  MB sur autre édition de l'album    19
+  notes Discogs                      72
   titre                              3
   « à trouver »                      0
-  aucune année                       109
+  aucune année                       112
 
 1. Années tirées des notes Discogs (affichées ; à corriger dans le champ manuel si besoin)
 
@@ -83,6 +83,9 @@ Frédéric Chopin, Polish Festival Orchestra, Krystian Zimerman — Piano Concer
 Georg Friedrich Händel, David Daniels, Orchestra Of The Age Of Enlightenment, Roger Norrington — Operatic Arias (édition 16547625)
     1998   « Recorded 11, 13 & 15 February 1998. »
 
+George Benson — 100 Ans de Jazz (édition 8641189)
+    1966   « Enregistrements de 1966 »
+
 Herbert Distel — La Stazione (édition 2453355)
     1987   « recorded in 1987 at Central Station in Milan/Italy »
 
@@ -119,9 +122,6 @@ Joseph Haydn, Zhu Xiao-Mei — Sonates (édition 22909949)
 Joseph Phibbs, Wolfgang Amadeus Mozart, Mark Van De Wiel, Philharmonia Orchestra, The London Chamber Orchestra, Christopher Warren-Green — Clarinet Concertos (édition 20485585)
     2013 – 2017   « recorded in Henry Wood Hall, London on 12th November 2017. / recorded live in concert in Cadogan Hall, London on 23rd January 2013. »
 
-Julie Campiche — Unspoken (édition 36751258)
-    2024   « Recorded by: Marelle Studio by Fabien Iannone June 2024 »
-
 Julien Lourau — Forget² (édition 11267710)
     2004   « Recorded june and october 2004 at Studio 440 (Montreuil) by Mickaël Seminatore & Jeff Sharel. Mixed fall 2004 by Jeff Sharel. »
 
@@ -133,9 +133,6 @@ Louis Couperin, Blandine Verlet — Les Piéces De Clavessin De Mr. Louis Couper
 
 Louis-Nicolas Clérambault, Les Demoiselles De Saint-Cyr, Emmanuel Mandrin — Chants Et Motets Pour La Royale Maison De Saint-Louis (édition 11908366)
     1993   « Recorded 20-24 June 1993. »
-
-Ludwig van Beethoven, Royal Philharmonic Orchestra, Barry Wordsworth — Symphony No. 1 In C Major, Opus 21 / Symphony No. 7 In A Major, Opus 92 (édition 1257160)
-    1994   « recorded in July 1994 at C.T.S. Studios, London. »
 
 Manu Codjia, Daniel Humair, François Moutin — Songlines (édition 7884170)
     2006   « Recorded and mixed at Studio La Buissonne in Pernes-Les-Fontaines in September 2006 »
@@ -258,14 +255,11 @@ Wolfgang Amadeus Mozart, The Cleveland Orchestra, George Szell — Symphonies: N
     « 196, 1964, 1968 »
 
 
-4. « Live » automatique (notes ou titre, champ « Live / Studio » vide) : 20
+4. « Live » automatique (notes ou titre, champ « Live / Studio » vide) : 19
    Affiché « Live » dans la page. Une erreur : choisir « Studio » ou « Live et Studio » dans Discogs.
 
 András Schiff — Encores After Beethoven (édition 9423778)
     notes : « 06 May 21, 2006 / Vol. VII Concert recordings at Tonhalle Zürich March 2004 – May 2006 An ECM »
-
-Arturo Benedetti Michelangeli, Frédéric Chopin — Arturo Benedetti Michelangeli Plays Chopin (édition 5805270)
-    notes : « Recorded live in Bregenz, March 3, 1985 »
 
 Carla Bley, Steve Swallow, The Partyka Brass Quintet — Carla's Christmas Carols (édition 2399321)
     notes : « recorded on December 4, 2008, live in Berlin at The Passionskirche This project was or »
