@@ -1,7 +1,7 @@
-Rapport des années d'enregistrement et des disques live, le 2026-12-11
+Rapport des années d'enregistrement et des disques live, le 2026-12-13
 
-Sources des années d'enregistrement (595 éditions) :
-  saisie manuelle                    125
+Sources des années d'enregistrement (596 éditions) :
+  saisie manuelle                    126
   MB sur édition exacte              264
   MB sur autre édition de l'album    19
   notes Discogs                      72

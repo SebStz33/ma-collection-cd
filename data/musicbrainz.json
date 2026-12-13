@@ -207642,6 +207642,469 @@
   "release": "fd11570a-fdf5-3186-8700-6126c6098e3d",
   "version": 14
  },
+ "9575602": {
+  "annee_parution": 2008,
+  "annees_enregistrement": [
+   2007,
+   2007
+  ],
+  "durees": [
+   204000,
+   138000,
+   454000,
+   104000,
+   94000,
+   514000,
+   441000,
+   692000,
+   1299000,
+   150000,
+   51000,
+   166000,
+   102000,
+   150000
+  ],
+  "images": [],
+  "maj": "2026-12-13",
+  "methode": "code_barre",
+  "nb_plages": 14,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Barbara Zanichelli",
+     "mdi ensemble",
+     "杉山洋一",
+     "Giorgio Casati",
+     "Sonia Formenti",
+     "François Volpé"
+    ],
+    "compositeur": "Stefano Gervasoni",
+    "id": "2bba8e13-c7f5-4eab-971a-290eea9d3a25",
+    "parente": {
+     "id": "faa99384-954a-4e6b-bc64-90a77ebd1f76",
+     "titre": "Least Bee"
+    },
+    "roles": {
+     "Barbara Zanichelli": "soprano vocals",
+     "François Volpé": "percussion",
+     "Giorgio Casati": "cello",
+     "Sonia Formenti": "flute",
+     "杉山洋一": "conductor"
+    },
+    "titre": "Least Bee: I. 1074"
+   },
+   {
+    "artistes": [
+     "Barbara Zanichelli",
+     "mdi ensemble",
+     "杉山洋一",
+     "Giorgio Casati",
+     "Sonia Formenti",
+     "François Volpé"
+    ],
+    "compositeur": "Stefano Gervasoni",
+    "id": "641148fd-0515-4e6b-a153-bc1a0c87dfd1",
+    "parente": {
+     "id": "faa99384-954a-4e6b-bc64-90a77ebd1f76",
+     "titre": "Least Bee"
+    },
+    "roles": {
+     "Barbara Zanichelli": "soprano vocals",
+     "François Volpé": "percussion",
+     "Giorgio Casati": "cello",
+     "Sonia Formenti": "flute",
+     "杉山洋一": "conductor"
+    },
+    "titre": "Least Bee: II. 1766"
+   },
+   {
+    "artistes": [
+     "Barbara Zanichelli",
+     "mdi ensemble",
+     "杉山洋一",
+     "Giorgio Casati",
+     "Sonia Formenti",
+     "François Volpé"
+    ],
+    "compositeur": "Stefano Gervasoni",
+    "id": "78f57515-ecbc-4e0d-96e2-c760d78f9bf5",
+    "parente": {
+     "id": "faa99384-954a-4e6b-bc64-90a77ebd1f76",
+     "titre": "Least Bee"
+    },
+    "roles": {
+     "Barbara Zanichelli": "soprano vocals",
+     "François Volpé": "percussion",
+     "Giorgio Casati": "cello",
+     "Sonia Formenti": "flute",
+     "杉山洋一": "conductor"
+    },
+    "titre": "Least Bee: III. 1602"
+   },
+   {
+    "artistes": [
+     "Barbara Zanichelli",
+     "mdi ensemble",
+     "杉山洋一",
+     "Giorgio Casati",
+     "Sonia Formenti",
+     "François Volpé"
+    ],
+    "compositeur": "Stefano Gervasoni",
+    "id": "08c670dd-b97d-4d67-b777-323abef23173",
+    "parente": {
+     "id": "faa99384-954a-4e6b-bc64-90a77ebd1f76",
+     "titre": "Least Bee"
+    },
+    "roles": {
+     "Barbara Zanichelli": "soprano vocals",
+     "François Volpé": "percussion",
+     "Giorgio Casati": "cello",
+     "Sonia Formenti": "flute",
+     "杉山洋一": "conductor"
+    },
+    "titre": "Least Bee: IV. 676"
+   },
+   {
+    "artistes": [
+     "Barbara Zanichelli",
+     "mdi ensemble",
+     "杉山洋一",
+     "Giorgio Casati",
+     "Sonia Formenti",
+     "François Volpé"
+    ],
+    "compositeur": "Stefano Gervasoni",
+    "id": "8a745ce5-94fd-41ed-9487-0aab1bcf1f50",
+    "parente": {
+     "id": "faa99384-954a-4e6b-bc64-90a77ebd1f76",
+     "titre": "Least Bee"
+    },
+    "roles": {
+     "Barbara Zanichelli": "soprano vocals",
+     "François Volpé": "percussion",
+     "Giorgio Casati": "cello",
+     "Sonia Formenti": "flute",
+     "杉山洋一": "conductor"
+    },
+    "titre": "Least Bee: V. 1155"
+   },
+   {
+    "artistes": [
+     "mdi ensemble",
+     "杉山洋一",
+     "Jacopo Bigi",
+     "Giorgio Casati",
+     "Paolo Casiraghi",
+     "Sonia Formenti",
+     "Paolo Fumagalli"
+    ],
+    "compositeur": "Stefano Gervasoni",
+    "id": "ec3013a3-b0b5-4eeb-9386-93860649657c",
+    "parente": null,
+    "roles": {
+     "Giorgio Casati": "cello",
+     "Jacopo Bigi": "violin",
+     "Paolo Casiraghi": "clarinet",
+     "Paolo Fumagalli": "viola",
+     "Sonia Formenti": "flute",
+     "杉山洋一": "conductor"
+    },
+    "titre": "An"
+   },
+   {
+    "artistes": [
+     "mdi ensemble",
+     "杉山洋一",
+     "Jacopo Bigi",
+     "Alessandro Caprotti",
+     "Giorgio Casati",
+     "Paolo Casiraghi",
+     "Alessandro Dolci",
+     "Sonia Formenti",
+     "Paolo Fumagalli",
+     "Frederic Gnuffi"
+    ],
+    "compositeur": "Stefano Gervasoni",
+    "id": "af412597-262a-40c2-845c-be07b173c56d",
+    "parente": null,
+    "roles": {
+     "Alessandro Caprotti": "bassoon",
+     "Alessandro Dolci": "piano",
+     "Frederic Gnuffi": "French horn",
+     "Giorgio Casati": "cello",
+     "Jacopo Bigi": "violin",
+     "Paolo Casiraghi": "clarinet",
+     "Paolo Fumagalli": "viola",
+     "Sonia Formenti": "flute",
+     "杉山洋一": "conductor"
+    },
+    "titre": "Animato"
+   },
+   {
+    "artistes": [
+     "mdi ensemble",
+     "杉山洋一",
+     "Francesca Alleva",
+     "Emiliano Amadori",
+     "Simone Beneventi",
+     "Jacopo Bigi",
+     "Giorgio Casati",
+     "Paolo Casiraghi",
+     "Benedetta Cassano",
+     "Alessandro Dolci",
+     "Sonia Formenti",
+     "Paolo Fumagalli",
+     "Federica Mancini",
+     "Leopoldo Saracino",
+     "Luca Casiraghi"
+    ],
+    "compositeur": "Stefano Gervasoni",
+    "id": "7927176d-29a6-4404-bede-2709cbb44df2",
+    "parente": null,
+    "roles": {
+     "Alessandro Dolci": "piano",
+     "Benedetta Cassano": "mandolin",
+     "Emiliano Amadori": "double bass",
+     "Federica Mancini": "harp",
+     "Francesca Alleva": "oboe",
+     "Giorgio Casati": "cello",
+     "Jacopo Bigi": "violin",
+     "Leopoldo Saracino": "guitar",
+     "Luca Casiraghi": "percussion",
+     "Paolo Casiraghi": "clarinet",
+     "Paolo Fumagalli": "viola",
+     "Simone Beneventi": "percussion",
+     "Sonia Formenti": "flute",
+     "杉山洋一": "conductor"
+    },
+    "titre": "Antiterra"
+   },
+   {
+    "artistes": [
+     "François Volpé",
+     "Luigi Gaggero",
+     "mdi ensemble",
+     "杉山洋一",
+     "Emiliano Amadori",
+     "Jacopo Bigi",
+     "Giorgio Casati",
+     "Paolo Casiraghi",
+     "Sonia Formenti",
+     "Paolo Fumagalli",
+     "Frederic Gnuffi"
+    ],
+    "compositeur": "Stefano Gervasoni",
+    "id": "cc479fba-6354-49e0-a41f-435168ef12f9",
+    "parente": null,
+    "roles": {
+     "Emiliano Amadori": "double bass",
+     "François Volpé": "percussion",
+     "Frederic Gnuffi": "French horn",
+     "Giorgio Casati": "cello",
+     "Jacopo Bigi": "violin",
+     "Luigi Gaggero": "cimbalom",
+     "Paolo Casiraghi": "clarinet",
+     "Paolo Fumagalli": "viola",
+     "Sonia Formenti": "flute",
+     "杉山洋一": "conductor"
+    },
+    "titre": "Epicadenza"
+   },
+   {
+    "artistes": [
+     "Silvana Torto",
+     "mdi ensemble",
+     "杉山洋一",
+     "Emiliano Amadori",
+     "Simone Beneventi",
+     "Jacopo Bigi",
+     "Giorgio Casati",
+     "Paolo Casiraghi",
+     "Carlotta Conrado",
+     "Alessandro Dolci",
+     "Sonia Formenti",
+     "Paolo Fumagalli",
+     "Luca Casiraghi"
+    ],
+    "compositeur": "Stefano Gervasoni",
+    "id": "630ed352-428f-44c0-9dd3-836f3792e3a2",
+    "parente": {
+     "id": "51e8e349-c881-440a-8b1e-676cf88bb934",
+     "titre": "Godspell"
+    },
+    "roles": {
+     "Alessandro Dolci": "piano",
+     "Carlotta Conrado": "violin",
+     "Emiliano Amadori": "double bass",
+     "Giorgio Casati": "cello",
+     "Jacopo Bigi": "violin",
+     "Luca Casiraghi": "percussion",
+     "Paolo Casiraghi": "clarinet",
+     "Paolo Fumagalli": "viola",
+     "Silvana Torto": "mezzo-soprano vocals",
+     "Simone Beneventi": "percussion",
+     "Sonia Formenti": "flute",
+     "杉山洋一": "conductor"
+    },
+    "titre": "Godspell: I. The West Wind"
+   },
+   {
+    "artistes": [
+     "Silvana Torto",
+     "mdi ensemble",
+     "杉山洋一",
+     "Emiliano Amadori",
+     "Simone Beneventi",
+     "Jacopo Bigi",
+     "Giorgio Casati",
+     "Paolo Casiraghi",
+     "Carlotta Conrado",
+     "Alessandro Dolci",
+     "Sonia Formenti",
+     "Paolo Fumagalli",
+     "Luca Casiraghi"
+    ],
+    "compositeur": "Stefano Gervasoni",
+    "id": "1a1db591-a959-41e5-9ce9-67bc52701df4",
+    "parente": {
+     "id": "51e8e349-c881-440a-8b1e-676cf88bb934",
+     "titre": "Godspell"
+    },
+    "roles": {
+     "Alessandro Dolci": "piano",
+     "Carlotta Conrado": "violin",
+     "Emiliano Amadori": "double bass",
+     "Giorgio Casati": "cello",
+     "Jacopo Bigi": "violin",
+     "Luca Casiraghi": "percussion",
+     "Paolo Casiraghi": "clarinet",
+     "Paolo Fumagalli": "viola",
+     "Silvana Torto": "mezzo-soprano vocals",
+     "Simone Beneventi": "percussion",
+     "Sonia Formenti": "flute",
+     "杉山洋一": "conductor"
+    },
+    "titre": "Godspell: II. Home for the Holiday"
+   },
+   {
+    "artistes": [
+     "Silvana Torto",
+     "mdi ensemble",
+     "杉山洋一",
+     "Emiliano Amadori",
+     "Simone Beneventi",
+     "Jacopo Bigi",
+     "Giorgio Casati",
+     "Paolo Casiraghi",
+     "Carlotta Conrado",
+     "Alessandro Dolci",
+     "Sonia Formenti",
+     "Paolo Fumagalli",
+     "Luca Casiraghi"
+    ],
+    "compositeur": "Stefano Gervasoni",
+    "id": "40179e26-46a2-48d3-9881-5959b79f7099",
+    "parente": {
+     "id": "51e8e349-c881-440a-8b1e-676cf88bb934",
+     "titre": "Godspell"
+    },
+    "roles": {
+     "Alessandro Dolci": "piano",
+     "Carlotta Conrado": "violin",
+     "Emiliano Amadori": "double bass",
+     "Giorgio Casati": "cello",
+     "Jacopo Bigi": "violin",
+     "Luca Casiraghi": "percussion",
+     "Paolo Casiraghi": "clarinet",
+     "Paolo Fumagalli": "viola",
+     "Silvana Torto": "mezzo-soprano vocals",
+     "Simone Beneventi": "percussion",
+     "Sonia Formenti": "flute",
+     "杉山洋一": "conductor"
+    },
+    "titre": "Godspell: III. Gospel"
+   },
+   {
+    "artistes": [
+     "Silvana Torto",
+     "mdi ensemble",
+     "杉山洋一",
+     "Emiliano Amadori",
+     "Simone Beneventi",
+     "Jacopo Bigi",
+     "Giorgio Casati",
+     "Paolo Casiraghi",
+     "Carlotta Conrado",
+     "Alessandro Dolci",
+     "Sonia Formenti",
+     "Paolo Fumagalli",
+     "Luca Casiraghi"
+    ],
+    "compositeur": "Stefano Gervasoni",
+    "id": "df2ab8bc-6e9c-4870-a87b-a23b77eaf9f7",
+    "parente": {
+     "id": "51e8e349-c881-440a-8b1e-676cf88bb934",
+     "titre": "Godspell"
+    },
+    "roles": {
+     "Alessandro Dolci": "piano",
+     "Carlotta Conrado": "violin",
+     "Emiliano Amadori": "double bass",
+     "Giorgio Casati": "cello",
+     "Jacopo Bigi": "violin",
+     "Luca Casiraghi": "percussion",
+     "Paolo Casiraghi": "clarinet",
+     "Paolo Fumagalli": "viola",
+     "Silvana Torto": "mezzo-soprano vocals",
+     "Simone Beneventi": "percussion",
+     "Sonia Formenti": "flute",
+     "杉山洋一": "conductor"
+    },
+    "titre": "Godspell: IV. Growing Season"
+   },
+   {
+    "artistes": [
+     "Silvana Torto",
+     "mdi ensemble",
+     "杉山洋一",
+     "Emiliano Amadori",
+     "Simone Beneventi",
+     "Jacopo Bigi",
+     "Giorgio Casati",
+     "Paolo Casiraghi",
+     "Carlotta Conrado",
+     "Alessandro Dolci",
+     "Sonia Formenti",
+     "Paolo Fumagalli",
+     "Luca Casiraghi"
+    ],
+    "compositeur": "Stefano Gervasoni",
+    "id": "73a82fe1-37f3-45a5-8167-9ebb284bd339",
+    "parente": {
+     "id": "51e8e349-c881-440a-8b1e-676cf88bb934",
+     "titre": "Godspell"
+    },
+    "roles": {
+     "Alessandro Dolci": "piano",
+     "Carlotta Conrado": "violin",
+     "Emiliano Amadori": "double bass",
+     "Giorgio Casati": "cello",
+     "Jacopo Bigi": "violin",
+     "Luca Casiraghi": "percussion",
+     "Paolo Casiraghi": "clarinet",
+     "Paolo Fumagalli": "viola",
+     "Silvana Torto": "mezzo-soprano vocals",
+     "Simone Beneventi": "percussion",
+     "Sonia Formenti": "flute",
+     "杉山洋一": "conductor"
+    },
+    "titre": "Godspell: V. Brooklyn Morning"
+   }
+  ],
+  "release": "7d243892-e2b0-4922-bc25-e8c4cc6ac053",
+  "version": 14
+ },
  "9585817": {
   "annee_parution": 2008,
   "annees_enregistrement": [
