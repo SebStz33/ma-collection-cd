@@ -9371,7 +9371,7 @@
     "url": "https://coverartarchive.org/release/72362ff4-b635-462c-b21e-3da4e9f7ad76/1149505524-500.jpg"
    }
   ],
-  "maj": "2026-11-14",
+  "maj": "2026-12-15",
   "methode": "edition",
   "nb_plages": 13,
   "oeuvres": [
@@ -9725,6 +9725,197 @@
    }
   ],
   "release": "096281e9-99bc-4377-a611-f9ecd350144c",
+  "version": 14
+ },
+ "10795384": {
+  "annee_parution": 2003,
+  "annees_enregistrement": [
+   2003,
+   2003
+  ],
+  "durees": [
+   726000,
+   500013,
+   458986,
+   362000,
+   216400,
+   931573,
+   925013,
+   170026
+  ],
+  "images": [
+   {
+    "miniature": "https://coverartarchive.org/release/b556fc61-2c75-4311-80df-1a609f61f054/3146181000-250.jpg",
+    "original": "https://coverartarchive.org/release/b556fc61-2c75-4311-80df-1a609f61f054/3146181000.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/b556fc61-2c75-4311-80df-1a609f61f054/3146181000-500.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/b556fc61-2c75-4311-80df-1a609f61f054/3146442177-250.jpg",
+    "original": "https://coverartarchive.org/release/b556fc61-2c75-4311-80df-1a609f61f054/3146442177.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/b556fc61-2c75-4311-80df-1a609f61f054/3146442177-500.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/b556fc61-2c75-4311-80df-1a609f61f054/3146451014-250.jpg",
+    "original": "https://coverartarchive.org/release/b556fc61-2c75-4311-80df-1a609f61f054/3146451014.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/b556fc61-2c75-4311-80df-1a609f61f054/3146451014-500.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/b556fc61-2c75-4311-80df-1a609f61f054/3146469334-250.jpg",
+    "original": "https://coverartarchive.org/release/b556fc61-2c75-4311-80df-1a609f61f054/3146469334.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/b556fc61-2c75-4311-80df-1a609f61f054/3146469334-500.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/b556fc61-2c75-4311-80df-1a609f61f054/3146474285-250.jpg",
+    "original": "https://coverartarchive.org/release/b556fc61-2c75-4311-80df-1a609f61f054/3146474285.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/b556fc61-2c75-4311-80df-1a609f61f054/3146474285-500.jpg"
+   }
+  ],
+  "maj": "2026-12-15",
+  "methode": "code_barre",
+  "nb_plages": 8,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Hélène Grimaud"
+    ],
+    "compositeur": "John Corigliano",
+    "id": "43038401-6f64-4e93-a532-e0473b3af93a",
+    "parente": null,
+    "roles": {
+     "Hélène Grimaud": "piano"
+    },
+    "titre": "Fantasia on an Ostinato"
+   },
+   {
+    "artistes": [
+     "Hélène Grimaud"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "e8440c0e-14c6-365f-9527-95c8dee93eef",
+    "parente": {
+     "id": "3edecd40-7725-4037-ad2c-b4d34fe903d9",
+     "titre": "Sonata for Piano no. 17 in D minor, op. 31 no. 2 \"Tempest\""
+    },
+    "roles": {
+     "Hélène Grimaud": "piano"
+    },
+    "titre": "Sonata for Piano no. 17 in D minor, op. 31 no. 2 \"Tempest\": I. Largo - Allegro"
+   },
+   {
+    "artistes": [
+     "Hélène Grimaud"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "4d62af62-c5af-3400-9ab8-809732514650",
+    "parente": {
+     "id": "3edecd40-7725-4037-ad2c-b4d34fe903d9",
+     "titre": "Sonata for Piano no. 17 in D minor, op. 31 no. 2 \"Tempest\""
+    },
+    "roles": {
+     "Hélène Grimaud": "piano"
+    },
+    "titre": "Sonata for Piano no. 17 in D minor, op. 31 no. 2 \"Tempest\": II. Adagio"
+   },
+   {
+    "artistes": [
+     "Hélène Grimaud"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "3d8ae4dd-a5f9-3bdf-b63f-4544a99e0fc6",
+    "parente": {
+     "id": "3edecd40-7725-4037-ad2c-b4d34fe903d9",
+     "titre": "Sonata for Piano no. 17 in D minor, op. 31 no. 2 \"Tempest\""
+    },
+    "roles": {
+     "Hélène Grimaud": "piano"
+    },
+    "titre": "Sonata for Piano no. 17 in D minor, op. 31 no. 2 \"Tempest\": III. Allegretto"
+   },
+   {
+    "artistes": [
+     "Sveriges Radios Symfoniorkester",
+     "Esa‐Pekka Salonen",
+     "Radiokören",
+     "Hélène Grimaud",
+     "Lone Larsen"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "5e3e82ff-4fef-3a2f-a8da-1532d7740075",
+    "parente": {
+     "id": "29d54cda-8a84-3e7a-9984-6085fec39624",
+     "titre": "Fantasia for Piano, Chorus, and Orchestra in C minor, op. 80 “Choral Fantasy”"
+    },
+    "roles": {
+     "Esa‐Pekka Salonen": "conductor",
+     "Hélène Grimaud": "piano",
+     "Lone Larsen": "chorus master",
+     "Radiokören": "choir vocals"
+    },
+    "titre": "Fantasia for Piano, Chorus, and Orchestra in C minor, op. 80 “Choral Fantasy”: I. Adagio"
+   },
+   {
+    "artistes": [
+     "Sveriges Radios Symfoniorkester",
+     "Esa‐Pekka Salonen",
+     "Radiokören",
+     "Hélène Grimaud",
+     "Lone Larsen"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "7ce8aff4-ba09-355e-b8c9-f4376c99e7fa",
+    "parente": {
+     "id": "29d54cda-8a84-3e7a-9984-6085fec39624",
+     "titre": "Fantasia for Piano, Chorus, and Orchestra in C minor, op. 80 “Choral Fantasy”"
+    },
+    "roles": {
+     "Esa‐Pekka Salonen": "conductor",
+     "Hélène Grimaud": "piano",
+     "Lone Larsen": "chorus master",
+     "Radiokören": "choir vocals"
+    },
+    "titre": "Fantasia for Piano, Chorus, and Orchestra in C minor, op. 80 “Choral Fantasy”: II. Finale: Allegro – Meno allegro (Allegretto) – Allegro molto – Adagio ma non troppo – Marcia, assai vivace – Allegro – Allegretto ma non troppo quasi andante con moto »Schmeichelnd hold und liebliech klingen« – Presto"
+   },
+   {
+    "artistes": [
+     "Stefan Parkman",
+     "Radiokören",
+     "Hélène Grimaud",
+     "Sveriges Radios Symfoniorkester",
+     "Esa‐Pekka Salonen"
+    ],
+    "compositeur": "Arvo Pärt",
+    "id": "36f88c69-bfa7-4ee3-bf38-7a64bc17df26",
+    "parente": null,
+    "roles": {
+     "Esa‐Pekka Salonen": "conductor",
+     "Hélène Grimaud": "piano",
+     "Radiokören": "choir vocals",
+     "Stefan Parkman": "chorus master"
+    },
+    "titre": "Credo"
+   },
+   {
+    "artistes": [
+     "Hélène Grimaud"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "735d5be0-5fd4-391e-9141-891af8483e74",
+    "parente": {
+     "id": "44933da0-ec90-3545-9b1b-7cb7812889bf",
+     "titre": "The Well-Tempered Clavier, Book I: Prelude and Fugue no. 1 in C major, BWV 846"
+    },
+    "roles": {
+     "Hélène Grimaud": "piano"
+    },
+    "titre": "The Well-Tempered Clavier, Book I: Prelude and Fugue no. 1 in C major, BWV 846: Prelude"
+   }
+  ],
+  "release": "b556fc61-2c75-4311-80df-1a609f61f054",
   "version": 14
  },
  "10822711": {
@@ -13751,6 +13942,257 @@
    }
   ],
   "release": "4d8c7144-1d4e-4e90-be5f-5b4155b37eeb",
+  "version": 14
+ },
+ "11403395": {
+  "annee_parution": 1986,
+  "annees_enregistrement": [
+   1985,
+   1985
+  ],
+  "durees": [
+   232973,
+   326066,
+   214586,
+   702053,
+   177333,
+   156000,
+   196000,
+   134066,
+   469666,
+   257000,
+   135000,
+   230333,
+   256399,
+   214280
+  ],
+  "images": [
+   {
+    "miniature": "https://coverartarchive.org/release/3ac6dd59-c71a-46a3-ad9f-e83111a160b6/22220944696-250.jpg",
+    "original": "https://coverartarchive.org/release/3ac6dd59-c71a-46a3-ad9f-e83111a160b6/22220944696.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/3ac6dd59-c71a-46a3-ad9f-e83111a160b6/22220944696-1200.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/3ac6dd59-c71a-46a3-ad9f-e83111a160b6/22220946470-250.jpg",
+    "original": "https://coverartarchive.org/release/3ac6dd59-c71a-46a3-ad9f-e83111a160b6/22220946470.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/3ac6dd59-c71a-46a3-ad9f-e83111a160b6/22220946470-1200.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/3ac6dd59-c71a-46a3-ad9f-e83111a160b6/22220947283-250.jpg",
+    "original": "https://coverartarchive.org/release/3ac6dd59-c71a-46a3-ad9f-e83111a160b6/22220947283.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/3ac6dd59-c71a-46a3-ad9f-e83111a160b6/22220947283-1200.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/3ac6dd59-c71a-46a3-ad9f-e83111a160b6/17875752071-250.jpg",
+    "original": "https://coverartarchive.org/release/3ac6dd59-c71a-46a3-ad9f-e83111a160b6/17875752071.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/3ac6dd59-c71a-46a3-ad9f-e83111a160b6/17875752071-1200.jpg"
+   }
+  ],
+  "maj": "2026-12-15",
+  "methode": "edition",
+  "nb_plages": 14,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Angela Hewitt"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "556b2cff-c431-3052-a5c1-91da91162e09",
+    "parente": {
+     "id": "97a2c256-65d3-4da7-a633-6624261a7cf4",
+     "titre": "Italienisches Konzert F-Dur, BWV 971"
+    },
+    "roles": {
+     "Angela Hewitt": "piano"
+    },
+    "titre": "Italienisches Konzert F-Dur, BWV 971: I. [Allegro]"
+   },
+   {
+    "artistes": [
+     "Angela Hewitt"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "ce540b99-1141-3436-9e95-6db739298497",
+    "parente": {
+     "id": "97a2c256-65d3-4da7-a633-6624261a7cf4",
+     "titre": "Italienisches Konzert F-Dur, BWV 971"
+    },
+    "roles": {
+     "Angela Hewitt": "piano"
+    },
+    "titre": "Italienisches Konzert F-Dur, BWV 971: II. Andante"
+   },
+   {
+    "artistes": [
+     "Angela Hewitt"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "82f2d45c-e4fc-3a02-9337-c39a38e7eeab",
+    "parente": {
+     "id": "97a2c256-65d3-4da7-a633-6624261a7cf4",
+     "titre": "Italienisches Konzert F-Dur, BWV 971"
+    },
+    "roles": {
+     "Angela Hewitt": "piano"
+    },
+    "titre": "Italienisches Konzert F-Dur, BWV 971: III. Presto"
+   },
+   {
+    "artistes": [
+     "Angela Hewitt"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "f0cf1f6b-48d1-3f72-98c5-66651d4d61e8",
+    "parente": null,
+    "roles": {
+     "Angela Hewitt": "piano"
+    },
+    "titre": "Toccata in C minor, BWV 911"
+   },
+   {
+    "artistes": [
+     "Angela Hewitt"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "d42ad3cc-dceb-3a4c-a0d1-c96e4a5751bc",
+    "parente": null,
+    "roles": {
+     "Angela Hewitt": "piano"
+    },
+    "titre": "Duetto Nr. 1 e-Moll, BWV 802"
+   },
+   {
+    "artistes": [
+     "Angela Hewitt"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "08d8a451-e76c-3daf-b43b-c90c2dccace5",
+    "parente": null,
+    "roles": {
+     "Angela Hewitt": "piano"
+    },
+    "titre": "Duetto Nr. 2 F-Dur, BWV 803"
+   },
+   {
+    "artistes": [
+     "Angela Hewitt"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "b7026c7f-57f4-3778-a9fc-ec265bd5b611",
+    "parente": null,
+    "roles": {
+     "Angela Hewitt": "piano"
+    },
+    "titre": "Duetto Nr. 3 G-dur, BWV 804"
+   },
+   {
+    "artistes": [
+     "Angela Hewitt"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "7e3d3738-3cd8-36ee-a7fa-6d81bcd31798",
+    "parente": null,
+    "roles": {
+     "Angela Hewitt": "piano"
+    },
+    "titre": "Duetto Nr. 4 a-Moll, BWV 805"
+   },
+   {
+    "artistes": [
+     "Angela Hewitt"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "304d28bc-88d3-3ffe-8cdc-7877ca15fe22",
+    "parente": {
+     "id": "f2c4fbc9-0790-4cba-868d-47752c12e75d",
+     "titre": "Englische Suite Nr. 6 d-Moll, BWV 811"
+    },
+    "roles": {
+     "Angela Hewitt": "piano"
+    },
+    "titre": "Englische Suite Nr. 6 d-Moll, BWV 811: I. Prélude"
+   },
+   {
+    "artistes": [
+     "Angela Hewitt"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "8a9e5b6d-5023-37da-870a-231ffd1e3c8f",
+    "parente": {
+     "id": "f2c4fbc9-0790-4cba-868d-47752c12e75d",
+     "titre": "Englische Suite Nr. 6 d-Moll, BWV 811"
+    },
+    "roles": {
+     "Angela Hewitt": "piano"
+    },
+    "titre": "Englische Suite Nr. 6 d-Moll, BWV 811: II. Allemande"
+   },
+   {
+    "artistes": [
+     "Angela Hewitt"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "842c2cd1-40ce-3354-8c34-7859ab5096f8",
+    "parente": {
+     "id": "f2c4fbc9-0790-4cba-868d-47752c12e75d",
+     "titre": "Englische Suite Nr. 6 d-Moll, BWV 811"
+    },
+    "roles": {
+     "Angela Hewitt": "piano"
+    },
+    "titre": "Englische Suite Nr. 6 d-Moll, BWV 811: III. Courante"
+   },
+   {
+    "artistes": [
+     "Angela Hewitt"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "c1e35df9-51ff-3bf0-be64-37dd71a526b7",
+    "parente": {
+     "id": "f2c4fbc9-0790-4cba-868d-47752c12e75d",
+     "titre": "Englische Suite Nr. 6 d-Moll, BWV 811"
+    },
+    "roles": {
+     "Angela Hewitt": "piano"
+    },
+    "titre": "Englische Suite Nr. 6 d-Moll, BWV 811: IV. Sarabande"
+   },
+   {
+    "artistes": [
+     "Angela Hewitt"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "0c21328a-9a90-3f5f-a63c-31ceeaa2e69a",
+    "parente": {
+     "id": "f2c4fbc9-0790-4cba-868d-47752c12e75d",
+     "titre": "Englische Suite Nr. 6 d-Moll, BWV 811"
+    },
+    "roles": {
+     "Angela Hewitt": "piano"
+    },
+    "titre": "Englische Suite Nr. 6 d-Moll, BWV 811: VI. Gavotte I"
+   },
+   {
+    "artistes": [
+     "Angela Hewitt"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "95a231ba-3a23-3e43-b338-715088c1e143",
+    "parente": {
+     "id": "f2c4fbc9-0790-4cba-868d-47752c12e75d",
+     "titre": "Englische Suite Nr. 6 d-Moll, BWV 811"
+    },
+    "roles": {
+     "Angela Hewitt": "piano"
+    },
+    "titre": "Englische Suite Nr. 6 d-Moll, BWV 811: VIII. Gigue"
+   }
+  ],
+  "release": "3ac6dd59-c71a-46a3-ad9f-e83111a160b6",
   "version": 14
  },
  "11408358": {
@@ -18710,6 +19152,426 @@
   "nb_plages": 11,
   "oeuvres": null,
   "release": "c6ceab94-6fe1-4cc4-ab9c-2aab8e07a1f3",
+  "version": 14
+ },
+ "12638640": {
+  "annee_parution": 1995,
+  "annees_enregistrement": [
+   1961,
+   1962
+  ],
+  "durees": [
+   282000,
+   531000,
+   170000,
+   219000,
+   631000,
+   597000,
+   233000,
+   370000,
+   328000,
+   736000,
+   122000,
+   148000,
+   481000,
+   368000,
+   327000,
+   201000,
+   230000,
+   123000,
+   191000,
+   652000,
+   137000,
+   164000,
+   954000,
+   257000,
+   585000
+  ],
+  "images": [
+   {
+    "miniature": "https://coverartarchive.org/release/188d5b57-fe95-4f3f-a532-c25dea0829ea/34687563018-250.jpg",
+    "original": "https://coverartarchive.org/release/188d5b57-fe95-4f3f-a532-c25dea0829ea/34687563018.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/188d5b57-fe95-4f3f-a532-c25dea0829ea/34687563018-1200.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/188d5b57-fe95-4f3f-a532-c25dea0829ea/34687563440-250.jpg",
+    "original": "https://coverartarchive.org/release/188d5b57-fe95-4f3f-a532-c25dea0829ea/34687563440.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/188d5b57-fe95-4f3f-a532-c25dea0829ea/34687563440-1200.jpg"
+   }
+  ],
+  "maj": "2026-12-15",
+  "methode": "edition",
+  "nb_plages": 25,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "44933da0-ec90-3545-9b1b-7cb7812889bf",
+    "parente": {
+     "id": "dce85d48-7ce6-4bd6-b21e-a7c1be6eb1b4",
+     "titre": "The Well-Tempered Clavier, Book I"
+    },
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "The Well-Tempered Clavier, Book I: Prelude and Fugue no. 1 in C major, BWV 846"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "68aafe13-5dee-3d59-86ea-614b4423c041",
+    "parente": {
+     "id": "dce85d48-7ce6-4bd6-b21e-a7c1be6eb1b4",
+     "titre": "The Well-Tempered Clavier, Book I"
+    },
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "The Well-Tempered Clavier, Book I: Prelude and Fugue no. 4 in C-sharp minor, BWV 849"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "3576bb27-fb36-35c7-887d-acde4adcc85a",
+    "parente": {
+     "id": "dce85d48-7ce6-4bd6-b21e-a7c1be6eb1b4",
+     "titre": "The Well-Tempered Clavier, Book I"
+    },
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "The Well-Tempered Clavier, Book I: Prelude and Fugue no. 5 in D major, BWV 850.2/850"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "5a674e1e-b11f-3cf4-a748-bcf33d13cf87",
+    "parente": {
+     "id": "dce85d48-7ce6-4bd6-b21e-a7c1be6eb1b4",
+     "titre": "The Well-Tempered Clavier, Book I"
+    },
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "The Well-Tempered Clavier, Book I: Prelude and Fugue no. 6 in D minor, BWV 851"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "9d08729b-5fc7-3ca7-bfff-0ca02b3fd23d",
+    "parente": {
+     "id": "dce85d48-7ce6-4bd6-b21e-a7c1be6eb1b4",
+     "titre": "The Well-Tempered Clavier, Book I"
+    },
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "The Well-Tempered Clavier, Book I: Prelude and Fugue no. 8 in E-flat minor, BWV 853"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Joseph Haydn",
+    "id": "e66554fa-d7d1-31f9-bb66-ead0e8411c6c",
+    "parente": {
+     "id": "5b02613d-bb9d-4259-9f8b-4dd7b2042dda",
+     "titre": "Piano Sonata no. 32 in G minor, Hob. XVI:44"
+    },
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "Piano Sonata no. 32 in G minor, Hob. XVI:44: I. Moderato"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Joseph Haydn",
+    "id": "a11fba42-2fcd-3f9a-ae04-c2ea2ce4ceb1",
+    "parente": {
+     "id": "5b02613d-bb9d-4259-9f8b-4dd7b2042dda",
+     "titre": "Piano Sonata no. 32 in G minor, Hob. XVI:44"
+    },
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "Piano Sonata no. 32 in G minor, Hob. XVI:44: II. Allegretto"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "e9e90c8a-224d-3ab8-93cb-4bfdd0072f0c",
+    "parente": null,
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "Allegretto in C minor, D. 915"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "7d8531a7-b9a7-365f-8fd1-aad991d18af5",
+    "parente": {
+     "id": "24b1d6d2-e60e-4988-a804-62e73d74e48e",
+     "titre": "17 Ländler, D. 366"
+    },
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "17 Ländler, D. 366: Nr. 1 in A-Dur"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "a077a0ca-ea1f-3d14-8cf5-e93b68f21fac",
+    "parente": null,
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "Polonaise‐fantaisie in A‐flat major, op. 61: Allegro maestoso"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "3c6f04d7-dca0-3f06-b603-0d9d8cecdb27",
+    "parente": {
+     "id": "09fb2287-f5d3-4bf6-aa2d-ae6b07352b68",
+     "titre": "Études, op. 10"
+    },
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "Étude in C major, op. 10 no. 1: Allegro"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "45fc7e48-c655-3f5c-bfe7-704a9784225e",
+    "parente": {
+     "id": "09fb2287-f5d3-4bf6-aa2d-ae6b07352b68",
+     "titre": "Études, op. 10"
+    },
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "Étude in C minor, op. 10 no. 12 “Revolutionary”: Allegro con fuoco"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Robert Schumann",
+    "id": "898d68dc-0cde-3210-8f2e-89e3ba163ddd",
+    "parente": null,
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "Variations on the name \"Abegg\", op. 1"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Claude Debussy",
+    "id": "71d55229-3dd9-3f62-b82e-d5c1444b8e04",
+    "parente": {
+     "id": "a418831e-509d-4986-837d-2216de83fe92",
+     "titre": "Estampes, L. 100, CD 108"
+    },
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "Estampes, L. 100, CD 108: I. Pagodes. Modérément animé"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Claude Debussy",
+    "id": "caec7e76-b080-344b-9f49-22be2fe584ea",
+    "parente": {
+     "id": "a418831e-509d-4986-837d-2216de83fe92",
+     "titre": "Estampes, L. 100, CD 108"
+    },
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "Estampes, L. 100, CD 108: II. La Soirée dans Grenade. Mouvement de Habanera"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Claude Debussy",
+    "id": "bc7d0107-3bc8-3433-b6f1-f9d2ecfeb01c",
+    "parente": {
+     "id": "a418831e-509d-4986-837d-2216de83fe92",
+     "titre": "Estampes, L. 100, CD 108"
+    },
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "Estampes, L. 100, CD 108: III. Jardins sous la pluie. Net et vif"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Claude Debussy",
+    "id": "50b37d10-66d0-35d5-ae33-7fc94705f153",
+    "parente": {
+     "id": "1319ddc3-910a-4c93-afc7-c5e5973f3b78",
+     "titre": "Préludes, Livre I, L. 117, CD 125"
+    },
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "Préludes, Livre I, L. 117, CD 125: II. Voiles. Modéré"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Claude Debussy",
+    "id": "63b78a8c-46a1-37bc-b545-9db2e761788a",
+    "parente": {
+     "id": "1319ddc3-910a-4c93-afc7-c5e5973f3b78",
+     "titre": "Préludes, Livre I, L. 117, CD 125"
+    },
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "Préludes, Livre I, L. 117, CD 125: III. Le Vent dans la plaine. Animé"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Claude Debussy",
+    "id": "17617878-5058-3448-a804-64b0111bea1d",
+    "parente": {
+     "id": "1319ddc3-910a-4c93-afc7-c5e5973f3b78",
+     "titre": "Préludes, Livre I, L. 117, CD 125"
+    },
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "Préludes, Livre I, L. 117, CD 125: V. Les collines d'Anacapri. Très modéré"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер",
+     "Herbert von Karajan"
+    ],
+    "compositeur": "Александр Николаевич Скрябин",
+    "id": "13596d4b-c49e-3185-9b19-13eb48616400",
+    "parente": null,
+    "roles": {
+     "Herbert von Karajan": "conductor",
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "Piano Sonata no. 5, op. 53"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Сергей Васильевич Рахманинов",
+    "id": "42b978ed-d32c-31d4-89ee-6d18b78a81ef",
+    "parente": {
+     "id": "b1fc68bd-e444-40d7-b019-5623cce498dd",
+     "titre": "13 Preludes, op. 32"
+    },
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "13 Preludes, op. 32: No. 12 in G-sharp minor. Allegro"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Сергей Сергеевич Прокофьев",
+    "id": "84f1cca0-600e-34af-a0b8-05a92090e1e0",
+    "parente": {
+     "id": "b551b81f-b71b-4143-95f0-f7316cf8b3f4",
+     "titre": "Visions fugitives, op. 22"
+    },
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "Visions fugitives, op. 22: No. 3. Allegretto"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Сергей Сергеевич Прокофьев",
+    "id": "18001f0d-b07c-393d-9849-69db4e5cf22e",
+    "parente": {
+     "id": "57513a93-1e2e-4b80-9680-bf5fa33beca6",
+     "titre": "Piano Sonata no. 8 in B-flat major, op. 84"
+    },
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "Piano Sonata no. 8 in B-flat major, op. 84: I. Andante dolce – Allegro moderato – Andante – Andante dolce come prima – Allegro"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Сергей Сергеевич Прокофьев",
+    "id": "f399b9c6-0866-32f8-b0ae-d895793e6c30",
+    "parente": {
+     "id": "57513a93-1e2e-4b80-9680-bf5fa33beca6",
+     "titre": "Piano Sonata no. 8 in B-flat major, op. 84"
+    },
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "Piano Sonata no. 8 in B-flat major, op. 84: II. Andante sognando"
+   },
+   {
+    "artistes": [
+     "Святослав Рихтер"
+    ],
+    "compositeur": "Сергей Сергеевич Прокофьев",
+    "id": "4676d615-5433-334d-a68c-a365509c7ffd",
+    "parente": {
+     "id": "57513a93-1e2e-4b80-9680-bf5fa33beca6",
+     "titre": "Piano Sonata no. 8 in B-flat major, op. 84"
+    },
+    "roles": {
+     "Святослав Рихтер": "piano"
+    },
+    "titre": "Piano Sonata no. 8 in B-flat major, op. 84: III. Vivace – Allegro ben marcato – Andantino – Vivace"
+   }
+  ],
+  "release": "188d5b57-fe95-4f3f-a532-c25dea0829ea",
   "version": 14
  },
  "12710212": {
@@ -44012,7 +44874,7 @@
    558533
   ],
   "images": [],
-  "maj": "2026-11-14",
+  "maj": "2026-12-15",
   "methode": "code_barre",
   "nb_plages": 6,
   "oeuvres": [
@@ -65799,7 +66661,7 @@
     "url": "https://coverartarchive.org/release/f99c24f8-0486-4a8e-8579-a8472ed2d4f8/38048997205-1200.jpg"
    }
   ],
-  "maj": "2026-11-14",
+  "maj": "2026-12-15",
   "methode": "edition",
   "nb_plages": 13,
   "oeuvres": [
@@ -67302,6 +68164,203 @@
   "release": "a70013d5-2606-4097-976a-c44a486b9cb3",
   "version": 14
  },
+ "13897144": {
+  "annee_parution": 1995,
+  "annees_enregistrement": [
+   1984,
+   1984
+  ],
+  "durees": [
+   457226,
+   630666,
+   203000,
+   256106,
+   371600,
+   368333,
+   212000,
+   342760
+  ],
+  "images": [
+   {
+    "miniature": "https://coverartarchive.org/release/b74334d1-1965-478e-b64c-6913ce3a0da9/14003005610-250.jpg",
+    "original": "https://coverartarchive.org/release/b74334d1-1965-478e-b64c-6913ce3a0da9/14003005610.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/b74334d1-1965-478e-b64c-6913ce3a0da9/14003005610-500.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/b74334d1-1965-478e-b64c-6913ce3a0da9/14002978811-250.jpg",
+    "original": "https://coverartarchive.org/release/b74334d1-1965-478e-b64c-6913ce3a0da9/14002978811.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/b74334d1-1965-478e-b64c-6913ce3a0da9/14002978811-500.jpg"
+   }
+  ],
+  "maj": "2026-12-15",
+  "methode": "code_barre",
+  "nb_plages": 8,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Orfeón Donostiarra",
+     "Orchestre national du Capitole de Toulouse",
+     "Michel Plasson",
+     "Ariette Amyel"
+    ],
+    "compositeur": "Gabriel Fauré",
+    "id": "82ad69d4-d6d1-3c7f-9f32-61f0ae9fbaec",
+    "parente": {
+     "id": "5cb34cb0-60c7-47e7-ad52-0df5681fd196",
+     "titre": "Requiem, op. 48"
+    },
+    "roles": {
+     "Ariette Amyel": "organ",
+     "Michel Plasson": "conductor",
+     "Orfeón Donostiarra": "choir vocals"
+    },
+    "titre": "Requiem, op. 48: I. Introït et Kyrie"
+   },
+   {
+    "artistes": [
+     "José van Dam",
+     "Orfeón Donostiarra",
+     "Orchestre national du Capitole de Toulouse",
+     "Michel Plasson",
+     "Ariette Amyel"
+    ],
+    "compositeur": "Gabriel Fauré",
+    "id": "3099610b-1c18-3ee8-9649-246a561c94a4",
+    "parente": {
+     "id": "5cb34cb0-60c7-47e7-ad52-0df5681fd196",
+     "titre": "Requiem, op. 48"
+    },
+    "roles": {
+     "Ariette Amyel": "organ",
+     "José van Dam": "baritone vocals",
+     "Michel Plasson": "conductor",
+     "Orfeón Donostiarra": "choir vocals"
+    },
+    "titre": "Requiem, op. 48: II. Offertoire"
+   },
+   {
+    "artistes": [
+     "Orfeón Donostiarra",
+     "Orchestre national du Capitole de Toulouse",
+     "Michel Plasson",
+     "Ariette Amyel"
+    ],
+    "compositeur": "Gabriel Fauré",
+    "id": "97d4839c-3b4c-3fd2-89e0-50f2f3f45822",
+    "parente": {
+     "id": "5cb34cb0-60c7-47e7-ad52-0df5681fd196",
+     "titre": "Requiem, op. 48"
+    },
+    "roles": {
+     "Ariette Amyel": "organ",
+     "Michel Plasson": "conductor",
+     "Orfeón Donostiarra": "choir vocals"
+    },
+    "titre": "Requiem, op. 48: III. Sanctus"
+   },
+   {
+    "artistes": [
+     "Barbara Hendricks",
+     "Orchestre national du Capitole de Toulouse",
+     "Michel Plasson",
+     "Ariette Amyel"
+    ],
+    "compositeur": "Gabriel Fauré",
+    "id": "d0c70942-2cd0-33bc-b2ae-726b19b118f9",
+    "parente": {
+     "id": "5cb34cb0-60c7-47e7-ad52-0df5681fd196",
+     "titre": "Requiem, op. 48"
+    },
+    "roles": {
+     "Ariette Amyel": "organ",
+     "Barbara Hendricks": "soprano vocals",
+     "Michel Plasson": "conductor"
+    },
+    "titre": "Requiem, op. 48: IV. Pie Jesu"
+   },
+   {
+    "artistes": [
+     "Orfeón Donostiarra",
+     "Orchestre national du Capitole de Toulouse",
+     "Michel Plasson",
+     "Ariette Amyel"
+    ],
+    "compositeur": "Gabriel Fauré",
+    "id": "2b467e89-0a1b-34a2-a141-0e557e95c4fd",
+    "parente": {
+     "id": "5cb34cb0-60c7-47e7-ad52-0df5681fd196",
+     "titre": "Requiem, op. 48"
+    },
+    "roles": {
+     "Ariette Amyel": "organ",
+     "Michel Plasson": "conductor",
+     "Orfeón Donostiarra": "choir vocals"
+    },
+    "titre": "Requiem, op. 48: V. Agnus Dei et Lux Aeterna"
+   },
+   {
+    "artistes": [
+     "José van Dam",
+     "Orfeón Donostiarra",
+     "Orchestre national du Capitole de Toulouse",
+     "Michel Plasson",
+     "Ariette Amyel"
+    ],
+    "compositeur": "Gabriel Fauré",
+    "id": "97ec2563-e23b-37dc-b950-eaa4eb4b12cb",
+    "parente": {
+     "id": "5cb34cb0-60c7-47e7-ad52-0df5681fd196",
+     "titre": "Requiem, op. 48"
+    },
+    "roles": {
+     "Ariette Amyel": "organ",
+     "José van Dam": "baritone vocals",
+     "Michel Plasson": "conductor",
+     "Orfeón Donostiarra": "choir vocals"
+    },
+    "titre": "Requiem, op. 48: VI. Libera me"
+   },
+   {
+    "artistes": [
+     "Orfeón Donostiarra",
+     "Orchestre national du Capitole de Toulouse",
+     "Michel Plasson",
+     "Ariette Amyel"
+    ],
+    "compositeur": "Gabriel Fauré",
+    "id": "da60277e-400a-3d26-8c70-c2e6ea756b1f",
+    "parente": {
+     "id": "5cb34cb0-60c7-47e7-ad52-0df5681fd196",
+     "titre": "Requiem, op. 48"
+    },
+    "roles": {
+     "Ariette Amyel": "organ",
+     "Michel Plasson": "conductor",
+     "Orfeón Donostiarra": "choir vocals"
+    },
+    "titre": "Requiem, op. 48: VII. In Paradisum"
+   },
+   {
+    "artistes": [
+     "Orfeón Donostiarra",
+     "Orchestre national du Capitole de Toulouse",
+     "Michel Plasson"
+    ],
+    "compositeur": "Gabriel Fauré",
+    "id": "4f251946-165c-440c-b739-7ca9ff2c51ba",
+    "parente": null,
+    "roles": {
+     "Michel Plasson": "conductor",
+     "Orfeón Donostiarra": "choir vocals"
+    },
+    "titre": "Cantique de Jean Racine, op. 11"
+   }
+  ],
+  "release": "b74334d1-1965-478e-b64c-6913ce3a0da9",
+  "version": 14
+ },
  "13900136": {
   "annee_parution": 1997,
   "annees_enregistrement": [
@@ -68169,7 +69228,7 @@
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-11-14",
+  "maj": "2026-12-15",
   "methode": "aucune",
   "nb_plages": 53,
   "oeuvres": null,
@@ -71119,6 +72178,18 @@
   "release": "7c0cda80-e5b9-4a33-bbaa-6ceb9b777197",
   "version": 14
  },
+ "14748908": {
+  "annee_parution": null,
+  "annees_enregistrement": null,
+  "durees": null,
+  "images": [],
+  "maj": "2026-12-15",
+  "methode": "aucune",
+  "nb_plages": 10,
+  "oeuvres": null,
+  "release": null,
+  "version": 14
+ },
  "14758820": {
   "annee_parution": 1992,
   "annees_enregistrement": null,
@@ -71513,7 +72584,7 @@
    208000
   ],
   "images": [],
-  "maj": "2026-11-14",
+  "maj": "2026-12-15",
   "methode": "edition",
   "nb_plages": 12,
   "oeuvres": null,
@@ -74339,7 +75410,7 @@
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-11-14",
+  "maj": "2026-12-15",
   "methode": "aucune",
   "nb_plages": 36,
   "oeuvres": null,
@@ -79038,7 +80109,7 @@
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-11-14",
+  "maj": "2026-12-15",
   "methode": "aucune",
   "nb_plages": 19,
   "oeuvres": null,
@@ -81116,7 +82187,7 @@
     "url": "https://coverartarchive.org/release/71290369-f4a3-4a5b-beb0-a949937a38a6/37653509164-1200.jpg"
    }
   ],
-  "maj": "2026-11-14",
+  "maj": "2026-12-15",
   "methode": "code_barre",
   "nb_plages": 8,
   "oeuvres": [
@@ -110198,6 +111269,418 @@
   "release": "63cad342-5e18-45f4-a8f4-fba489283e27",
   "version": 14
  },
+ "22442587": {
+  "annee_parution": 1997,
+  "annees_enregistrement": [
+   1978,
+   1980
+  ],
+  "durees": [
+   351960,
+   290533,
+   438573,
+   307480,
+   229213,
+   284293,
+   329613,
+   381680,
+   343440,
+   321533,
+   438253,
+   427146,
+   384280,
+   473000,
+   347000,
+   333000,
+   465000,
+   433000,
+   256000,
+   271000,
+   226000,
+   291000,
+   371000,
+   388000,
+   340000
+  ],
+  "images": [
+   {
+    "miniature": "https://coverartarchive.org/release/c32015c3-60ae-469f-bd9b-413a246090db/27944026618-250.jpg",
+    "original": "https://coverartarchive.org/release/c32015c3-60ae-469f-bd9b-413a246090db/27944026618.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/c32015c3-60ae-469f-bd9b-413a246090db/27944026618-1200.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/c32015c3-60ae-469f-bd9b-413a246090db/39829464026-250.jpg",
+    "original": "https://coverartarchive.org/release/c32015c3-60ae-469f-bd9b-413a246090db/39829464026.png",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/c32015c3-60ae-469f-bd9b-413a246090db/39829464026-1200.jpg"
+   }
+  ],
+  "maj": "2026-12-15",
+  "methode": "code_barre",
+  "nb_plages": 25,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "2f7f4732-9b12-4185-b171-02726ad2f3e5",
+    "parente": {
+     "id": "660d0d25-4253-4d30-a818-61fc94e375bf",
+     "titre": "Nocturnes, op. 9"
+    },
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Nocturne no. 1 in B‐flat minor, op. 9 no. 1: Larghetto"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "1e14127f-0686-3b29-b56f-501044d019b3",
+    "parente": {
+     "id": "660d0d25-4253-4d30-a818-61fc94e375bf",
+     "titre": "Nocturnes, op. 9"
+    },
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Nocturne no. 2 in E‐flat major, op. 9 no. 2: Andante"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "3d474b73-41e9-43c3-92b4-10cb4d1fceb0",
+    "parente": {
+     "id": "660d0d25-4253-4d30-a818-61fc94e375bf",
+     "titre": "Nocturnes, op. 9"
+    },
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Nocturne no. 3 in B major, op. 9 no. 3: Allegretto"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "3faeadb9-d577-3423-8b26-62a796b3bb4a",
+    "parente": {
+     "id": "4965815e-43b7-4d51-82dd-c19838b348c8",
+     "titre": "Nocturnes, op. 15"
+    },
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Nocturne no. 4 in F major, op. 15 no. 1: Andante cantabile"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "4043b9eb-01b2-368a-9ef5-3ea929513e8d",
+    "parente": {
+     "id": "4965815e-43b7-4d51-82dd-c19838b348c8",
+     "titre": "Nocturnes, op. 15"
+    },
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Nocturne no. 5 in F‐sharp major, op. 15 no. 2: Larghetto"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "296c95d4-e09b-389c-a78e-7c3910e6b494",
+    "parente": {
+     "id": "4965815e-43b7-4d51-82dd-c19838b348c8",
+     "titre": "Nocturnes, op. 15"
+    },
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Nocturne no. 6 in G minor, op. 15 no. 3: Lento"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "02d4d111-1a4c-38f0-b599-a2f92f9810d2",
+    "parente": {
+     "id": "dc6c3632-3852-4d33-8219-0e9c5ae2ba28",
+     "titre": "Nocturnes, op. 27"
+    },
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Nocturne no. 7 in C‐sharp minor, op. 27 no. 1: Larghetto"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "db13a2b1-1bce-3cfa-945d-1cf4df7eeccf",
+    "parente": {
+     "id": "dc6c3632-3852-4d33-8219-0e9c5ae2ba28",
+     "titre": "Nocturnes, op. 27"
+    },
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Nocturne no. 8 in D‐flat major, op. 27 no. 2: Lento sostenuto"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "31883fc0-f2d4-3092-91d7-0f1236b07150",
+    "parente": {
+     "id": "2235fddc-d197-4f33-9faf-d696a4e00546",
+     "titre": "Nocturnes, op. 32"
+    },
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Nocturne no. 9 in B major, op. 32 no. 1: Andantino sostenuto"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "2f3f1d1e-2297-493f-8949-094608eced6a",
+    "parente": {
+     "id": "2235fddc-d197-4f33-9faf-d696a4e00546",
+     "titre": "Nocturnes, op. 32"
+    },
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Nocturne no. 10 in A‐flat major, op. 32 no. 2: Lento"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "b6489dc2-3ce2-3629-a973-a8db91793a74",
+    "parente": {
+     "id": "e8e197ec-b801-4462-b202-cbf189c257fb",
+     "titre": "Nocturnes, op. 37"
+    },
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Nocturne no. 11 in G minor, op. 37 no. 1: Andante sostenuto"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "374173fe-cb21-3620-b7a4-940bce1669cd",
+    "parente": {
+     "id": "e8e197ec-b801-4462-b202-cbf189c257fb",
+     "titre": "Nocturnes, op. 37"
+    },
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Nocturne no. 12 in G major, op. 37 no. 2: Andantino"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "a9aef1f6-db96-366d-b6ee-59c9ddeabeaf",
+    "parente": {
+     "id": "e416ac9b-cf63-4489-9609-52e7f1464516",
+     "titre": "Nocturnes, op. 48"
+    },
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Nocturne no. 13 in C minor, op. 48 no. 1: Lento"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "529a8bdb-cf0a-3d84-8018-9ad763435788",
+    "parente": {
+     "id": "e416ac9b-cf63-4489-9609-52e7f1464516",
+     "titre": "Nocturnes, op. 48"
+    },
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Nocturne no. 14 in F‐sharp minor, op. 48 no. 2: Andantino"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "41c416ce-61b6-3398-ac67-d9d080d3bc07",
+    "parente": {
+     "id": "d8373f6d-a9a0-4420-b0be-3e3737425df9",
+     "titre": "Nocturnes, op. 55"
+    },
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Nocturne no. 15 in F minor, op. 55 no. 1: Andante"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "349a935c-1cc6-3a2e-8dfe-469846933bd6",
+    "parente": {
+     "id": "d8373f6d-a9a0-4420-b0be-3e3737425df9",
+     "titre": "Nocturnes, op. 55"
+    },
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Nocturne no. 16 in E‐flat major, op. 55 no. 2: Lento"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "ac842bd9-856b-32a9-a9a6-0ec1fa6fec0e",
+    "parente": {
+     "id": "d69af78d-0059-4719-8c94-650df2a35caf",
+     "titre": "Nocturnes, op. 62"
+    },
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Nocturne no. 17 in B major, op. 62 no. 1: Andante"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "bf803b4a-a42a-3ffe-aa53-3a99a6541df5",
+    "parente": {
+     "id": "d69af78d-0059-4719-8c94-650df2a35caf",
+     "titre": "Nocturnes, op. 62"
+    },
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Nocturne no. 18 in E major, op. 62 no. 2: Lento"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "0e42c133-fe9e-386e-ac26-ffe12249d3cc",
+    "parente": {
+     "id": "4bf96240-7e3d-4ce3-8d7b-a3736fa6e464",
+     "titre": "Nocturne, Marche funebre et 3 Ecossaises, op. 72"
+    },
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Nocturne no. 19 in E minor, op. 72 no. 1: Andante"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "a7619cf9-0d62-31a5-aa0c-436edd8b7dd1",
+    "parente": null,
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Nocturne no. 20 in C‐sharp minor “Reminiscence”, op. posth. 1 no. 16, B. 49, KKIVa/16"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "a954562c-003a-33df-9e88-b001a759a01c",
+    "parente": null,
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Nocturne no. 21 in C minor, op. posth. 2 no. 8, B. 108, KK IVb/8"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "108abf05-3efb-313c-8fa8-3c3e5d8493e7",
+    "parente": null,
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Impromptu no. 1 in A‐flat major, op. 29: Allegro assai"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "82f36f6a-d851-3ab0-b482-cafdd1990198",
+    "parente": null,
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Impromptu no. 2 in F‐sharp major, op. 36: Andantino"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "e64a4256-32f3-383c-8cc5-a1d669ac3c76",
+    "parente": null,
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Impromptu no. 3 in G‐flat major, op. 51: Vivace"
+   },
+   {
+    "artistes": [
+     "Claudio Arrau"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "3fdac4f1-9077-3e58-a704-994e6ce3562a",
+    "parente": null,
+    "roles": {
+     "Claudio Arrau": "piano"
+    },
+    "titre": "Fantaisie‐impromptu in C‐sharp minor, op. 66"
+   }
+  ],
+  "release": "c32015c3-60ae-469f-bd9b-413a246090db",
+  "version": 14
+ },
  "2248646": {
   "annee_parution": null,
   "annees_enregistrement": null,
@@ -115782,7 +117265,7 @@
     "url": "https://coverartarchive.org/release/7d8d0a26-14a6-4b21-bc9d-e672da121ab9/36674895291-1200.jpg"
    }
   ],
-  "maj": "2026-11-14",
+  "maj": "2026-12-15",
   "methode": "edition",
   "nb_plages": 6,
   "oeuvres": [
@@ -117145,6 +118628,126 @@
   "nb_plages": 12,
   "oeuvres": null,
   "release": "e071a7ae-198c-42ae-a20f-2d9dcc93096f",
+  "version": 14
+ },
+ "26014729": {
+  "annee_parution": 1984,
+  "annees_enregistrement": [
+   1970,
+   1982
+  ],
+  "durees": [
+   627400,
+   294693,
+   695266,
+   680333,
+   424000,
+   306600
+  ],
+  "images": [
+   {
+    "miniature": "https://coverartarchive.org/release/5a50af91-a6e5-4bb8-87cf-ba2d7f1e8d9c/23730355169-250.jpg",
+    "original": "https://coverartarchive.org/release/5a50af91-a6e5-4bb8-87cf-ba2d7f1e8d9c/23730355169.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/5a50af91-a6e5-4bb8-87cf-ba2d7f1e8d9c/23730355169-1200.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/5a50af91-a6e5-4bb8-87cf-ba2d7f1e8d9c/23730356917-250.jpg",
+    "original": "https://coverartarchive.org/release/5a50af91-a6e5-4bb8-87cf-ba2d7f1e8d9c/23730356917.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/5a50af91-a6e5-4bb8-87cf-ba2d7f1e8d9c/23730356917-1200.jpg"
+   }
+  ],
+  "maj": "2026-12-15",
+  "methode": "code_barre",
+  "nb_plages": 6,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Jorge Bolet"
+    ],
+    "compositeur": "Franz Liszt",
+    "id": "5a49c5e9-e72b-3da0-a24a-ce856ea17698",
+    "parente": {
+     "id": "8c90ffa1-763e-4ece-a3c2-3454c5322e99",
+     "titre": "19 Hungarian Rhapsodies, S. 244 / R. 106"
+    },
+    "roles": {
+     "Jorge Bolet": "piano"
+    },
+    "titre": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 12 in C‐sharp minor"
+   },
+   {
+    "artistes": [
+     "Jorge Bolet"
+    ],
+    "compositeur": "Franz Liszt",
+    "id": "0edc5a7d-48e1-393e-9a88-3ed0ce05aee0",
+    "parente": {
+     "id": "879ddafd-4b41-4437-ab7f-18b1db2f9c0d",
+     "titre": "Liebesträume, S. 541"
+    },
+    "roles": {
+     "Jorge Bolet": "piano"
+    },
+    "titre": "Liebesträume, S. 541: No. 3 Liebestraum As‐Dur “Oh Lieb, so lang du lieben kannst”"
+   },
+   {
+    "artistes": [
+     "Jorge Bolet"
+    ],
+    "compositeur": "Franz Liszt",
+    "id": "982af684-2449-35de-abdb-04dfcd61358b",
+    "parente": null,
+    "roles": {
+     "Jorge Bolet": "piano"
+    },
+    "titre": "Mephisto Waltz no. 1, S. 514 “Der Tanz in der Dorfschenke”"
+   },
+   {
+    "artistes": [
+     "Jorge Bolet"
+    ],
+    "compositeur": "Franz Liszt",
+    "id": "b9f8ed1d-ece6-3875-bc3c-1ff4d02467a3",
+    "parente": {
+     "id": "49d54dc0-fa0e-473b-933d-a5c217511761",
+     "titre": "Harmonies poétiques et religieuses, S. 173"
+    },
+    "roles": {
+     "Jorge Bolet": "piano"
+    },
+    "titre": "Harmonies poétiques et religieuses, S. 173: No. 7. Funérailles"
+   },
+   {
+    "artistes": [
+     "Jorge Bolet"
+    ],
+    "compositeur": "Franz Liszt",
+    "id": "7d2dae89-f601-3cd3-a56e-5a5691e787dd",
+    "parente": null,
+    "roles": {
+     "Jorge Bolet": "piano"
+    },
+    "titre": "Konzert-Paraphrase über Verdis \"Rigoletto\", S. 434"
+   },
+   {
+    "artistes": [
+     "Jorge Bolet"
+    ],
+    "compositeur": "Franz Liszt",
+    "id": "7e7acf35-3540-4832-a54a-06ed1c630408",
+    "parente": {
+     "id": "034894cf-2bff-443c-a97e-28fc0d524683",
+     "titre": "Études d’exécution transcendante d’après Paganini, S. 140"
+    },
+    "roles": {
+     "Jorge Bolet": "piano"
+    },
+    "titre": "Études d’exécution transcendante d’après Paganini, S. 140: no. 3 in A-flat minor “La campanella”"
+   }
+  ],
+  "release": "5a50af91-a6e5-4bb8-87cf-ba2d7f1e8d9c",
   "version": 14
  },
  "2629224": {
@@ -123523,7 +125126,7 @@
     "url": "https://coverartarchive.org/release/12317ae2-516e-45b8-9ba7-ba272488608a/15672360459-500.jpg"
    }
   ],
-  "maj": "2026-11-14",
+  "maj": "2026-12-15",
   "methode": "edition",
   "nb_plages": 17,
   "oeuvres": [
@@ -124302,7 +125905,7 @@
     "url": "https://coverartarchive.org/release/dc2e95b8-569a-46aa-b4c8-6f23babf2dfa/35304746802-1200.jpg"
    }
   ],
-  "maj": "2026-11-14",
+  "maj": "2026-12-15",
   "methode": "edition",
   "nb_plages": 8,
   "oeuvres": null,
@@ -132949,6 +134552,344 @@
   "release": "3f943aa2-330d-49c6-a08d-cb2e950843c0",
   "version": 14
  },
+ "35105519": {
+  "annee_parution": 2025,
+  "annees_enregistrement": null,
+  "durees": [
+   529213,
+   334533,
+   225053,
+   467866,
+   35773,
+   34226,
+   120120,
+   69693,
+   72226,
+   38760,
+   58440,
+   56933,
+   63520,
+   40733,
+   33760,
+   47840,
+   761560,
+   496973,
+   710013,
+   424973
+  ],
+  "images": [
+   {
+    "miniature": "https://coverartarchive.org/release/23ab02fd-84d6-4e02-ae65-baabf1a97746/42539047272-250.jpg",
+    "original": "https://coverartarchive.org/release/23ab02fd-84d6-4e02-ae65-baabf1a97746/42539047272.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/23ab02fd-84d6-4e02-ae65-baabf1a97746/42539047272-1200.jpg"
+   }
+  ],
+  "maj": "2026-12-15",
+  "methode": "code_barre",
+  "nb_plages": 20,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Mathieu Gaudet"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "a4e6ea2d-b6a1-35ba-ade3-e0269134c212",
+    "parente": {
+     "id": "b4e19adb-d7bf-49e5-9056-0bec71c08fee",
+     "titre": "Sonata for Piano no. 2 in C major, D. 279"
+    },
+    "roles": {
+     "Mathieu Gaudet": "piano"
+    },
+    "titre": "Sonata for Piano no. 2 in C major, D. 279: I. Allegro moderato"
+   },
+   {
+    "artistes": [
+     "Mathieu Gaudet"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "6281941f-bfe3-32b0-9af0-6a7a57ebcfd4",
+    "parente": {
+     "id": "b4e19adb-d7bf-49e5-9056-0bec71c08fee",
+     "titre": "Sonata for Piano no. 2 in C major, D. 279"
+    },
+    "roles": {
+     "Mathieu Gaudet": "piano"
+    },
+    "titre": "Sonata for Piano no. 2 in C major, D. 279: II. Andante"
+   },
+   {
+    "artistes": [
+     "Mathieu Gaudet"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "4c461515-d12a-3ff1-b106-5ddff5a97ad5",
+    "parente": {
+     "id": "b4e19adb-d7bf-49e5-9056-0bec71c08fee",
+     "titre": "Sonata for Piano no. 2 in C major, D. 279"
+    },
+    "roles": {
+     "Mathieu Gaudet": "piano"
+    },
+    "titre": "Sonata for Piano no. 2 in C major, D. 279: III. Menuetto. Allegro vivace"
+   },
+   {
+    "artistes": [
+     "Mathieu Gaudet"
+    ],
+    "compositeur": "Franz Schubert, Mathieu Gaudet",
+    "id": "c0b16488-93fc-432e-a9c6-b6f970964834",
+    "parente": null,
+    "roles": {
+     "Mathieu Gaudet": "piano"
+    },
+    "titre": "Allegretto in C major, D. 346"
+   },
+   {
+    "artistes": [
+     "Mathieu Gaudet"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "9bb7bcd7-fee9-41aa-bddd-61c253cd7b64",
+    "parente": {
+     "id": "942ad4ad-ff04-3678-970f-6ed94e1bcd16",
+     "titre": "12 Valses Nobles, D. 969"
+    },
+    "roles": {
+     "Mathieu Gaudet": "piano"
+    },
+    "titre": "12 Valses Nobles, D. 969: No. 1"
+   },
+   {
+    "artistes": [
+     "Mathieu Gaudet"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "2e352944-9a0b-43f4-b300-7936a1d6a1da",
+    "parente": {
+     "id": "942ad4ad-ff04-3678-970f-6ed94e1bcd16",
+     "titre": "12 Valses Nobles, D. 969"
+    },
+    "roles": {
+     "Mathieu Gaudet": "piano"
+    },
+    "titre": "12 Valses Nobles, D. 969: No. 2"
+   },
+   {
+    "artistes": [
+     "Mathieu Gaudet"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "76afc095-66a9-4ad4-8333-8aa14679d6b3",
+    "parente": {
+     "id": "942ad4ad-ff04-3678-970f-6ed94e1bcd16",
+     "titre": "12 Valses Nobles, D. 969"
+    },
+    "roles": {
+     "Mathieu Gaudet": "piano"
+    },
+    "titre": "12 Valses Nobles, D. 969: No. 3"
+   },
+   {
+    "artistes": [
+     "Mathieu Gaudet"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "61cdea4c-4eac-4481-a454-436e0e772771",
+    "parente": {
+     "id": "942ad4ad-ff04-3678-970f-6ed94e1bcd16",
+     "titre": "12 Valses Nobles, D. 969"
+    },
+    "roles": {
+     "Mathieu Gaudet": "piano"
+    },
+    "titre": "12 Valses Nobles, D. 969: No. 4"
+   },
+   {
+    "artistes": [
+     "Mathieu Gaudet"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "ed6cb2cf-f167-4ad1-80b9-92581400df7c",
+    "parente": {
+     "id": "942ad4ad-ff04-3678-970f-6ed94e1bcd16",
+     "titre": "12 Valses Nobles, D. 969"
+    },
+    "roles": {
+     "Mathieu Gaudet": "piano"
+    },
+    "titre": "12 Valses Nobles, D. 969: No. 5"
+   },
+   {
+    "artistes": [
+     "Mathieu Gaudet"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "f3f7e419-4448-489a-9bda-58263883f9dd",
+    "parente": {
+     "id": "942ad4ad-ff04-3678-970f-6ed94e1bcd16",
+     "titre": "12 Valses Nobles, D. 969"
+    },
+    "roles": {
+     "Mathieu Gaudet": "piano"
+    },
+    "titre": "12 Valses Nobles, D. 969: No. 6"
+   },
+   {
+    "artistes": [
+     "Mathieu Gaudet"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "dd40015f-8771-45a8-ae94-8bab61179042",
+    "parente": {
+     "id": "942ad4ad-ff04-3678-970f-6ed94e1bcd16",
+     "titre": "12 Valses Nobles, D. 969"
+    },
+    "roles": {
+     "Mathieu Gaudet": "piano"
+    },
+    "titre": "12 Valses Nobles, D. 969: No. 7"
+   },
+   {
+    "artistes": [
+     "Mathieu Gaudet"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "1bfe4864-f927-4491-afca-055c9e194a55",
+    "parente": {
+     "id": "942ad4ad-ff04-3678-970f-6ed94e1bcd16",
+     "titre": "12 Valses Nobles, D. 969"
+    },
+    "roles": {
+     "Mathieu Gaudet": "piano"
+    },
+    "titre": "12 Valses Nobles, D. 969: No. 8"
+   },
+   {
+    "artistes": [
+     "Mathieu Gaudet"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "1faf6b6c-afed-4bf2-8c56-86add58d5e0f",
+    "parente": {
+     "id": "942ad4ad-ff04-3678-970f-6ed94e1bcd16",
+     "titre": "12 Valses Nobles, D. 969"
+    },
+    "roles": {
+     "Mathieu Gaudet": "piano"
+    },
+    "titre": "12 Valses Nobles, D. 969: No. 9"
+   },
+   {
+    "artistes": [
+     "Mathieu Gaudet"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "e51095ad-7160-49f8-9b63-90a60efde5bd",
+    "parente": {
+     "id": "942ad4ad-ff04-3678-970f-6ed94e1bcd16",
+     "titre": "12 Valses Nobles, D. 969"
+    },
+    "roles": {
+     "Mathieu Gaudet": "piano"
+    },
+    "titre": "12 Valses Nobles, D. 969: No. 10"
+   },
+   {
+    "artistes": [
+     "Mathieu Gaudet"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "bbbd22ef-9175-47a9-b074-02b767ff9475",
+    "parente": {
+     "id": "942ad4ad-ff04-3678-970f-6ed94e1bcd16",
+     "titre": "12 Valses Nobles, D. 969"
+    },
+    "roles": {
+     "Mathieu Gaudet": "piano"
+    },
+    "titre": "12 Valses Nobles, D. 969: No. 11"
+   },
+   {
+    "artistes": [
+     "Mathieu Gaudet"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "6c101697-e76a-43ba-8982-56047f20ad3f",
+    "parente": {
+     "id": "942ad4ad-ff04-3678-970f-6ed94e1bcd16",
+     "titre": "12 Valses Nobles, D. 969"
+    },
+    "roles": {
+     "Mathieu Gaudet": "piano"
+    },
+    "titre": "12 Valses Nobles, D. 969: No. 12"
+   },
+   {
+    "artistes": [
+     "Mathieu Gaudet"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "ddd46013-9f08-31f5-9746-2489599c234f",
+    "parente": {
+     "id": "b6971a84-e256-4c7c-9803-e06084a54ea0",
+     "titre": "4 Impromptus, op. 142, D. 935"
+    },
+    "roles": {
+     "Mathieu Gaudet": "piano"
+    },
+    "titre": "Impromptu in F minor, D. 935 no. 1. Allegro moderato"
+   },
+   {
+    "artistes": [
+     "Mathieu Gaudet"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "236d0d86-2e8d-3136-8ee8-9065c641558e",
+    "parente": {
+     "id": "b6971a84-e256-4c7c-9803-e06084a54ea0",
+     "titre": "4 Impromptus, op. 142, D. 935"
+    },
+    "roles": {
+     "Mathieu Gaudet": "piano"
+    },
+    "titre": "Impromptu in A‐flat major, D. 935 no. 2. Allegretto"
+   },
+   {
+    "artistes": [
+     "Mathieu Gaudet"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "89085bfd-e15b-379d-a8a8-ccc1005232a0",
+    "parente": {
+     "id": "b6971a84-e256-4c7c-9803-e06084a54ea0",
+     "titre": "4 Impromptus, op. 142, D. 935"
+    },
+    "roles": {
+     "Mathieu Gaudet": "piano"
+    },
+    "titre": "Impromptu in B-flat major, D. 935 no. 3. Theme (Andante) with variations"
+   },
+   {
+    "artistes": [
+     "Mathieu Gaudet"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "1a3cedd2-8e72-39e7-84b4-56f9803f7e39",
+    "parente": {
+     "id": "b6971a84-e256-4c7c-9803-e06084a54ea0",
+     "titre": "4 Impromptus, op. 142, D. 935"
+    },
+    "roles": {
+     "Mathieu Gaudet": "piano"
+    },
+    "titre": "Impromptu in F minor, D. 935 no. 4. Allegro scherzando"
+   }
+  ],
+  "release": "23ab02fd-84d6-4e02-ae65-baabf1a97746",
+  "version": 14
+ },
  "3521630": {
   "annee_parution": null,
   "annees_enregistrement": [
@@ -137032,7 +138973,7 @@
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-11-14",
+  "maj": "2026-12-15",
   "methode": "aucune",
   "nb_plages": 9,
   "oeuvres": null,
@@ -137044,7 +138985,7 @@
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-11-14",
+  "maj": "2026-12-15",
   "methode": "aucune",
   "nb_plages": 12,
   "oeuvres": null,
@@ -137148,7 +139089,7 @@
     "url": "https://coverartarchive.org/release/9e2e6f8f-790c-47ab-98b8-789e90d4958b/40474770007-1200.jpg"
    }
   ],
-  "maj": "2026-11-14",
+  "maj": "2026-12-15",
   "methode": "code_barre",
   "nb_plages": 16,
   "oeuvres": [
@@ -163194,7 +165135,7 @@
     "url": "https://coverartarchive.org/release/5cc94c82-a3f5-4cd1-89d6-866e2865db6d/33185416773-1200.jpg"
    }
   ],
-  "maj": "2026-11-14",
+  "maj": "2026-12-15",
   "methode": "edition",
   "nb_plages": 13,
   "oeuvres": [
@@ -181791,7 +183732,7 @@
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-11-14",
+  "maj": "2026-12-15",
   "methode": "aucune",
   "nb_plages": 6,
   "oeuvres": null,
@@ -194412,7 +196353,7 @@
     "url": "https://coverartarchive.org/release/62e816c6-7954-41f6-96b7-03ca4ddeee7b/39223130516-1200.jpg"
    }
   ],
-  "maj": "2026-11-14",
+  "maj": "2026-12-15",
   "methode": "code_barre",
   "nb_plages": 15,
   "oeuvres": [
@@ -195262,6 +197203,457 @@
    }
   ],
   "release": "1c16f604-d5bf-43e4-a5a7-46b8d3260847",
+  "version": 14
+ },
+ "8245780": {
+  "annee_parution": 1994,
+  "annees_enregistrement": [
+   1961,
+   1964
+  ],
+  "durees": [
+   1375000,
+   663000,
+   473000,
+   551000,
+   427000,
+   416000,
+   434000,
+   335000,
+   411000,
+   506000,
+   171226,
+   195773,
+   393000,
+   628000,
+   380000,
+   250826,
+   173506,
+   92666
+  ],
+  "images": [
+   {
+    "miniature": "https://coverartarchive.org/release/aff2c6fe-e39d-4911-9064-1c4870cbf90d/7180204854-250.jpg",
+    "original": "https://coverartarchive.org/release/aff2c6fe-e39d-4911-9064-1c4870cbf90d/7180204854.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/aff2c6fe-e39d-4911-9064-1c4870cbf90d/7180204854-1200.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/aff2c6fe-e39d-4911-9064-1c4870cbf90d/20658050442-250.jpg",
+    "original": "https://coverartarchive.org/release/aff2c6fe-e39d-4911-9064-1c4870cbf90d/20658050442.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/aff2c6fe-e39d-4911-9064-1c4870cbf90d/20658050442-1200.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/aff2c6fe-e39d-4911-9064-1c4870cbf90d/20658051140-250.jpg",
+    "original": "https://coverartarchive.org/release/aff2c6fe-e39d-4911-9064-1c4870cbf90d/20658051140.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/aff2c6fe-e39d-4911-9064-1c4870cbf90d/20658051140-1200.jpg"
+   }
+  ],
+  "maj": "2026-12-15",
+  "methode": "edition",
+  "nb_plages": 18,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Stefania Woytowicz",
+     "Věra Soukupová",
+     "Ivo Žídek",
+     "Kim Borg",
+     "Pražský filharmonický sbor",
+     "Česká filharmonie",
+     "Václav Smetáček",
+     "Josef Veselka"
+    ],
+    "compositeur": "Antonín Dvořák",
+    "id": "38298ac6-ab2f-36e0-8353-6ad18f482ce8",
+    "parente": {
+     "id": "517734a4-e630-4e65-8075-920b8c96f7e3",
+     "titre": "Stabat Mater, op. 58, B. 71"
+    },
+    "roles": {
+     "Ivo Žídek": "tenor vocals",
+     "Josef Veselka": "chorus master",
+     "Kim Borg": "bass vocals",
+     "Pražský filharmonický sbor": "choir vocals",
+     "Stefania Woytowicz": "soprano vocals",
+     "Václav Smetáček": "conductor",
+     "Věra Soukupová": "contralto vocals"
+    },
+    "titre": "Stabat Mater, op. 58, B. 71: I. Andante con moto “Stabat Mater dolorosa” (Quartetto e Coro)"
+   },
+   {
+    "artistes": [
+     "Stefania Woytowicz",
+     "Věra Soukupová",
+     "Ivo Žídek",
+     "Kim Borg",
+     "Česká filharmonie",
+     "Václav Smetáček"
+    ],
+    "compositeur": "Antonín Dvořák",
+    "id": "ed89f690-925a-4dac-aed1-074293230c26",
+    "parente": {
+     "id": "517734a4-e630-4e65-8075-920b8c96f7e3",
+     "titre": "Stabat Mater, op. 58, B. 71"
+    },
+    "roles": {
+     "Ivo Žídek": "tenor vocals",
+     "Kim Borg": "bass vocals",
+     "Stefania Woytowicz": "soprano vocals",
+     "Václav Smetáček": "conductor",
+     "Věra Soukupová": "contralto vocals"
+    },
+    "titre": "Stabat Mater, op. 58, B. 71: II. Andante sostenuto \"Quis est homo, qui non fleret\" (Quartetto)"
+   },
+   {
+    "artistes": [
+     "Pražský filharmonický sbor",
+     "Česká filharmonie",
+     "Václav Smetáček",
+     "Josef Veselka"
+    ],
+    "compositeur": "Antonín Dvořák",
+    "id": "f6e241b3-ad92-498f-b8f3-f7f971bd9f56",
+    "parente": {
+     "id": "517734a4-e630-4e65-8075-920b8c96f7e3",
+     "titre": "Stabat Mater, op. 58, B. 71"
+    },
+    "roles": {
+     "Josef Veselka": "chorus master",
+     "Pražský filharmonický sbor": "choir vocals",
+     "Václav Smetáček": "conductor"
+    },
+    "titre": "Stabat Mater, op. 58, B. 71: III. Andante con moto \"Eja, Mater, fons amoris\" (Coro)"
+   },
+   {
+    "artistes": [
+     "Kim Borg",
+     "Pražský filharmonický sbor",
+     "Česká filharmonie",
+     "Václav Smetáček",
+     "Josef Veselka"
+    ],
+    "compositeur": "Antonín Dvořák",
+    "id": "1a6d87ee-9e1a-46bb-8577-7fe4beb8991b",
+    "parente": {
+     "id": "517734a4-e630-4e65-8075-920b8c96f7e3",
+     "titre": "Stabat Mater, op. 58, B. 71"
+    },
+    "roles": {
+     "Josef Veselka": "chorus master",
+     "Kim Borg": "bass vocals",
+     "Pražský filharmonický sbor": "choir vocals",
+     "Václav Smetáček": "conductor"
+    },
+    "titre": "Stabat Mater, op. 58, B. 71: IV. Largo \"Fac, ut ardeat cor meum\" (Basso e Coro)"
+   },
+   {
+    "artistes": [
+     "Pražský filharmonický sbor",
+     "Česká filharmonie",
+     "Václav Smetáček",
+     "Josef Veselka"
+    ],
+    "compositeur": "Antonín Dvořák",
+    "id": "88718acc-0ef2-4dd6-b7f5-97fa32238215",
+    "parente": {
+     "id": "517734a4-e630-4e65-8075-920b8c96f7e3",
+     "titre": "Stabat Mater, op. 58, B. 71"
+    },
+    "roles": {
+     "Josef Veselka": "chorus master",
+     "Pražský filharmonický sbor": "choir vocals",
+     "Václav Smetáček": "conductor"
+    },
+    "titre": "Stabat Mater, op. 58, B. 71: V. Andante con moto, quasi allegretto \"Tui nati vulnerati\" (Coro)"
+   },
+   {
+    "artistes": [
+     "Ivo Žídek",
+     "Česká filharmonie",
+     "Václav Smetáček",
+     "Pražský filharmonický sbor",
+     "Josef Veselka"
+    ],
+    "compositeur": "Antonín Dvořák",
+    "id": "4c6500bf-11f6-4f34-be25-606a6d1b6629",
+    "parente": {
+     "id": "517734a4-e630-4e65-8075-920b8c96f7e3",
+     "titre": "Stabat Mater, op. 58, B. 71"
+    },
+    "roles": {
+     "Ivo Žídek": "tenor vocals",
+     "Josef Veselka": "chorus master",
+     "Pražský filharmonický sbor": "choir vocals",
+     "Václav Smetáček": "conductor"
+    },
+    "titre": "Stabat Mater, op. 58, B. 71: VI. Andante con moto \"Fac me vere tecum flere\" (Tenore e Coro)"
+   },
+   {
+    "artistes": [
+     "Pražský filharmonický sbor",
+     "Česká filharmonie",
+     "Václav Smetáček",
+     "Josef Veselka"
+    ],
+    "compositeur": "Antonín Dvořák",
+    "id": "af0e1bc6-563e-40b5-afa4-7ed66c32f6ca",
+    "parente": {
+     "id": "517734a4-e630-4e65-8075-920b8c96f7e3",
+     "titre": "Stabat Mater, op. 58, B. 71"
+    },
+    "roles": {
+     "Josef Veselka": "chorus master",
+     "Václav Smetáček": "conductor"
+    },
+    "titre": "Stabat Mater, op. 58, B. 71: VII. Largo \"Virgo virginum praeclara\" (Coro)"
+   },
+   {
+    "artistes": [
+     "Stefania Woytowicz",
+     "Ivo Žídek",
+     "Česká filharmonie",
+     "Václav Smetáček"
+    ],
+    "compositeur": "Antonín Dvořák",
+    "id": "dd677147-4c33-422f-ae26-7660a28a22ae",
+    "parente": {
+     "id": "517734a4-e630-4e65-8075-920b8c96f7e3",
+     "titre": "Stabat Mater, op. 58, B. 71"
+    },
+    "roles": {
+     "Ivo Žídek": "tenor vocals",
+     "Stefania Woytowicz": "soprano vocals",
+     "Václav Smetáček": "conductor"
+    },
+    "titre": "Stabat Mater, op. 58, B. 71: VIII. Larghetto \"Fac, ut portem Christi mortem\" (Tenore e Soprano)"
+   },
+   {
+    "artistes": [
+     "Věra Soukupová",
+     "Česká filharmonie",
+     "Václav Smetáček"
+    ],
+    "compositeur": "Antonín Dvořák",
+    "id": "06b8a2ea-a9a2-46f0-ab71-2a4876a4bd1a",
+    "parente": {
+     "id": "517734a4-e630-4e65-8075-920b8c96f7e3",
+     "titre": "Stabat Mater, op. 58, B. 71"
+    },
+    "roles": {
+     "Václav Smetáček": "conductor",
+     "Věra Soukupová": "contralto vocals"
+    },
+    "titre": "Stabat Mater, op. 58, B. 71: IX. Andante maestoso \"Inflammatus et accensus\" (Alto)"
+   },
+   {
+    "artistes": [
+     "Stefania Woytowicz",
+     "Věra Soukupová",
+     "Ivo Žídek",
+     "Kim Borg",
+     "Pražský filharmonický sbor",
+     "Česká filharmonie",
+     "Václav Smetáček",
+     "Josef Veselka"
+    ],
+    "compositeur": "Antonín Dvořák",
+    "id": "a48e4226-8d9b-33e3-b625-f97907a2b94e",
+    "parente": {
+     "id": "517734a4-e630-4e65-8075-920b8c96f7e3",
+     "titre": "Stabat Mater, op. 58, B. 71"
+    },
+    "roles": {
+     "Ivo Žídek": "tenor vocals",
+     "Josef Veselka": "chorus master",
+     "Kim Borg": "bass vocals",
+     "Pražský filharmonický sbor": "choir vocals",
+     "Stefania Woytowicz": "soprano vocals",
+     "Václav Smetáček": "conductor",
+     "Věra Soukupová": "contralto vocals"
+    },
+    "titre": "Stabat Mater, op. 58, B. 71: X. Andante con moto \"Quando corpus morietur\" (Quartetto e Coro)"
+   },
+   {
+    "artistes": [
+     "Symphonieorchester des Bayerischen Rundfunks",
+     "Rafael Kubelík",
+     "Chor des Bayerischen Rundfunks"
+    ],
+    "compositeur": "Leoš Janáček",
+    "id": "6fdde847-ff73-3470-aff1-db2a388124fe",
+    "parente": {
+     "id": "987e6de6-e7c3-440f-98ea-77b6cfb0dbe7",
+     "titre": "Glagolská mše"
+    },
+    "roles": {
+     "Chor des Bayerischen Rundfunks": "choir vocals",
+     "Rafael Kubelík": "conductor"
+    },
+    "titre": "Glagolská mše: I. Úvod"
+   },
+   {
+    "artistes": [
+     "Symphonieorchester des Bayerischen Rundfunks",
+     "Rafael Kubelík",
+     "Chor des Bayerischen Rundfunks",
+     "Evelyn Lear"
+    ],
+    "compositeur": "Leoš Janáček",
+    "id": "a1717936-037e-31de-a76d-5f02d83c6c54",
+    "parente": {
+     "id": "987e6de6-e7c3-440f-98ea-77b6cfb0dbe7",
+     "titre": "Glagolská mše"
+    },
+    "roles": {
+     "Chor des Bayerischen Rundfunks": "choir vocals",
+     "Evelyn Lear": "soprano vocals",
+     "Rafael Kubelík": "conductor"
+    },
+    "titre": "Glagolská mše: II. Gospodi pomiluj"
+   },
+   {
+    "artistes": [
+     "Symphonieorchester des Bayerischen Rundfunks",
+     "Rafael Kubelík",
+     "Bedřich Janáček",
+     "Chor des Bayerischen Rundfunks",
+     "Ernst Haefliger",
+     "Evelyn Lear"
+    ],
+    "compositeur": "Leoš Janáček",
+    "id": "d28a991b-e38e-35d0-8611-bbfb80362332",
+    "parente": {
+     "id": "987e6de6-e7c3-440f-98ea-77b6cfb0dbe7",
+     "titre": "Glagolská mše"
+    },
+    "roles": {
+     "Bedřich Janáček": "organ",
+     "Chor des Bayerischen Rundfunks": "choir vocals",
+     "Ernst Haefliger": "tenor vocals",
+     "Evelyn Lear": "soprano vocals",
+     "Rafael Kubelík": "conductor"
+    },
+    "titre": "Glagolská mše: III. Slava"
+   },
+   {
+    "artistes": [
+     "Symphonieorchester des Bayerischen Rundfunks",
+     "Rafael Kubelík",
+     "Bedřich Janáček",
+     "Chor des Bayerischen Rundfunks",
+     "Franz Crass",
+     "Ernst Haefliger"
+    ],
+    "compositeur": "Leoš Janáček",
+    "id": "cf7df317-581d-3ef7-8258-06ed6d90b97e",
+    "parente": {
+     "id": "987e6de6-e7c3-440f-98ea-77b6cfb0dbe7",
+     "titre": "Glagolská mše"
+    },
+    "roles": {
+     "Bedřich Janáček": "organ",
+     "Chor des Bayerischen Rundfunks": "choir vocals",
+     "Ernst Haefliger": "tenor vocals",
+     "Franz Crass": "bass vocals",
+     "Rafael Kubelík": "conductor"
+    },
+    "titre": "Glagolská mše: IV. Věruju"
+   },
+   {
+    "artistes": [
+     "Symphonieorchester des Bayerischen Rundfunks",
+     "Rafael Kubelík",
+     "Chor des Bayerischen Rundfunks",
+     "Franz Crass",
+     "Ernst Haefliger",
+     "Evelyn Lear",
+     "Hilde Rössel‐Majdan"
+    ],
+    "compositeur": "Leoš Janáček",
+    "id": "cac8a8f3-0afb-33c2-a61a-c8c4840158c6",
+    "parente": {
+     "id": "987e6de6-e7c3-440f-98ea-77b6cfb0dbe7",
+     "titre": "Glagolská mše"
+    },
+    "roles": {
+     "Chor des Bayerischen Rundfunks": "choir vocals",
+     "Ernst Haefliger": "tenor vocals",
+     "Evelyn Lear": "soprano vocals",
+     "Franz Crass": "bass vocals",
+     "Hilde Rössel‐Majdan": "contralto vocals",
+     "Rafael Kubelík": "conductor"
+    },
+    "titre": "Glagolská mše: V. Svet"
+   },
+   {
+    "artistes": [
+     "Symphonieorchester des Bayerischen Rundfunks",
+     "Rafael Kubelík",
+     "Chor des Bayerischen Rundfunks",
+     "Franz Crass",
+     "Ernst Haefliger",
+     "Evelyn Lear",
+     "Hilde Rössel‐Majdan"
+    ],
+    "compositeur": "Leoš Janáček",
+    "id": "3c0effef-bcd2-3266-b381-60ad96dfae10",
+    "parente": {
+     "id": "987e6de6-e7c3-440f-98ea-77b6cfb0dbe7",
+     "titre": "Glagolská mše"
+    },
+    "roles": {
+     "Chor des Bayerischen Rundfunks": "choir vocals",
+     "Ernst Haefliger": "tenor vocals",
+     "Evelyn Lear": "soprano vocals",
+     "Franz Crass": "bass vocals",
+     "Hilde Rössel‐Majdan": "contralto vocals",
+     "Rafael Kubelík": "conductor"
+    },
+    "titre": "Glagolská mše: VI. Agneče Božij"
+   },
+   {
+    "artistes": [
+     "Symphonieorchester des Bayerischen Rundfunks",
+     "Rafael Kubelík",
+     "Bedřich Janáček",
+     "Chor des Bayerischen Rundfunks"
+    ],
+    "compositeur": "Leoš Janáček",
+    "id": "aa722136-5edc-3c1d-8ee4-b0158e73b4f7",
+    "parente": {
+     "id": "987e6de6-e7c3-440f-98ea-77b6cfb0dbe7",
+     "titre": "Glagolská mše"
+    },
+    "roles": {
+     "Bedřich Janáček": "organ",
+     "Chor des Bayerischen Rundfunks": "choir vocals",
+     "Rafael Kubelík": "conductor"
+    },
+    "titre": "Glagolská mše: VII. Varhany sólo"
+   },
+   {
+    "artistes": [
+     "Symphonieorchester des Bayerischen Rundfunks",
+     "Rafael Kubelík",
+     "Chor des Bayerischen Rundfunks"
+    ],
+    "compositeur": "Leoš Janáček",
+    "id": "99598f7a-b06e-3027-bfc0-f9ab6402c419",
+    "parente": {
+     "id": "987e6de6-e7c3-440f-98ea-77b6cfb0dbe7",
+     "titre": "Glagolská mše"
+    },
+    "roles": {
+     "Chor des Bayerischen Rundfunks": "choir vocals",
+     "Rafael Kubelík": "conductor"
+    },
+    "titre": "Glagolská mše: VIII. Intrada"
+   }
+  ],
+  "release": "aff2c6fe-e39d-4911-9064-1c4870cbf90d",
   "version": 14
  },
  "825017": {
@@ -197352,7 +199744,7 @@
     "url": "https://coverartarchive.org/release/82b5701b-2ccf-4bc1-8346-7377e8614a40/20921964258-1200.jpg"
    }
   ],
-  "maj": "2026-11-14",
+  "maj": "2026-12-15",
   "methode": "code_barre",
   "nb_plages": 24,
   "oeuvres": [
@@ -198549,6 +200941,105 @@
    }
   ],
   "release": "382365d3-118e-4bff-b18c-05bd3c404bb7",
+  "version": 14
+ },
+ "8580720": {
+  "annee_parution": 1983,
+  "annees_enregistrement": [
+   1979,
+   1979
+  ],
+  "durees": [
+   433000,
+   381000,
+   633000,
+   1128000
+  ],
+  "images": [
+   {
+    "miniature": "https://coverartarchive.org/release/24f0002c-58d0-4dfd-bad1-3abad22ae5b2/9367355472-250.jpg",
+    "original": "https://coverartarchive.org/release/24f0002c-58d0-4dfd-bad1-3abad22ae5b2/9367355472.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/24f0002c-58d0-4dfd-bad1-3abad22ae5b2/9367355472-500.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/24f0002c-58d0-4dfd-bad1-3abad22ae5b2/9367357362-250.jpg",
+    "original": "https://coverartarchive.org/release/24f0002c-58d0-4dfd-bad1-3abad22ae5b2/9367357362.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/24f0002c-58d0-4dfd-bad1-3abad22ae5b2/9367357362-500.jpg"
+   }
+  ],
+  "maj": "2026-12-15",
+  "methode": "edition",
+  "nb_plages": 4,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Koninklijk Concertgebouworkest",
+     "Bernard Haitink"
+    ],
+    "compositeur": "Claude Debussy",
+    "id": "dee3eaf8-08b4-3f47-b5db-bc6154497492",
+    "parente": {
+     "id": "386d977f-4b1c-482e-b3a6-3a3e1a64fac2",
+     "titre": "Nocturnes, L. 91, CD 98"
+    },
+    "roles": {
+     "Bernard Haitink": "conductor"
+    },
+    "titre": "Nocturnes, L. 91, CD 98 : I. Nuages"
+   },
+   {
+    "artistes": [
+     "Koninklijk Concertgebouworkest",
+     "Bernard Haitink"
+    ],
+    "compositeur": "Claude Debussy",
+    "id": "506d22e4-ba5c-344d-9c55-4204664a0508",
+    "parente": {
+     "id": "386d977f-4b1c-482e-b3a6-3a3e1a64fac2",
+     "titre": "Nocturnes, L. 91, CD 98"
+    },
+    "roles": {
+     "Bernard Haitink": "conductor"
+    },
+    "titre": "Nocturnes, L. 91, CD 98 : II. Fêtes"
+   },
+   {
+    "artistes": [
+     "Koninklijk Concertgebouworkest",
+     "Bernard Haitink",
+     "Collegium Musicum Amstelodamense",
+     "Kees de Wijs"
+    ],
+    "compositeur": "Claude Debussy",
+    "id": "62222ae3-2a30-341d-bc13-47a2eea87b6f",
+    "parente": {
+     "id": "386d977f-4b1c-482e-b3a6-3a3e1a64fac2",
+     "titre": "Nocturnes, L. 91, CD 98"
+    },
+    "roles": {
+     "Bernard Haitink": "conductor",
+     "Collegium Musicum Amstelodamense": "choir vocals",
+     "Kees de Wijs": "chorus master"
+    },
+    "titre": "Nocturnes, L. 91, CD 98 : III. Sirènes"
+   },
+   {
+    "artistes": [
+     "Koninklijk Concertgebouworkest",
+     "Bernard Haitink"
+    ],
+    "compositeur": "Claude Debussy",
+    "id": "2fa50190-6032-38a6-9f1a-65e2f3ff5d71",
+    "parente": null,
+    "roles": {
+     "Bernard Haitink": "conductor"
+    },
+    "titre": "Jeux, L. 126, CD 133"
+   }
+  ],
+  "release": "24f0002c-58d0-4dfd-bad1-3abad22ae5b2",
   "version": 14
  },
  "8607718": {
