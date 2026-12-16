@@ -614,8 +614,17 @@ input.recherche-fiche { font-size: 13px; padding: 4px 8px; }
 .favori.actif { color: var(--accent); opacity: 1; }
 /* Cœur en lecture seule (page Œuvre, onglet Œuvres) : une plage en favori sur la fiche du disque. */
 .coeur-version { color: var(--accent); }
-/* Œuvre favorite : ♪ ambre, de la taille du ♥ ; sur la page Œuvre, bouton gris tant qu'elle n'est pas favorite */
-.note-favorite { color: var(--accent); font-size: 1.5em; line-height: 1; }   /* la croche est un glyphe plus petit que ♥ */
+/* Œuvre ou partie favorite : la croche noire dans un rond ambre, de la hauteur des lettres (pictoFavori dans app.js).
+   Sur la page Œuvre, bouton gris tant qu'elle n'est pas favorite. */
+.rond-favori { display: inline-flex; align-items: center; justify-content: center; width: 1.1em; height: 1.1em;
+  border-radius: 50%; background: var(--accent); color: #111; font-size: 1em; line-height: 1; font-weight: 600;
+  vertical-align: -0.15em; margin: 0 0.15em 0 0.25em; font-style: normal; text-indent: 0; }
+/* Liste des parties : tout le nom est cliquable, ♪ gris au bout tant que la partie n'est pas favorite */
+.partie-favorite { background: none; border: 0; padding: 2px 0; margin: 0; font: inherit; color: var(--texte);
+  text-align: left; cursor: pointer; width: 100%; }
+.partie-favorite .note-a-cocher { color: var(--texte-discret); opacity: .6; margin-left: 0.25em; }
+.partie-favorite:hover .note-a-cocher, .partie-favorite:focus-visible .note-a-cocher { opacity: 1; color: var(--accent); }
+.partie-favorite:disabled { cursor: wait; opacity: .5; }
 .commentaire-a-cote { margin-left: 18px; }
 .oeuvre-favorite { font-size: 13px; color: var(--texte-2); }
 .oeuvre-favorite.actif { color: var(--accent); }
