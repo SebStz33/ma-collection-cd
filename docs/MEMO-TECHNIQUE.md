@@ -1,6 +1,6 @@
 # Mémo technique : ma collection de CD
 
-> À jour au 05/12/2026 (Service Worker v110, lot « nouvelle page Œuvre »).
+> À jour au 16/12/2026 (Service Worker v111, lot « copier le code-barre et le n° Discogs »).
 > Si ces numéros ne correspondent plus au code, le mémo est en retard : le mettre à jour dans la même PR.
 
 Ce mémo explique le fonctionnement de l'outil et les gestes à faire. Il ne décrit pas l'utilisation
@@ -61,7 +61,9 @@ Discogs (ma collection, mes champs perso)        MusicBrainz (œuvres, pochettes
 Sur github.com : onglet **Actions** › **Synchro Discogs et MusicBrainz** › **Run workflow**.
 
 - Laisser la case « Éditions à relire » **vide** pour une synchro normale.
-- Y mettre des n° Discogs d'éditions (`20144050` ou `20144050,123456`) pour **forcer** la relecture de ces
+- Où trouver le n° : dans la fiche, ligne « N° Discogs », bouton **Copier**. Inversement, taper un n° (ou coller
+  un lien Discogs) dans la recherche de l'outil retrouve le disque.
+- Y mettre des n° Discogs d'éditions (`20144050` ou `20144050,123456`, liens Discogs acceptés aussi) pour **forcer** la relecture de ces
   éditions. La synchro reste complète : toute la collection est traitée comme d'habitude, et ces éditions-là
   sont **en plus** relues entièrement, comme si elles étaient nouvelles :
   - leur fiche Discogs est relue même si elle a moins de 30 jours ;

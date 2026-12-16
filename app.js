@@ -1043,9 +1043,25 @@ function motifsDeRecherche(recherche) {
   return motifs;
 }
 
+/**
+ * N° Discogs reconnu dans la recherche : un nombre seul (« 20144050 »), le code affiché par Discogs
+ * (« [r20144050] ») ou un lien collé (« https://www.discogs.com/fr/release/20144050-… »). Sinon null.
+ */
+function numeroDiscogsCherche(recherche) {
+  const texte = String(recherche || "").trim();
+  const lien = texte.match(/discogs\.com\/(?:[a-z-]+\/)*release\/(\d+)/i);
+  if (lien) return Number(lien[1]);
+  const seul = texte.match(/^\[?r?(\d+)\]?$/i);
+  return seul ? Number(seul[1]) : null;
+}
+
 function correspond(edition) {
   if (etat.recherche) {
-    if (!rechercheTrouvee(edition.index[etat.role] || "", etat.recherche)) return false;
+    // Un n° Discogs trouve son édition, en plus des résultats habituels (un n° de catalogue, par exemple).
+    const numero = numeroDiscogsCherche(etat.recherche);
+    const parNumero = numero !== null && edition.release_id === numero;
+    if (!parNumero && /discogs\.com\//i.test(etat.recherche)) return false;
+    if (!parNumero && !rechercheTrouvee(edition.index[etat.role] || "", etat.recherche)) return false;
   }
   if (etat.categorie && !(etat.categorie.startsWith(PREFIXE_META)
     ? edition.metas.includes(etat.categorie.slice(PREFIXE_META.length))
@@ -2905,6 +2921,39 @@ function blocPhotos(edition) {
     creer("div", { classe: surUneLigne ? "groupes-photos sur-une-ligne" : "groupes-photos" }, groupesImages));
 }
 
+/**
+ * Une valeur suivie d'un petit bouton « Copier » (code-barre, n° Discogs).
+ * Le bouton affiche « Copié ✓ » pendant 2 secondes pour confirmer.
+ */
+function valeurACopier(texte) {
+  const bouton = creer("button", { type: "button", classe: "bouton-copier", texte: "Copier", title: "Copier " + texte });
+  bouton.addEventListener("click", async () => {
+    const reussi = await copierTexte(texte);
+    bouton.textContent = reussi ? "Copié ✓" : "Échec";
+    clearTimeout(bouton.minuteur);
+    bouton.minuteur = setTimeout(() => { bouton.textContent = "Copier"; }, 2000);
+  });
+  return creer("span", { classe: "valeur-a-copier" }, creer("span", { texte: texte }), " ", bouton);
+}
+
+/** Met un texte dans le presse-papiers. Renvoie vrai si c'est fait. */
+async function copierTexte(texte) {
+  try {
+    await navigator.clipboard.writeText(texte);
+    return true;
+  } catch (erreur) {
+    // Repli (navigateur ancien, page hors https) : on sélectionne le texte dans une zone cachée.
+    const zone = creer("textarea", { readonly: true, style: "position:fixed;opacity:0;font-size:16px" });
+    zone.value = texte;
+    document.body.append(zone);
+    zone.select();
+    let reussi = false;
+    try { reussi = document.execCommand("copy"); } catch (e) { reussi = false; }
+    zone.remove();
+    return reussi;
+  }
+}
+
 /** Vrai si l'édition a des photos des deux sources : le choix de la grande photo a alors un sens. */
 function aDeuxSourcesDePhotos(edition) {
   const images = edition.images || [];
@@ -2923,7 +2972,10 @@ function ouvrirFiche(edition, { position = null } = {}) {
     ["Durée", texteDuree(dureeTotale(edition.plages || []))],
     ["Genres", (edition.genres || []).join(", ")],
     ["Styles", (edition.styles || []).join(", ")],
-    [(edition.codes_barres || []).length > 1 ? "Codes-barres" : "Code-barre", (edition.codes_barres || []).join(", ")],
+    // Code-barre et n° Discogs : chacun avec un bouton « Copier » (n° à coller dans « Éditions à relire » de la synchro).
+    [(edition.codes_barres || []).length > 1 ? "Codes-barres" : "Code-barre",
+      (edition.codes_barres || []).length ? edition.codes_barres.map((code) => valeurACopier(code)) : null],
+    ["N° Discogs", edition.release_id ? valeurACopier(String(edition.release_id)) : null],
   ].filter(([, valeur]) => valeur);
 
   // Les noms les plus présents sur les plages d'abord ; une seule ligne affichée, « Voir les N » pour le reste.
@@ -3020,7 +3072,7 @@ function ouvrirFiche(edition, { position = null } = {}) {
       : edition.statut || edition.favoris.size ? creer("p", { classe: "boutons-fiche" },
         edition.statut ? creer("span", { classe: "etiquette-statut", texte: libelleStatut(edition.statut) }) : null,
         coeursDeLaFiche(edition)) : null,
-    creer("dl", {}, informations.map(([terme, valeur]) => [creer("dt", { texte: terme }), creer("dd", { texte: valeur })])),
+    creer("dl", {}, informations.map(([terme, valeur]) => [creer("dt", { texte: terme }), creer("dd", {}, valeur)])),
     edition.descriptions.length ? [
       creer("h3", { texte: "Description" }),
       edition.descriptions.map((texte) => creer("div", { classe: "notes-perso cadre" }, texteAvecLiens(texte))),
