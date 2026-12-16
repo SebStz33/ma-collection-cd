@@ -1,6 +1,6 @@
 # Mémo technique : ma collection de CD
 
-> À jour au 16/12/2026 (Service Worker v111, lot « copier le code-barre et le n° Discogs »).
+> À jour au 16/12/2026 (Service Worker v112, lots « copier le code-barre et le n° Discogs » et « parties favorites »).
 > Si ces numéros ne correspondent plus au code, le mémo est en retard : le mettre à jour dans la même PR.
 
 Ce mémo explique le fonctionnement de l'outil et les gestes à faire. Il ne décrit pas l'utilisation
