@@ -18,6 +18,7 @@ Utilisation (depuis le dossier du projet) :
                                                   à faire, sans limite par synchro)
     python3 scripts/sync.py --relire 20144050,123456   (relit ces éditions tout de suite
                                                          sur Discogs et MusicBrainz ;
+                                                         liens Discogs acceptés aussi ;
                                                          aussi possible depuis « Run workflow »)
 
 Le token Discogs est lu dans la variable d'environnement DISCOGS_TOKEN,
@@ -246,6 +247,18 @@ def lire_collection(token):
         if page >= nb_pages:
             return disques
         page += 1
+
+
+def numeros_a_relire(texte):
+    """N° Discogs donnés à --relire : nombres, codes « [r20144050] » ou liens Discogs collés,
+    séparés par des virgules ou des espaces. Renvoie un ensemble de nombres."""
+    numeros = set()
+    for morceau in re.split(r"[,\s]+", texte):
+        lien = re.search(r"/release/(\d+)", morceau)
+        seul = re.fullmatch(r"\[?r?(\d+)\]?", morceau, re.IGNORECASE)
+        if lien or seul:
+            numeros.add(int((lien or seul).group(1)))
+    return numeros
 
 
 def lire_fiche_complete(release_id, token):
@@ -641,7 +654,7 @@ def main():
     relire = set()
     if "--relire" in sys.argv[:-1]:
         texte = sys.argv[sys.argv.index("--relire") + 1]
-        relire = {int(n) for n in texte.replace(" ", "").split(",") if n.isdigit()}
+        relire = numeros_a_relire(texte)
         inconnus = relire - {e["id"] for e in elements}
         if inconnus:
             print("  Pas dans la collection : %s" % ", ".join(str(n) for n in sorted(inconnus)))

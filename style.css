@@ -275,6 +275,11 @@ input:focus-visible, select:focus-visible, button:focus-visible {
 .fiche dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 0 0 16px; font-size: 14px; }
 .fiche dt { color: var(--texte-discret); }
 .fiche dd { margin: 0; }
+/* Code-barre et n° Discogs avec bouton « Copier ». */
+.valeur-a-copier { display: inline-block; margin-right: 12px; white-space: nowrap; }
+.bouton-copier { font-size: 12px; padding: 2px 8px; margin-left: 2px; border-radius: 10px; vertical-align: 1px;
+  background: var(--surface-2); border: 1px solid var(--bordure); color: var(--texte-2); cursor: pointer; }
+.bouton-copier:hover { color: var(--accent); border-color: var(--accent); }
 .fiche h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--texte-discret); margin: 18px 0 6px; }
 
 .noms { display: flex; flex-wrap: wrap; gap: 6px; }

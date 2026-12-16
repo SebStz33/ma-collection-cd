@@ -10,7 +10,7 @@ on:
   workflow_dispatch:        # bouton « Run workflow » pour la lancer à la main
     inputs:
       relire:
-        description: "Éditions à relire tout de suite (n° Discogs, séparés par des virgules). Laisser vide pour une synchro normale."
+        description: "Éditions à relire tout de suite (n° Discogs ou liens Discogs, séparés par des virgules). Laisser vide pour une synchro normale."
         required: false
         type: string
 
