@@ -1,13 +1,13 @@
-Rapport des années d'enregistrement et des disques live, le 2026-12-20
+Rapport des années d'enregistrement et des disques live, le 2026-12-27
 
-Sources des années d'enregistrement (606 éditions) :
+Sources des années d'enregistrement (607 éditions) :
   saisie manuelle                    133
-  MB sur édition exacte              267
-  MB sur autre édition de l'album    19
-  notes Discogs                      72
+  MB sur édition exacte              301
+  MB sur autre édition de l'album    15
+  notes Discogs                      55
   titre                              3
   « à trouver »                      0
-  aucune année                       112
+  aucune année                       100
 
 1. Années tirées des notes Discogs (affichées ; à corriger dans le champ manuel si besoin)
 
@@ -16,9 +16,6 @@ Anne Ducros — Purple Songs (édition 3703299)
 
 Antoine Hervé, Markus Stockhausen, François Moutin, Louis Moutin, Arnaud Frank — Invention Is You (édition 5377656)
     1997   « Recorded live in November 1997 at Duc des Lombards, Paris, France »
-
-Arturo Benedetti Michelangeli, Frédéric Chopin — Arturo Benedetti Michelangeli Plays Chopin (édition 5805270)
-    1985   « Recorded live in Bregenz, March 3, 1985 »
 
 B For Bang — Across The Universe Of Languages (édition 2171688)
     2006   « Recorded at RadioRai (studio A), Rome, Italy, 21st-30th August 2006. Except for voice on track 15 recorded at Studioeuropa, Torino, Italy. All tracks mixed at H »
@@ -53,26 +50,14 @@ Céline Moinet, Johann Sebastian Bach, Carl Philipp Emanuel Bach, Luciano Berio,
 Denis Levaillant — Blue Songs (édition 30200936)
     2020   « Recorded in 2020 at the Paris Forêt Studio »
 
-Denis Matsuev, Ludwig van Beethoven, Pyotr Ilyich Tchaikovsky, Franz Liszt, Sergei Prokofiev — Denis Matsouev, Piano (édition 7557380)
-    2000   « Recorded live on May, 27th 2000, at the Notre-Dame D'Auvers-Sur-Oise church, during the famous Auvers-Sur-Oise classical festival. »
-
 Eddy Louiss — Récit Proche (édition 31706591)
     2000   « Recorded on April 2000 »
-
-Eliso Bolkvadze, Wolfgang Amadeus Mozart, Michel Sogny, Ludwig van Beethoven, Maurice Ravel, Frédéric Chopin — Récital Festival Michel Sogny Château De Coppet ● August 18/2007 (édition 8406781)
-    2007   « Recorded on August 18, 2007 at Château de Coppet (Suisse). Enregistrement public - Live Recording. »
 
 Ensemble Venance Fortunat, Anne-Marie Deschamps — Le Chant Des Origines. Graduel De Bellelay (XIIe Siècle) (édition 19128700)
     2005   « Recorded 2005 at “l’église des Jésuites à Porrentruy (Suisse)”. »
 
 Francesco Tristano — Not For Piano (édition 960148)
     2005   « Recorded October 2005 at 'Le studio de Meudon' France. »
-
-Franz Liszt, Claudio Arrau, London Symphony Orchestra, Sir Colin Davis — The Piano Concertos / 3 Etudes De Concert (édition 10165463)
-    1976 – 1979   « Recorded: London, 12/1979 (Concertos); 11/1976 (Etudes)" »
-
-Franz Schubert, Noël Lee, Jean-Louis Beaumadier — Sonate Arpeggione (édition 9406179)
-    1991   « Enregistrement réalisé en 1991. »
 
 Fred Pouget — Sauvage (édition 35615785)
     2024   « Recorded and mixed at Gil Evans studio in Amiens from June 22nd to 27th, 2024 »
@@ -101,26 +86,14 @@ Johann Sebastian Bach, Andreas Scholl, Barbara Schlick, Christoph Prégardien, G
 Johann Sebastian Bach, Barbara Schlick, Andreas Scholl, Christoph Prégardien, Gotthold Schwarz, Ensemble Baroque De Limoges, Concerto Vocale Leipzig, Christophe Coin — Cantates BWV 180, 49, 115 (édition 4748253)
     1993   « Recorded at Ponitz Church (Thüringen - Germany) in November 1993 »
 
-Johann Sebastian Bach, Glenn Gould, András Schiff — Glenn Gould & András Schiff Play Bach (édition 6998918)
-    1955 – 1978   « recorded in 1955 (when Gould was 23) / recorded in 1978 »
-
 Johann Sebastian Bach, André Isoir — L'Art De La Fugue (édition 8049334)
     1999   « Enregistrement de 1999 »
-
-John Adams, London Sinfonietta, Kronos Quartet — Gnarly Buttons & John's Book Of Alleged Dances (édition 23866520)
-    1995 – 1997   « recorded at Skywalker Sound, Nicasio, CA in August 1996. / recorded at Skywalker Sound in August 1995. / recorded at Air Studios, London, England in July 1997; edited and mixed at Galaxy Classics, Mol, Belgium. »
 
 John Zorn, Masada String Trio — Azazel (Book Of Angels Volume 2) (édition 825017)
     2005   « Recorded June 14, 2005 at Pilot Recording, NYC »
 
 Joseph Haydn, Quatuor Mosaïques — Les Sept Dernières Paroles De Notre Rédempteur Sur La Croix (édition 5585885)
     1992   « Recorded live on April 17 (Good Friday), 1992 in the Abbey of Fontevraud. »
-
-Joseph Haydn, Zhu Xiao-Mei — Sonates (édition 22909949)
-    2008   « Enregistré en Juin 2008 dans l’église protestante de Bon-Secours, Paris »
-
-Joseph Phibbs, Wolfgang Amadeus Mozart, Mark Van De Wiel, Philharmonia Orchestra, The London Chamber Orchestra, Christopher Warren-Green — Clarinet Concertos (édition 20485585)
-    2013 – 2017   « recorded in Henry Wood Hall, London on 12th November 2017. / recorded live in concert in Cadogan Hall, London on 23rd January 2013. »
 
 Julien Lourau — Forget² (édition 11267710)
     2004   « Recorded june and october 2004 at Studio 440 (Montreuil) by Mickaël Seminatore & Jeff Sharel. Mixed fall 2004 by Jeff Sharel. »
@@ -139,9 +112,6 @@ Manu Codjia, Daniel Humair, François Moutin — Songlines (édition 7884170)
 
 Marc Antoine Charpentier, Les Arts Florissants, William Christie — Les Arts Florissants (édition 10232984)
     1981   « Recorded May 1981 »
-
-Maurice Ravel, Samson François — L'Œuvre Pour Piano Seul (édition 10474904)
-    1967   « Recorded: Monte-Carlo, Salle de l'Alcazar & Paris, Salle Wagram, 22-24. III., 4. IV., 1-8. VI. & 18-21. VII. 1967. »
 
 Maurice Ravel, Samson François, André Cluytens, Orchestre De La Société Des Concerts Du Conservatoire — Piano Concertos, Valses Nobles Et Sentimentales, Gaspard De La Nuit (édition 13762047)
     1959 – 1967   « recorded 1-3. VIII. 1959, Salle Wagram, Paris / recorded 22-24.II, 4.IV, 18.VI & 18-21.VII, 1967, Salle de l'Alcazar, Monte Carlo & Salle Wagram, Paris. / recorded 5 & 8. VI. 1967, Salle de l'Alcazar, Monte Carlo. DRM »
@@ -164,9 +134,6 @@ Miles Davis, Hank Mobley, Wynton Kelly, Paul Chambers, Jimmy Cobb — San Franci
 Mirijam Contzen, Johann Sebastian Bach, Tibor Varga, Béla Bartók, Igor Stravinsky, Eugène Ysaÿe — Solo (édition 14462014)
     2004   « Recording: January 12-14, 2004, Reitstadel Neumarkt »
 
-Oskar Morawetz, István Anhalt, Jacques Hétu, Barbara Pentland, Fartein Valen, Glenn Gould — Glenn Gould Plays Contemporary Music (édition 21442324)
-    1966 – 1972   « Recording (Track 1): 30th Street Studio, New York City, June 27 & 28, 1966 / Recording (Track 2): 30th Street Studio, New York City, July 25, 1967 / Recording (Track 3): 30th Street Studio, New York City, August 11, 1967 / Recording (Track 4): 30th Street Studio, New York City, July 25, 1967 (First release) / Recording (Tracks 5 to 7): Radio Broadcast, CBC Studios, Toronto, Canada, July 18, 1972 (First release) »
-
 Paco De Lucía, John McLaughlin — Live At Montreux 1987 (édition 9250054)
     1987   « Recorded July 15th, 1987 »
 
@@ -179,17 +146,11 @@ Pierre de Bethmann — Cubique (édition 2394117)
 Quentin Ghomari — Ôtrium (édition 24996514)
     2021   « Recorded on 13th and 14th of December 2021 at Midi Live, Villetanneuse »
 
-Robert Schumann, Catherine Collard — Vol. 1 (édition 18769333)
-    1988   « Recorded 25 & 26 August 1988 »
-
 Robert Wyatt — Cuckooland (édition 493612)
     2002 – 2003   « Recorded at Phil Manzanera's Gallery Studio, London, in summer 2002, and spring 2003. »
 
 Sarah McKenzie — We Could Be Lovers (édition 7597755)
     2014   « Recorded March 2014 »
-
-Sergio Tiempo — Recital In The Concertgebouw Amsterdam (édition 8607718)
-    1986   « Recorded live in The Concertgebouw, Amsterdam on 20.4.1986. »
 
 Sonya Yoncheva — Rebirth (édition 34724037)
     2020   « Recording June 24-28 2020 at Salle de Musique, La Chauxj-de-Fonds (Switzerland) »
@@ -214,18 +175,6 @@ Witold Lutoslawski, Camerata Silesia, Anna Szostak, Polish National Radio Sympho
 
 Wolfgang Amadeus Mozart, Jean-Pierre Rampal, Lily Laskine, Jacques Lancelot, Orchestre De Chambre Jean-François Paillard — Concerto Pour Flute & Harpe, Concerto Pour Clarinette (édition 6716579)
     1959   « Enregistrement réalisé en / Recording : Juilley / July 1959 »
-
-Wolfgang Amadeus Mozart, English Chamber Orchestra, Murray Perahia, Radu Lupu — Concertos For Two & Three Pianos - Andante And Variations For Four Hands In G Major, K. 501 - Fantasia In F Minor, K. 608 (édition 7981634)
-    1988 – 1990   « Recorded at Snape Maltings Concert Hall, Snape, England, June 23 & 24, 1988 (K. 242/365); Abbey Road Studio 1, London, June 27&30, 1990 (K. 501/608) »
-
-Wolfgang Amadeus Mozart, Vladimir Ashkenazy, Malcolm Frager — Piano Sonatas = Klaviersonaten - Sonata For 2 Pianos = Sonate Für 2 Klaviere  K576 - K310 - K448 (édition 12092523)
-    1967 – 1968   « Recording location Kingsway Hall, London 1967-1968 ( 1 to 7) »
-
-Wolfgang Amadeus Mozart, Alexei Lubimov — Sonaten KV 533/494, 545, 570, 576 (Vol. VI) (édition 12168439)
-    1990   « Recorded in January 1990. »
-
-Wolfgang Amadeus Mozart, The Academy Of St. Martin-in-the-Fields, Sir Neville Marriner — Symphonien 40 & 41 "Jupiter" (édition 12521471)
-    1984 – 1986   « recorded X.& XI.1986 and originally / recorded XII.1984 and originally »
 
 
 2. Années tirées du titre (affichées, hors classique)
