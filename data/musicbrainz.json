@@ -17454,15 +17454,72 @@
   "version": 14
  },
  "11908366": {
-  "annee_parution": null,
-  "annees_enregistrement": null,
-  "durees": null,
+  "annee_parution": 1998,
+  "annees_enregistrement": [
+   1993,
+   1993
+  ],
+  "durees": [
+   32000,
+   1499000,
+   178000,
+   369000,
+   261000,
+   189000,
+   273000,
+   218000,
+   163000,
+   157000,
+   276000,
+   498000
+  ],
   "images": [],
-  "maj": "2026-12-01",
-  "methode": "aucune",
+  "maj": "2026-12-28",
+  "methode": "edition",
   "nb_plages": 12,
-  "oeuvres": null,
-  "release": null,
+  "oeuvres": [
+   null,
+   {
+    "artistes": [
+     "Jean Boyer",
+     "Les Demoiselles de Saint-Cyr",
+     "Emmanuel Mandrin"
+    ],
+    "compositeur": "Louis‐Nicolas Clérambault",
+    "id": "99823075-c7f7-4ee8-a734-bda10707d669",
+    "parente": null,
+    "roles": {
+     "Emmanuel Mandrin": "conductor",
+     "Jean Boyer": "organ",
+     "Les Demoiselles de Saint-Cyr": "choir vocals"
+    },
+    "titre": "Miserere"
+   },
+   {
+    "artistes": [
+     "Les Demoiselles de Saint-Cyr",
+     "Emmanuel Mandrin"
+    ],
+    "compositeur": "Louis‐Nicolas Clérambault",
+    "id": "ed9373f8-fbc5-4f7a-8e23-0d047d6c4090",
+    "parente": null,
+    "roles": {
+     "Emmanuel Mandrin": "conductor",
+     "Les Demoiselles de Saint-Cyr": "choir vocals"
+    },
+    "titre": "Hodie Christus natus est"
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "release": "e9b7de83-4d83-43f4-b61f-4cc1558a669d",
   "version": 14
  },
  "1207358": {
@@ -70613,15 +70670,128 @@
   "version": 14
  },
  "14092159": {
-  "annee_parution": null,
-  "annees_enregistrement": null,
-  "durees": null,
+  "annee_parution": 1989,
+  "annees_enregistrement": [
+   1981,
+   1981
+  ],
+  "durees": [
+   822000,
+   435000,
+   351000,
+   644000,
+   550000,
+   353000
+  ],
   "images": [],
-  "maj": "2026-12-01",
-  "methode": "aucune",
+  "maj": "2026-12-28",
+  "methode": "edition",
   "nb_plages": 6,
-  "oeuvres": null,
-  "release": null,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Vlado Perlemuter",
+     "Albion Ensemble"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "09fdfa27-6f04-3e21-a02a-2bfd748ae19f",
+    "parente": {
+     "id": "7fc7349d-c99b-45bc-85cd-b9645b827a50",
+     "titre": "Quintet for Piano, Oboe, Clarinet, Horn, and Bassoon in E-flat major, op. 16"
+    },
+    "roles": {
+     "Albion Ensemble": "wind instruments",
+     "Vlado Perlemuter": "piano"
+    },
+    "titre": "Quintet for Piano, Oboe, Clarinet, Horn, and Bassoon in E-flat major, op. 16: I. Grave - Allegro ma non troppo"
+   },
+   {
+    "artistes": [
+     "Vlado Perlemuter",
+     "Albion Ensemble"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "8079cd11-136e-366f-a7ca-3aefa04918d0",
+    "parente": {
+     "id": "7fc7349d-c99b-45bc-85cd-b9645b827a50",
+     "titre": "Quintet for Piano, Oboe, Clarinet, Horn, and Bassoon in E-flat major, op. 16"
+    },
+    "roles": {
+     "Albion Ensemble": "wind instruments",
+     "Vlado Perlemuter": "piano"
+    },
+    "titre": "Quintet for Piano, Oboe, Clarinet, Horn, and Bassoon in E-flat major, op. 16: II. Andante cantabile"
+   },
+   {
+    "artistes": [
+     "Vlado Perlemuter",
+     "Albion Ensemble"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "35a94722-4ebf-3e66-aac7-bd0fcadd8d22",
+    "parente": {
+     "id": "7fc7349d-c99b-45bc-85cd-b9645b827a50",
+     "titre": "Quintet for Piano, Oboe, Clarinet, Horn, and Bassoon in E-flat major, op. 16"
+    },
+    "roles": {
+     "Albion Ensemble": "wind instruments",
+     "Vlado Perlemuter": "piano"
+    },
+    "titre": "Quintet for Piano, Oboe, Clarinet, Horn, and Bassoon in E-flat major, op. 16: III. Rondo. Allegro ma non troppo"
+   },
+   {
+    "artistes": [
+     "Vlado Perlemuter",
+     "Albion Ensemble"
+    ],
+    "compositeur": "Wolfgang Amadeus Mozart",
+    "id": "3fa614f4-8598-3e94-9262-b708cf1f0ba6",
+    "parente": {
+     "id": "3339498b-da14-31bb-964c-ec3295d69b36",
+     "titre": "Quintet for Piano, Oboe, Clarinet, Horn & Bassoon in E-flat major, K. 452"
+    },
+    "roles": {
+     "Albion Ensemble": "wind instruments",
+     "Vlado Perlemuter": "piano"
+    },
+    "titre": "Quintet for Piano, Oboe, Clarinet, Horn & Bassoon in E-flat major, K. 452: I. Largo - allegro moderato"
+   },
+   {
+    "artistes": [
+     "Vlado Perlemuter",
+     "Albion Ensemble"
+    ],
+    "compositeur": "Wolfgang Amadeus Mozart",
+    "id": "8f3a9a74-4c95-3d2c-8998-78090409116c",
+    "parente": {
+     "id": "3339498b-da14-31bb-964c-ec3295d69b36",
+     "titre": "Quintet for Piano, Oboe, Clarinet, Horn & Bassoon in E-flat major, K. 452"
+    },
+    "roles": {
+     "Albion Ensemble": "wind instruments",
+     "Vlado Perlemuter": "piano"
+    },
+    "titre": "Quintet for Piano, Oboe, Clarinet, Horn & Bassoon in E-flat major, K. 452: II. Larghetto"
+   },
+   {
+    "artistes": [
+     "Vlado Perlemuter",
+     "Albion Ensemble"
+    ],
+    "compositeur": "Wolfgang Amadeus Mozart",
+    "id": "24e64ea7-e369-3a0b-b871-39f0b62c226e",
+    "parente": {
+     "id": "3339498b-da14-31bb-964c-ec3295d69b36",
+     "titre": "Quintet for Piano, Oboe, Clarinet, Horn & Bassoon in E-flat major, K. 452"
+    },
+    "roles": {
+     "Albion Ensemble": "wind instruments",
+     "Vlado Perlemuter": "piano"
+    },
+    "titre": "Quintet for Piano, Oboe, Clarinet, Horn & Bassoon in E-flat major, K. 452: III. Rondo. Allegretto"
+   }
+  ],
+  "release": "679fc914-fe35-4e0f-908f-b2e080f1360d",
   "version": 14
  },
  "14157154": {
@@ -71389,15 +71559,193 @@
   "version": 14
  },
  "14462014": {
-  "annee_parution": null,
-  "annees_enregistrement": null,
-  "durees": null,
+  "annee_parution": 2004,
+  "annees_enregistrement": [
+   2004,
+   2004
+  ],
+  "durees": [
+   202000,
+   226000,
+   173000,
+   237000,
+   83000,
+   106000,
+   401000,
+   554000,
+   247000,
+   396000,
+   300000,
+   326000,
+   376000,
+   210000,
+   185000
+  ],
   "images": [],
-  "maj": "2026-12-01",
-  "methode": "aucune",
+  "maj": "2026-12-28",
+  "methode": "edition",
   "nb_plages": 15,
-  "oeuvres": null,
-  "release": null,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Johann Sebastian Bach"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "0bea49b7-9167-35da-9b28-364bc284545e",
+    "parente": {
+     "id": "4000d05c-fee4-450b-ab5f-cd7df0c7414a",
+     "titre": "Violin Partita No. 3 in E major, BWV 1006.1/1006"
+    },
+    "titre": "Violin Partita no. 3 in E major, BWV 1006.1/1006: I. Preludio"
+   },
+   {
+    "artistes": [
+     "Johann Sebastian Bach"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "e9bfc605-ad41-3a0c-9f04-22cb63a3d0a3",
+    "parente": {
+     "id": "4000d05c-fee4-450b-ab5f-cd7df0c7414a",
+     "titre": "Violin Partita No. 3 in E major, BWV 1006.1/1006"
+    },
+    "titre": "Violin Partita no. 3 in E major, BWV 1006.1/1006: II. Loure"
+   },
+   {
+    "artistes": [
+     "Johann Sebastian Bach"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "2e622006-40ad-399a-98c8-7121210741ed",
+    "parente": {
+     "id": "4000d05c-fee4-450b-ab5f-cd7df0c7414a",
+     "titre": "Violin Partita No. 3 in E major, BWV 1006.1/1006"
+    },
+    "titre": "Violin Partita no. 3 in E major, BWV 1006.1/1006: III. Gavotte en rondeau"
+   },
+   {
+    "artistes": [
+     "Johann Sebastian Bach"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "88cf15bd-c7cd-3d48-8179-99d16018e7aa",
+    "parente": {
+     "id": "4000d05c-fee4-450b-ab5f-cd7df0c7414a",
+     "titre": "Violin Partita No. 3 in E major, BWV 1006.1/1006"
+    },
+    "titre": "Violin Partita no. 3 in E major, BWV 1006.1/1006: IV. Menuet I"
+   },
+   {
+    "artistes": [
+     "Johann Sebastian Bach"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "02196afe-1d7d-3a76-b507-ed9c51358be6",
+    "parente": {
+     "id": "4000d05c-fee4-450b-ab5f-cd7df0c7414a",
+     "titre": "Violin Partita No. 3 in E major, BWV 1006.1/1006"
+    },
+    "titre": "Violin Partita no. 3 in E major, BWV 1006.1/1006: VI. Bourrée"
+   },
+   {
+    "artistes": [
+     "Johann Sebastian Bach"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "ead3070d-7b9e-3d63-ab0f-340f1d71755c",
+    "parente": {
+     "id": "4000d05c-fee4-450b-ab5f-cd7df0c7414a",
+     "titre": "Violin Partita No. 3 in E major, BWV 1006.1/1006"
+    },
+    "titre": "Violin Partita no. 3 in E major, BWV 1006.1/1006: VII. Gigue"
+   },
+   null,
+   {
+    "artistes": [
+     "Bartók Béla"
+    ],
+    "compositeur": "Bartók Béla",
+    "id": "b21af8d1-e7cb-4848-bc62-841a0f60aabf",
+    "parente": {
+     "id": "971885c0-eef6-45dd-ae5f-21f4e8d4401b",
+     "titre": "Sonata for Solo Violin, Sz.117, BB 124"
+    },
+    "titre": "Sonata for Solo Violin, Sz.117, BB 124: I. Tempo di ciaccona"
+   },
+   {
+    "artistes": [
+     "Bartók Béla"
+    ],
+    "compositeur": "Bartók Béla",
+    "id": "1f7b6bd9-12ce-4d94-9a93-7a2bc598bf80",
+    "parente": {
+     "id": "971885c0-eef6-45dd-ae5f-21f4e8d4401b",
+     "titre": "Sonata for Solo Violin, Sz.117, BB 124"
+    },
+    "titre": "Sonata for Solo Violin, Sz.117, BB 124: II. Fuga: Risoluto, non troppo vivo"
+   },
+   {
+    "artistes": [
+     "Bartók Béla"
+    ],
+    "compositeur": "Bartók Béla",
+    "id": "4a3f1ed9-e1dd-4939-8103-141950727de4",
+    "parente": {
+     "id": "971885c0-eef6-45dd-ae5f-21f4e8d4401b",
+     "titre": "Sonata for Solo Violin, Sz.117, BB 124"
+    },
+    "titre": "Sonata for Solo Violin, Sz.117, BB 124: III. Melodia: Adagio"
+   },
+   {
+    "artistes": [
+     "Bartók Béla"
+    ],
+    "compositeur": "Bartók Béla",
+    "id": "8673925d-6719-4f24-b025-b92c2c071f9c",
+    "parente": {
+     "id": "971885c0-eef6-45dd-ae5f-21f4e8d4401b",
+     "titre": "Sonata for Solo Violin, Sz.117, BB 124"
+    },
+    "titre": "Sonata for Solo Violin, Sz.117, BB 124: IV. Presto"
+   },
+   null,
+   {
+    "artistes": [
+     "Eugène Ysaÿe"
+    ],
+    "compositeur": "Eugène Ysaÿe",
+    "id": "4196b030-cef6-4158-9946-5f909eedd7c6",
+    "parente": {
+     "id": "e4574e74-55a2-4b30-8527-24a3572a1b7d",
+     "titre": "Sonata for Solo Violin in E minor, op. 27 no. 4"
+    },
+    "titre": "Sonata for Solo Violin in E minor, op. 27 no. 4: I. Allemanda"
+   },
+   {
+    "artistes": [
+     "Eugène Ysaÿe"
+    ],
+    "compositeur": "Eugène Ysaÿe",
+    "id": "249c0b9c-e9b6-4cd0-859a-9d899f00cc2d",
+    "parente": {
+     "id": "e4574e74-55a2-4b30-8527-24a3572a1b7d",
+     "titre": "Sonata for Solo Violin in E minor, op. 27 no. 4"
+    },
+    "titre": "Sonata for Solo Violin in E minor, op. 27 no. 4: II. Sarabande"
+   },
+   {
+    "artistes": [
+     "Eugène Ysaÿe"
+    ],
+    "compositeur": "Eugène Ysaÿe",
+    "id": "6a3ce534-7a8b-443b-9a1b-7f9217eece08",
+    "parente": {
+     "id": "e4574e74-55a2-4b30-8527-24a3572a1b7d",
+     "titre": "Sonata for Solo Violin in E minor, op. 27 no. 4"
+    },
+    "titre": "Sonata for Solo Violin in E minor, op. 27 no. 4: III. Finale"
+   }
+  ],
+  "release": "b17f3047-b8b5-4698-8de7-32f67bfc4197",
   "version": 14
  },
  "14464478": {
@@ -74186,15 +74534,15 @@
   "version": 14
  },
  "14748908": {
-  "annee_parution": null,
+  "annee_parution": 2003,
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-12-15",
-  "methode": "aucune",
+  "maj": "2026-12-28",
+  "methode": "edition",
   "nb_plages": 10,
   "oeuvres": null,
-  "release": null,
+  "release": "a33f493c-2b4e-4a6c-8ebe-63cefa835eff",
   "version": 14
  },
  "14758820": {
@@ -74550,15 +74898,322 @@
   "version": 14
  },
  "14892080": {
-  "annee_parution": null,
-  "annees_enregistrement": null,
-  "durees": null,
+  "annee_parution": 1992,
+  "annees_enregistrement": [
+   1986,
+   1986
+  ],
+  "durees": [
+   362000,
+   151000,
+   71000,
+   174000,
+   97000,
+   94000,
+   101000,
+   139000,
+   74000,
+   94000,
+   314000,
+   114000,
+   165000,
+   68000,
+   164000,
+   90000,
+   186000,
+   275000,
+   108000,
+   202000,
+   105000,
+   88000,
+   259000
+  ],
   "images": [],
-  "maj": "2026-12-01",
-  "methode": "aucune",
+  "maj": "2026-12-28",
+  "methode": "edition",
   "nb_plages": 23,
-  "oeuvres": null,
-  "release": null,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Blandine Verlet"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "af8b1294-dc53-4da6-9c10-bf52665152aa",
+    "parente": null,
+    "roles": {
+     "Blandine Verlet": "harpsichord"
+    },
+    "titre": "Prélude à l'imitation de Mr. Froberger"
+   },
+   {
+    "artistes": [
+     "Blandine Verlet"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "d92dc9fb-e98c-4e69-901e-bd995915b20d",
+    "parente": null,
+    "roles": {
+     "Blandine Verlet": "harpsichord"
+    },
+    "titre": "Allemande \"L'amiable\" in A minor"
+   },
+   {
+    "artistes": [
+     "Blandine Verlet"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "54502fe9-8b11-478a-9b0a-4ccca41171cb",
+    "parente": null,
+    "roles": {
+     "Blandine Verlet": "harpsichord"
+    },
+    "titre": "Courante \"La Mignonne\" in A minor"
+   },
+   {
+    "artistes": [
+     "Blandine Verlet"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "9b2d4f5c-2be0-4183-a06a-731f281c9b77",
+    "parente": null,
+    "roles": {
+     "Blandine Verlet": "harpsichord"
+    },
+    "titre": "Sarabande in A minor"
+   },
+   {
+    "artistes": [
+     "Blandine Verlet"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "08f97e74-bf90-4a56-8cc4-1bf16102031f",
+    "parente": {
+     "id": "ce90ae2d-7f55-468a-82ce-0e4292d57654",
+     "titre": "Suite in a-Moll"
+    },
+    "roles": {
+     "Blandine Verlet": "harpsichord"
+    },
+    "titre": "La Piémontoise"
+   },
+   {
+    "artistes": [
+     "Blandine Verlet"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "a972d78e-3770-4f4a-a891-f6c2e30ecdc7",
+    "parente": null,
+    "roles": {
+     "Blandine Verlet": "harpsichord"
+    },
+    "titre": "Menuet & double \"de Poitou\""
+   },
+   {
+    "artistes": [
+     "Blandine Verlet"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "49f8167d-4812-4809-aff9-a3bd90157e7d",
+    "parente": null,
+    "roles": {
+     "Blandine Verlet": "harpsichord"
+    },
+    "titre": "Prélude in C major"
+   },
+   {
+    "artistes": [
+     "Blandine Verlet"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "660c1831-fab4-42f1-903e-68ba219678b7",
+    "parente": null,
+    "roles": {
+     "Blandine Verlet": "harpsichord"
+    },
+    "titre": "Allemande in C major"
+   },
+   {
+    "artistes": [
+     "Blandine Verlet"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "b1904468-354d-4916-839a-d46a0bddbc0e",
+    "parente": null,
+    "roles": {
+     "Blandine Verlet": "harpsichord"
+    },
+    "titre": "Courante in C major"
+   },
+   {
+    "artistes": [
+     "Blandine Verlet"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "b562fc2e-54dd-4ec7-8143-e1023ae35073",
+    "parente": null,
+    "roles": {
+     "Blandine Verlet": "harpsichord"
+    },
+    "titre": "Sarabande in C major"
+   },
+   {
+    "artistes": [
+     "Blandine Verlet"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "5fc5ddc6-84dd-4ad5-8f14-27305b8dffc7",
+    "parente": null,
+    "roles": {
+     "Blandine Verlet": "harpsichord"
+    },
+    "titre": "Passacaille \"Versailles\""
+   },
+   {
+    "artistes": [
+     "Blandine Verlet"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "d88d1625-b9c6-4389-8897-7698ebd41741",
+    "parente": null,
+    "roles": {
+     "Blandine Verlet": "harpsichord"
+    },
+    "titre": "Prélude in F major"
+   },
+   {
+    "artistes": [
+     "Blandine Verlet"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "791dbfb0-da87-4327-8420-d942681c8e7c",
+    "parente": null,
+    "roles": {
+     "Blandine Verlet": "harpsichord"
+    },
+    "titre": "Allemande in F major"
+   },
+   {
+    "artistes": [
+     "Blandine Verlet"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "f1d9f6d7-4230-4dee-9eff-5d8d227c20bc",
+    "parente": null,
+    "roles": {
+     "Blandine Verlet": "harpsichord"
+    },
+    "titre": "Courante in F major"
+   },
+   {
+    "artistes": [
+     "Blandine Verlet"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "1a15f824-1e99-43b3-be71-ff707046697d",
+    "parente": null,
+    "roles": {
+     "Blandine Verlet": "harpsichord"
+    },
+    "titre": "Sarabande in F major"
+   },
+   {
+    "artistes": [
+     "Blandine Verlet"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "f0b4b2a6-3359-43b5-8900-98932fd049e9",
+    "parente": null,
+    "roles": {
+     "Blandine Verlet": "harpsichord"
+    },
+    "titre": "Gigue in F major"
+   },
+   {
+    "artistes": [
+     "Blandine Verlet"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "b32cf816-944a-4189-ae70-0125eb29e091",
+    "parente": null,
+    "roles": {
+     "Blandine Verlet": "harpsichord"
+    },
+    "titre": "Chaconne in F major"
+   },
+   {
+    "artistes": [
+     "Blandine Verlet"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "4eed9c46-c889-43fc-9817-b237c44248fe",
+    "parente": null,
+    "roles": {
+     "Blandine Verlet": "harpsichord"
+    },
+    "titre": "Tombeau de Monsier Blancrocher"
+   },
+   {
+    "artistes": [
+     "Blandine Verlet"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "9a577914-777e-455e-8863-85947988b08d",
+    "parente": null,
+    "roles": {
+     "Blandine Verlet": "harpsichord"
+    },
+    "titre": "Prélude in G minor"
+   },
+   {
+    "artistes": [
+     "Blandine Verlet"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "270b9787-69dc-4596-a092-97edd445b4f5",
+    "parente": null,
+    "roles": {
+     "Blandine Verlet": "harpsichord"
+    },
+    "titre": "Allemande in G minor"
+   },
+   {
+    "artistes": [
+     "Blandine Verlet"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "bdd499bb-4941-4b36-868a-16eabf0f8b13",
+    "parente": null,
+    "roles": {
+     "Blandine Verlet": "harpsichord"
+    },
+    "titre": "Courante in G minor"
+   },
+   {
+    "artistes": [
+     "Blandine Verlet"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "1072b9a0-7fc5-492d-9ceb-0cf8f4a7cc09",
+    "parente": null,
+    "roles": {
+     "Blandine Verlet": "harpsichord"
+    },
+    "titre": "Sarabande in G minor"
+   },
+   {
+    "artistes": [
+     "Blandine Verlet"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "341301b0-dd7d-43cb-a859-e2fe27e8137e",
+    "parente": null,
+    "roles": {
+     "Blandine Verlet": "harpsichord"
+    },
+    "titre": "Chaconne ou Passacaille in G minor"
+   }
+  ],
+  "release": "235f9ff9-461f-4fba-8f99-dab7825eefe0",
   "version": 14
  },
  "15087615": {
@@ -81130,15 +81785,25 @@
   "version": 14
  },
  "17553553": {
-  "annee_parution": null,
-  "annees_enregistrement": null,
+  "annee_parution": 2016,
+  "annees_enregistrement": [
+   2015,
+   2015
+  ],
   "durees": null,
-  "images": [],
-  "maj": "2026-12-05",
-  "methode": "aucune",
+  "images": [
+   {
+    "miniature": "https://coverartarchive.org/release/786d2187-d00b-4e85-9551-931f18f1fc80/15393769786-250.jpg",
+    "original": "https://coverartarchive.org/release/786d2187-d00b-4e85-9551-931f18f1fc80/15393769786.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/786d2187-d00b-4e85-9551-931f18f1fc80/15393769786-500.jpg"
+   }
+  ],
+  "maj": "2026-12-28",
+  "methode": "edition",
   "nb_plages": 9,
   "oeuvres": null,
-  "release": null,
+  "release": "786d2187-d00b-4e85-9551-931f18f1fc80",
   "version": 14
  },
  "17681509": {
@@ -82112,15 +82777,15 @@
   "version": 14
  },
  "18193504": {
-  "annee_parution": null,
+  "annee_parution": 2008,
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-12-15",
-  "methode": "aucune",
+  "maj": "2026-12-28",
+  "methode": "edition",
   "nb_plages": 19,
   "oeuvres": null,
-  "release": null,
+  "release": "d948f41f-4fab-486e-816a-052c76d851a0",
   "version": 14
  },
  "18193519": {
@@ -85369,15 +86034,40 @@
   "version": 14
  },
  "19128700": {
-  "annee_parution": null,
+  "annee_parution": 2016,
   "annees_enregistrement": null,
-  "durees": null,
+  "durees": [
+   166000,
+   104000,
+   105000,
+   142000,
+   507000,
+   303000,
+   95000,
+   89000,
+   214000,
+   81000,
+   82000,
+   260000,
+   81000,
+   84000,
+   104000,
+   68000,
+   67000,
+   230000,
+   197000,
+   176000,
+   363000,
+   77000,
+   117000,
+   1770000
+  ],
   "images": [],
-  "maj": "2026-12-01",
-  "methode": "aucune",
+  "maj": "2026-12-28",
+  "methode": "edition",
   "nb_plages": 24,
   "oeuvres": null,
-  "release": null,
+  "release": "0b5060d7-877a-49e0-ad2b-208aa8b50e67",
   "version": 14
  },
  "19533991": {
@@ -110352,15 +111042,55 @@
   "version": 14
  },
  "20949256": {
-  "annee_parution": null,
+  "annee_parution": 2005,
   "annees_enregistrement": null,
-  "durees": null,
+  "durees": [
+   186000,
+   337000,
+   191000,
+   206000,
+   152000,
+   144000,
+   179000,
+   155000,
+   336000,
+   215000,
+   505000
+  ],
   "images": [],
-  "maj": "2026-12-01",
-  "methode": "aucune",
+  "maj": "2026-12-28",
+  "methode": "edition",
   "nb_plages": 11,
-  "oeuvres": null,
-  "release": null,
+  "oeuvres": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   {
+    "artistes": [
+     "Louis Couperin"
+    ],
+    "compositeur": "Louis Couperin",
+    "id": "4eed9c46-c889-43fc-9817-b237c44248fe",
+    "parente": null,
+    "titre": "Tombeau de Monsier Blancrocher"
+   },
+   null,
+   {
+    "artistes": [
+     "Mauro Giuliani"
+    ],
+    "compositeur": "Mauro Giuliani",
+    "id": "dd720a88-0755-3cbc-bceb-30631a756d6c",
+    "parente": null,
+    "titre": "Variationen über ein Thema von G. F. Händel, op. 107 \"Der Harmonische Grobschmied\""
+   }
+  ],
+  "release": "6283263e-2381-41ad-a1c1-f26da93a4313",
   "version": 14
  },
  "2110092": {
@@ -123990,15 +124720,246 @@
   "version": 14
  },
  "26484665": {
-  "annee_parution": null,
-  "annees_enregistrement": null,
-  "durees": null,
+  "annee_parution": 2005,
+  "annees_enregistrement": [
+   2005,
+   2005
+  ],
+  "durees": [
+   712000,
+   269000,
+   548000,
+   233000,
+   126000,
+   292000,
+   257000,
+   262000,
+   174000,
+   133000,
+   284000,
+   205000,
+   85000,
+   208000,
+   1560000
+  ],
   "images": [],
-  "maj": "2026-12-11",
-  "methode": "aucune",
+  "maj": "2026-12-28",
+  "methode": "edition",
   "nb_plages": 15,
-  "oeuvres": null,
-  "release": null,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Anne Gastinel",
+     "Claire Désert"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "73c797c4-e008-3eb0-924b-65f972f6cd0e",
+    "parente": {
+     "id": "0c39260e-4996-4b08-9852-87119780bad6",
+     "titre": "Sonata in A minor for Arpeggione and Piano, D. 821"
+    },
+    "roles": {
+     "Anne Gastinel": "cello",
+     "Claire Désert": "piano"
+    },
+    "titre": "Sonata in A minor for Arpeggione and Piano, D. 821: I. Allegro moderato"
+   },
+   {
+    "artistes": [
+     "Anne Gastinel",
+     "Claire Désert"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "bf028cbe-9cfc-3155-9f18-c77f3a053ee2",
+    "parente": {
+     "id": "0c39260e-4996-4b08-9852-87119780bad6",
+     "titre": "Sonata in A minor for Arpeggione and Piano, D. 821"
+    },
+    "roles": {
+     "Anne Gastinel": "cello",
+     "Claire Désert": "piano"
+    },
+    "titre": "Sonata in A minor for Arpeggione and Piano, D. 821: II. Adagio"
+   },
+   {
+    "artistes": [
+     "Anne Gastinel",
+     "Claire Désert"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "f40ff3b0-ef8b-3fa9-bc50-d1a1ddfad1d1",
+    "parente": {
+     "id": "0c39260e-4996-4b08-9852-87119780bad6",
+     "titre": "Sonata in A minor for Arpeggione and Piano, D. 821"
+    },
+    "roles": {
+     "Anne Gastinel": "cello",
+     "Claire Désert": "piano"
+    },
+    "titre": "Sonata in A minor for Arpeggione and Piano, D. 821: III. Allegretto"
+   },
+   {
+    "artistes": [
+     "Anne Gastinel",
+     "Claire Désert"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "0c4ca078-25d7-42a5-8e7a-e3d2f359ef78",
+    "parente": null,
+    "roles": {
+     "Anne Gastinel": "cello",
+     "Claire Désert": "piano"
+    },
+    "titre": "Schwanengesang, D. 957: IV. Ständchen"
+   },
+   {
+    "artistes": [
+     "Anne Gastinel",
+     "Claire Désert"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "f448c4a7-c22b-4c2a-aec3-671356c34fd4",
+    "parente": null,
+    "roles": {
+     "Anne Gastinel": "cello",
+     "Claire Désert": "piano"
+    },
+    "titre": "An die Musik"
+   },
+   {
+    "artistes": [
+     "Anne Gastinel",
+     "Claire Désert"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "900ab7b4-f664-30c9-804c-66b43957eebc",
+    "parente": {
+     "id": "136238fe-21db-4550-b88a-df6f7424b14e",
+     "titre": "Sonata for Violin and Piano in D major, op. 137 no. 1, D. 384"
+    },
+    "roles": {
+     "Anne Gastinel": "cello",
+     "Claire Désert": "piano"
+    },
+    "titre": "Sonata for Violin and Piano in D major, op. 137 no. 1, D. 384: I. Allegro molto"
+   },
+   {
+    "artistes": [
+     "Anne Gastinel",
+     "Claire Désert"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "90d46164-c61c-34e8-84e2-81a78b045ea5",
+    "parente": {
+     "id": "136238fe-21db-4550-b88a-df6f7424b14e",
+     "titre": "Sonata for Violin and Piano in D major, op. 137 no. 1, D. 384"
+    },
+    "roles": {
+     "Anne Gastinel": "cello",
+     "Claire Désert": "piano"
+    },
+    "titre": "Sonata for Violin and Piano in D major, op. 137 no. 1, D. 384: II. Andante"
+   },
+   {
+    "artistes": [
+     "Anne Gastinel",
+     "Claire Désert"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "271498b1-7c80-38e3-83b3-cb034cd9cd44",
+    "parente": {
+     "id": "136238fe-21db-4550-b88a-df6f7424b14e",
+     "titre": "Sonata for Violin and Piano in D major, op. 137 no. 1, D. 384"
+    },
+    "roles": {
+     "Anne Gastinel": "cello",
+     "Claire Désert": "piano"
+    },
+    "titre": "Sonata for Violin and Piano in D major, op. 137 no. 1, D. 384: III. Allegro vivace"
+   },
+   {
+    "artistes": [
+     "Anne Gastinel",
+     "Claire Désert"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "eaae6f48-b53c-3099-aa37-8c38963c995e",
+    "parente": null,
+    "roles": {
+     "Anne Gastinel": "cello",
+     "Claire Désert": "piano"
+    },
+    "titre": "Am Tage aller Seelen (Litanei), D. 343"
+   },
+   {
+    "artistes": [
+     "Anne Gastinel",
+     "Claire Désert"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "ad7401e6-65dc-44b7-974f-05e27b868c71",
+    "parente": null,
+    "roles": {
+     "Anne Gastinel": "cello",
+     "Claire Désert": "piano"
+    },
+    "titre": "Die Forelle, D. 550"
+   },
+   {
+    "artistes": [
+     "Anne Gastinel",
+     "Claire Désert"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "92aab282-8da5-312f-86b4-b171857d5bcb",
+    "parente": {
+     "id": "03e6ddaa-ddda-4e51-82ce-2adce7cfcb7e",
+     "titre": "Schwanengesang, D. 957"
+    },
+    "roles": {
+     "Anne Gastinel": "cello",
+     "Claire Désert": "piano"
+    },
+    "titre": "Schwanengesang, D. 957: XIII. Der Doppelgänger"
+   },
+   null,
+   {
+    "artistes": [
+     "Anne Gastinel",
+     "Claire Désert"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "cdf92068-b39e-3a3b-90d4-47b1d28aaf55",
+    "parente": {
+     "id": "16a894eb-3164-4e69-b2e3-d0b1db71c2a8",
+     "titre": "Winterreise, op. 89, D. 911"
+    },
+    "roles": {
+     "Anne Gastinel": "cello",
+     "Claire Désert": "piano"
+    },
+    "titre": "Winterreise, op. 89, D. 911: XIX. Täuschung"
+   },
+   {
+    "artistes": [
+     "Anne Gastinel",
+     "Claire Désert"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "5b20fb20-09d8-3c55-8790-24fed8cb1399",
+    "parente": {
+     "id": "47fd820b-dfea-4b89-bf7e-d2965fe5d87b",
+     "titre": "Die schöne Müllerin, D. 795"
+    },
+    "roles": {
+     "Anne Gastinel": "cello",
+     "Claire Désert": "piano"
+    },
+    "titre": "Die schöne Müllerin, D. 795: Nr. 19. Der Müller und der Bach"
+   },
+   null
+  ],
+  "release": "8dbfb970-5ccc-43ac-a880-1460ef9a7ba7",
   "version": 14
  },
  "26513576": {
@@ -127794,12 +128755,165 @@
    2010,
    2010
   ],
-  "durees": null,
+  "disques_mb": {
+   "1": {
+    "image": null,
+    "plages_discogs": 11,
+    "plages_mb": 11,
+    "reference": "https://musicbrainz.org/release/b17a11c4-7803-4440-8a4b-818b158a263b#1",
+    "release": "b17a11c4-7803-4440-8a4b-818b158a263b",
+    "reliees": 11,
+    "titre": "Recital"
+   }
+  },
+  "durees": [
+   566000,
+   411000,
+   435000,
+   651000,
+   288000,
+   110000,
+   186000,
+   115000,
+   241000,
+   122000,
+   643000
+  ],
   "images": [],
-  "maj": "2026-12-27",
+  "maj": "2026-12-28",
+  "manuel": {
+   "1": "https://musicbrainz.org/release/b17a11c4-7803-4440-8a4b-818b158a263b#1"
+  },
   "methode": "edition",
   "nb_plages": 11,
-  "oeuvres": null,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Fryderyk Chopin"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "f94364c5-b4ca-3555-af9e-86dff67757af",
+    "parente": {
+     "id": "680c7826-6949-4861-9058-99dcec7b819d",
+     "titre": "Ballades"
+    },
+    "titre": "Ballade no. 1 in G minor, op. 23"
+   },
+   {
+    "artistes": [
+     "Fryderyk Chopin"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "30775d65-4977-3836-ad29-c5f2acab2c39",
+    "parente": {
+     "id": "680c7826-6949-4861-9058-99dcec7b819d",
+     "titre": "Ballades"
+    },
+    "titre": "Ballade no. 2 in F major, op. 38"
+   },
+   {
+    "artistes": [
+     "Fryderyk Chopin"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "8133796b-6eb1-3e5b-a797-5906630b57a1",
+    "parente": {
+     "id": "680c7826-6949-4861-9058-99dcec7b819d",
+     "titre": "Ballades"
+    },
+    "titre": "Ballade no. 3 in A‐flat major, op. 47"
+   },
+   {
+    "artistes": [
+     "Fryderyk Chopin"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "43ad4521-d89a-3eb0-b474-ece7a28dd242",
+    "parente": {
+     "id": "680c7826-6949-4861-9058-99dcec7b819d",
+     "titre": "Ballades"
+    },
+    "titre": "Ballade no. 4 in F minor, op. 52"
+   },
+   {
+    "artistes": [
+     "Fryderyk Chopin"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "f3cd8266-6640-36f9-a8e3-ba3176017620",
+    "parente": {
+     "id": "99abedc4-c812-42f3-a985-a8d82dc1cce1",
+     "titre": "Mazurkas, op. 17"
+    },
+    "titre": "Mazurka no. 13 in A minor, op. 17 no. 4"
+   },
+   {
+    "artistes": [
+     "Fryderyk Chopin"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "a84e92ea-be35-380e-a444-4dd0443dda2b",
+    "parente": {
+     "id": "c0afa6d3-2aaa-4bd7-8dfb-3ddbbec5db86",
+     "titre": "Mazurkas, op. 68"
+    },
+    "titre": "Mazurka no. 46 in C major, op. 68 no. 1"
+   },
+   {
+    "artistes": [
+     "Fryderyk Chopin"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "a83fd481-9935-3645-9786-8a8b19363743",
+    "parente": {
+     "id": "b4e553d9-00f1-4779-a451-ce237ffefa7e",
+     "titre": "Mazurkas, op. 67"
+    },
+    "titre": "Mazurka no. 45 in A minor, op. 67 no. 4"
+   },
+   {
+    "artistes": [
+     "Fryderyk Chopin"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "3ea59e6f-4d98-3ef2-93ed-b698fc38ada5",
+    "parente": {
+     "id": "c16cdb94-4cc2-443c-b3ab-d7d42037e6ea",
+     "titre": "Waltzes, op. 64"
+    },
+    "titre": "Waltz no. 6 in D‐flat major, op. 64 no. 1 “Minute Waltz”"
+   },
+   {
+    "artistes": [
+     "Fryderyk Chopin"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "cf315953-a2bf-32ec-be4b-0d4bfaf05e97",
+    "parente": {
+     "id": "f3013a02-5ebc-45c8-8821-82427f439a90",
+     "titre": "Waltzes, op. 69"
+    },
+    "titre": "Waltz no. 9 in A‐flat major, op. 69 no. 1"
+   },
+   {
+    "artistes": [
+     "Fryderyk Chopin"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "691dde67-7507-4dea-95b3-40069a598c8a",
+    "parente": null,
+    "titre": "Largo in E‐flat major, B. 109, KK IVb no. 5"
+   },
+   {
+    "artistes": [
+     "Fryderyk Chopin"
+    ],
+    "compositeur": "Fryderyk Chopin",
+    "id": "a9047c0f-7dde-38a4-91b4-bb3f24b438f1",
+    "parente": null,
+    "titre": "Polonaise in F‐sharp minor, op. 44"
+   }
+  ],
   "release": "b17a11c4-7803-4440-8a4b-818b158a263b",
   "version": 14
  },
@@ -130108,15 +131222,91 @@
   "version": 14
  },
  "31546186": {
-  "annee_parution": null,
+  "annee_parution": 2009,
   "annees_enregistrement": null,
-  "durees": null,
-  "images": [],
-  "maj": "2026-12-20",
-  "methode": "aucune",
+  "durees": [
+   13200,
+   307893,
+   132066,
+   279600,
+   218573,
+   228066,
+   263800,
+   268560,
+   306573,
+   131733,
+   340493,
+   114773,
+   183133,
+   134226
+  ],
+  "images": [
+   {
+    "miniature": "https://coverartarchive.org/release/d3199bd2-db39-42f7-98b3-9078a037eac1/6547358282-250.jpg",
+    "original": "https://coverartarchive.org/release/d3199bd2-db39-42f7-98b3-9078a037eac1/6547358282.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/d3199bd2-db39-42f7-98b3-9078a037eac1/6547358282-1200.jpg"
+   }
+  ],
+  "maj": "2026-12-28",
+  "methode": "edition",
   "nb_plages": 14,
-  "oeuvres": null,
-  "release": null,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Pierre Akendengué",
+     "Hughes de Courson"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "06c2dd8c-5237-42e8-8a2c-b8b2fd5cac48",
+    "parente": null,
+    "titre": "Kantate, BWV 147 “Herz und Mund und Tat und Leben”: Teil II, X. Choral “Jesus bleibet meine Freude”"
+   },
+   null,
+   null,
+   null,
+   {
+    "artistes": [
+     "Pierre Akendengué",
+     "Hughes de Courson"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "0bbb5b66-7827-4ad8-b2ce-19ad7d5c3343",
+    "parente": {
+     "id": "a272e90c-7b00-46d6-a3ad-31cc5f9ec732",
+     "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010"
+    },
+    "titre": "Suite no. 4 Es-Dur, BWV 1010: VI. Gigue"
+   },
+   null,
+   null,
+   null,
+   {
+    "artistes": [
+     "Pierre Akendengué",
+     "Hughes de Courson"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "1b84f0b0-f093-4fd9-8ced-dc35586ce9bd",
+    "parente": null,
+    "titre": "h-Moll-Messe, BWV 232: IV. Osanna, Benedictus, Agnus Dei, Dona nobis pacem: IV. Agnus Dei"
+   },
+   null,
+   {
+    "artistes": [
+     "Pierre Akendengué",
+     "Hughes de Courson"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "39371327-f0d4-430f-b8ba-e391447a9c6b",
+    "parente": null,
+    "titre": "Sinfonia Nr. 3 D-Dur, BWV 789"
+   },
+   null,
+   null,
+   null
+  ],
+  "release": "d3199bd2-db39-42f7-98b3-9078a037eac1",
   "version": 14
  },
  "31603318": {
@@ -137088,15 +138278,65 @@
   "version": 14
  },
  "33707808": {
-  "annee_parution": null,
+  "annee_parution": 2022,
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-12-01",
-  "methode": "aucune",
+  "maj": "2026-12-28",
+  "methode": "edition",
   "nb_plages": 25,
-  "oeuvres": null,
-  "release": null,
+  "oeuvres": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   {
+    "artistes": [
+     "Jacques Arcadelt"
+    ],
+    "compositeur": "Jacques Arcadelt",
+    "id": "3afd9ea4-c2d8-47ad-87ff-317b628c5b79",
+    "parente": null,
+    "titre": "Ahime, dov’è’l bel viso"
+   },
+   {
+    "artistes": [
+     "Jacques Arcadelt"
+    ],
+    "compositeur": "Jacques Arcadelt",
+    "id": "7c4a24b0-e859-435d-8d9b-c96edba053f7",
+    "parente": null,
+    "titre": "Occhi miei lassi"
+   },
+   {
+    "artistes": [
+     "Jacques Arcadelt"
+    ],
+    "compositeur": "Jacques Arcadelt",
+    "id": "1e3175a9-76a5-33bd-9cdf-c189dccbcbb1",
+    "parente": null,
+    "titre": "Il bianco e dolce cigno"
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "release": "a5f1283f-56cb-4509-bc15-d043e4eb7d13",
   "version": 14
  },
  "33763557": {
@@ -138119,15 +139359,313 @@
   "version": 14
  },
  "34724037": {
-  "annee_parution": null,
-  "annees_enregistrement": null,
-  "durees": null,
+  "annee_parution": 2021,
+  "annees_enregistrement": [
+   2020,
+   2020
+  ],
+  "durees": [
+   301000,
+   149000,
+   292000,
+   145000,
+   200000,
+   204000,
+   175000,
+   196000,
+   134000,
+   361000,
+   163000,
+   227000,
+   308000,
+   174000,
+   257000,
+   210000,
+   166000,
+   380000
+  ],
   "images": [],
-  "maj": "2026-12-01",
-  "methode": "aucune",
+  "maj": "2026-12-28",
+  "methode": "edition",
   "nb_plages": 18,
-  "oeuvres": null,
-  "release": null,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Sonya Yoncheva",
+     "Cappella Mediterranea",
+     "Leonardo García Alarcón"
+    ],
+    "compositeur": "Alessandro Stradella",
+    "id": "84070496-9a9e-4485-8e21-8fa467b5880e",
+    "parente": null,
+    "roles": {
+     "Leonardo García Alarcón": "conductor",
+     "Sonya Yoncheva": "soprano vocals"
+    },
+    "titre": "Queste lagrime e sospiri"
+   },
+   {
+    "artistes": [
+     "Cappella Mediterranea",
+     "Leonardo García Alarcón"
+    ],
+    "compositeur": "Claudio Monteverdi",
+    "id": "72926898-18e2-4b37-acb2-6b27d2325cf7",
+    "parente": {
+     "id": "aeb09725-38a8-4454-bec3-737d84e8ce6e",
+     "titre": "Scherzi Musicali (1607) SV 230-245"
+    },
+    "roles": {
+     "Leonardo García Alarcón": "conductor"
+    },
+    "titre": "O rosetta, che rosetta, SV 237"
+   },
+   {
+    "artistes": [
+     "Sonya Yoncheva",
+     "Cappella Mediterranea",
+     "Leonardo García Alarcón"
+    ],
+    "compositeur": "Francesco Cavalli",
+    "id": "29324025-88f8-401b-914d-bab8627b1edb",
+    "parente": null,
+    "roles": {
+     "Leonardo García Alarcón": "conductor",
+     "Sonya Yoncheva": "soprano vocals"
+    },
+    "titre": "E te pur vero ... Luci mie, voi che miraste"
+   },
+   {
+    "artistes": [
+     "Sonya Yoncheva",
+     "Cappella Mediterranea",
+     "Leonardo García Alarcón"
+    ],
+    "compositeur": "Orlando Gibbons",
+    "id": "e416e10f-bcbb-3254-8230-15c7ebb1960e",
+    "parente": null,
+    "roles": {
+     "Leonardo García Alarcón": "conductor",
+     "Sonya Yoncheva": "soprano vocals"
+    },
+    "titre": "The Silver Swan"
+   },
+   {
+    "artistes": [
+     "Cappella Mediterranea",
+     "Leonardo García Alarcón"
+    ],
+    "compositeur": "Claudio Monteverdi",
+    "id": "f8f0d11b-5c9c-4d14-9112-b4716013dabf",
+    "parente": null,
+    "roles": {
+     "Leonardo García Alarcón": "conductor"
+    },
+    "titre": "Voglio di vita uscir, SV 337"
+   },
+   {
+    "artistes": [
+     "Sonya Yoncheva",
+     "Cappella Mediterranea",
+     "Leonardo García Alarcón"
+    ],
+    "compositeur": "Claudio Monteverdi",
+    "id": "f8f0d11b-5c9c-4d14-9112-b4716013dabf",
+    "parente": null,
+    "roles": {
+     "Leonardo García Alarcón": "conductor",
+     "Sonya Yoncheva": "soprano vocals"
+    },
+    "titre": "Voglio di vita uscir, SV 337"
+   },
+   {
+    "artistes": [
+     "Sonya Yoncheva",
+     "Cappella Mediterranea",
+     "Leonardo García Alarcón"
+    ],
+    "compositeur": "José Marin",
+    "id": "c1c58ae2-f396-485a-a4ee-73301468a57d",
+    "parente": null,
+    "roles": {
+     "Leonardo García Alarcón": "conductor",
+     "Sonya Yoncheva": "soprano vocals"
+    },
+    "titre": "Ojos, pues me desdeñáis"
+   },
+   {
+    "artistes": [
+     "Sonya Yoncheva",
+     "Cappella Mediterranea",
+     "Leonardo García Alarcón"
+    ],
+    "compositeur": "Leonardo García Alarcón",
+    "id": "ada9c4f5-18ef-4424-9582-d4eb32e91047",
+    "parente": null,
+    "roles": {
+     "Leonardo García Alarcón": "conductor",
+     "Sonya Yoncheva": "soprano vocals"
+    },
+    "titre": "Y a tus plantas Nisea (From \"El Prometeo: Air de Minerva\")"
+   },
+   {
+    "artistes": [
+     "Cappella Mediterranea",
+     "Leonardo García Alarcón"
+    ],
+    "compositeur": "Simón Díaz",
+    "id": "1d5c3ffb-b23f-4cba-aff0-1dd4891e335d",
+    "parente": null,
+    "roles": {
+     "Leonardo García Alarcón": "conductor"
+    },
+    "titre": "Pasaje del olvido"
+   },
+   {
+    "artistes": [
+     "Sonya Yoncheva",
+     "Cappella Mediterranea",
+     "Leonardo García Alarcón"
+    ],
+    "compositeur": "[traditional]",
+    "id": "05e6b9be-e2ce-43f3-88a7-ccf55670b259",
+    "parente": null,
+    "roles": {
+     "Leonardo García Alarcón": "conductor",
+     "Sonya Yoncheva": "soprano vocals"
+    },
+    "titre": "Zableyalo mi agance"
+   },
+   {
+    "artistes": [
+     "Cappella Mediterranea",
+     "Leonardo García Alarcón"
+    ],
+    "compositeur": "Francesco Cavalli",
+    "id": "53231a6d-2e41-4aeb-8c19-81b22f428dbb",
+    "parente": {
+     "id": "1913156e-8f6e-421a-a394-370b982983a1",
+     "titre": "L'Egisto"
+    },
+    "roles": {
+     "Leonardo García Alarcón": "conductor"
+    },
+    "titre": "L'Egisto: Sinfonia della notte"
+   },
+   {
+    "artistes": [
+     "Sonya Yoncheva",
+     "Cappella Mediterranea",
+     "Leonardo García Alarcón"
+    ],
+    "compositeur": "Michel Godard, Claudio Monteverdi",
+    "id": "9422e0d5-4724-4bf1-8581-750302f13225",
+    "parente": {
+     "id": "ac9e9f2c-2e67-478c-9a7d-662223b6ba98",
+     "titre": "L' Incoronazione di Poppea: Atto II"
+    },
+    "roles": {
+     "Leonardo García Alarcón": "conductor",
+     "Sonya Yoncheva": "soprano vocals"
+    },
+    "titre": "L’incoronazione di Poppea, Atto II, Scena 11: «Adagiati, Poppea» (Arnalta)"
+   },
+   {
+    "artistes": [
+     "Sonya Yoncheva",
+     "Cappella Mediterranea",
+     "Leonardo García Alarcón"
+    ],
+    "compositeur": "Barbara Strozzi",
+    "id": "052c8e64-879d-3f1d-a3c1-872c9f1cce73",
+    "parente": {
+     "id": "5cc455ea-57a5-4d5a-888b-c31ef0055605",
+     "titre": "Cantate, ariette, e duetti, op. 2"
+    },
+    "roles": {
+     "Leonardo García Alarcón": "conductor",
+     "Sonya Yoncheva": "soprano vocals"
+    },
+    "titre": "L'Eraclito amoroso, op. 2 no. 14 \"Udite, amanti\""
+   },
+   {
+    "artistes": [
+     "Cappella Mediterranea",
+     "Leonardo García Alarcón"
+    ],
+    "compositeur": "Diego Fernandez de Huete",
+    "id": "208c1855-76c1-44ea-af57-0a0f67be9846",
+    "parente": null,
+    "roles": {
+     "Leonardo García Alarcón": "conductor"
+    },
+    "titre": "Tarantela española"
+   },
+   {
+    "artistes": [
+     "Sonya Yoncheva",
+     "Cappella Mediterranea",
+     "Leonardo García Alarcón"
+    ],
+    "compositeur": "Alfonso Ferrabosco",
+    "id": "20217de3-e8e1-4261-bda7-374195ff798f",
+    "parente": null,
+    "roles": {
+     "Leonardo García Alarcón": "conductor",
+     "Sonya Yoncheva": "soprano vocals"
+    },
+    "titre": "Hear me, O God"
+   },
+   {
+    "artistes": [
+     "Sonya Yoncheva",
+     "Cappella Mediterranea",
+     "Leonardo García Alarcón"
+    ],
+    "compositeur": "John Dowland",
+    "id": "5e732051-186f-31a0-889e-6809489cc419",
+    "parente": {
+     "id": "02736c4d-c1d3-40c5-b8ea-1e7a62cca2ed",
+     "titre": "The First Booke of Songs or Ayres"
+    },
+    "roles": {
+     "Leonardo García Alarcón": "conductor",
+     "Sonya Yoncheva": "soprano vocals"
+    },
+    "titre": "The First Booke of Songs or Ayres, No. 17: \"Come Again: Sweet Love Doth Now Invite\""
+   },
+   {
+    "artistes": [
+     "Sonya Yoncheva",
+     "Cappella Mediterranea",
+     "Leonardo García Alarcón"
+    ],
+    "compositeur": "Tomás de Torrejón y Velasco",
+    "id": "3807d355-8b10-4622-aa28-7bc549587c81",
+    "parente": null,
+    "roles": {
+     "Leonardo García Alarcón": "conductor",
+     "Sonya Yoncheva": "soprano vocals"
+    },
+    "titre": "No hay que decirle el primor"
+   },
+   {
+    "artistes": [
+     "Sonya Yoncheva",
+     "Cappella Mediterranea",
+     "Leonardo García Alarcón"
+    ],
+    "compositeur": "Benny Andersson, Björn Ulvaeus",
+    "id": "686147b8-892f-3995-9f70-35e84515af01",
+    "parente": null,
+    "roles": {
+     "Leonardo García Alarcón": "conductor",
+     "Sonya Yoncheva": "soprano vocals"
+    },
+    "titre": "Like an Angel Passing Through My Room"
+   }
+  ],
+  "release": "95f6f0cd-b051-41b2-973c-be3325dcfafc",
   "version": 14
  },
  "34884392": {
@@ -141409,15 +142947,208 @@
   "version": 14
  },
  "37566582": {
-  "annee_parution": null,
+  "annee_parution": 2009,
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-11-28",
-  "methode": "aucune",
+  "maj": "2026-12-28",
+  "methode": "edition",
   "nb_plages": 16,
-  "oeuvres": null,
-  "release": null,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Johann Sebastian Bach"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "72b43704-425a-41da-9223-74cbc94aa8d8",
+    "parente": {
+     "id": "6bdb38e2-7cfb-4d79-9046-0ee170cf47ad",
+     "titre": "Sonata for Flute & Keyboard in B minor, BWV 1030"
+    },
+    "titre": "Sonata for Flute & Keyboard in B minor, BWV 1030: I. Andante"
+   },
+   {
+    "artistes": [
+     "Johann Sebastian Bach"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "5fcc8e1b-48ee-4038-8716-be4813f005c6",
+    "parente": {
+     "id": "6bdb38e2-7cfb-4d79-9046-0ee170cf47ad",
+     "titre": "Sonata for Flute & Keyboard in B minor, BWV 1030"
+    },
+    "titre": "Sonata for Flute & Keyboard in B minor, BWV 1030: II. Largo e dolce"
+   },
+   {
+    "artistes": [
+     "Johann Sebastian Bach"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "0dbd26f5-95de-40c7-a157-19e9f5e8f0b2",
+    "parente": {
+     "id": "6bdb38e2-7cfb-4d79-9046-0ee170cf47ad",
+     "titre": "Sonata for Flute & Keyboard in B minor, BWV 1030"
+    },
+    "titre": "Sonata for Flute & Keyboard in B minor, BWV 1030: III. Presto - Allegro"
+   },
+   {
+    "artistes": [
+     "Johann Sebastian Bach"
+    ],
+    "compositeur": "Carl Philipp Emanuel Bach",
+    "id": "e1cad099-bed2-3f68-992f-c390b18790ce",
+    "parente": {
+     "id": "03770728-8b70-4648-a290-c11276a7203c",
+     "titre": "Sonata in G minor, H. 542.5"
+    },
+    "titre": "Sonata in G minor, H. 542.5: I. Allegro"
+   },
+   {
+    "artistes": [
+     "Johann Sebastian Bach"
+    ],
+    "compositeur": "Carl Philipp Emanuel Bach",
+    "id": "8ffa947d-7825-3511-a8a3-eac5249a70e9",
+    "parente": {
+     "id": "03770728-8b70-4648-a290-c11276a7203c",
+     "titre": "Sonata in G minor, H. 542.5"
+    },
+    "titre": "Sonata in G minor, H. 542.5: II. Adagio"
+   },
+   {
+    "artistes": [
+     "Johann Sebastian Bach"
+    ],
+    "compositeur": "Carl Philipp Emanuel Bach",
+    "id": "5da0e34e-5037-33ff-ad86-982aa1e34c98",
+    "parente": {
+     "id": "03770728-8b70-4648-a290-c11276a7203c",
+     "titre": "Sonata in G minor, H. 542.5"
+    },
+    "titre": "Sonata in G minor, H. 542.5: III. Allegro"
+   },
+   {
+    "artistes": [
+     "Johann Sebastian Bach"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "9349b892-35db-49b8-ac37-8348bc114ae9",
+    "parente": {
+     "id": "3ac58155-23ee-4737-81dc-ffc7336663d6",
+     "titre": "Flute Sonata in E-flat major, BWV 1031"
+    },
+    "titre": "Flute Sonata in E-flat major, BWV 1031: I. Allegro moderato"
+   },
+   {
+    "artistes": [
+     "Johann Sebastian Bach"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "2b5a0249-b6a9-3e0b-843e-452e18a0095b",
+    "parente": {
+     "id": "3ac58155-23ee-4737-81dc-ffc7336663d6",
+     "titre": "Flute Sonata in E-flat major, BWV 1031"
+    },
+    "titre": "Flute Sonata in E-flat major, BWV 1031: II. Siciliano"
+   },
+   {
+    "artistes": [
+     "Johann Sebastian Bach"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "eefd7764-d50d-4878-92ec-f1caf90d873e",
+    "parente": {
+     "id": "3ac58155-23ee-4737-81dc-ffc7336663d6",
+     "titre": "Flute Sonata in E-flat major, BWV 1031"
+    },
+    "titre": "Flute Sonata in E-flat major, BWV 1031: III. Allegro"
+   },
+   {
+    "artistes": [
+     "Johann Sebastian Bach"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "1158ae1f-4cb5-315f-a26a-cc49280372be",
+    "parente": {
+     "id": "f5b963a9-2382-4313-98cc-55be79ff787b",
+     "titre": "Partita für Flöte in a-Moll, BWV 1013"
+    },
+    "titre": "Partita für Flöte in a-Moll, BWV 1013: I. Allemande"
+   },
+   {
+    "artistes": [
+     "Johann Sebastian Bach"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "7392fcf6-65b4-379a-a0fd-d0ec8f5ee72d",
+    "parente": {
+     "id": "f5b963a9-2382-4313-98cc-55be79ff787b",
+     "titre": "Partita für Flöte in a-Moll, BWV 1013"
+    },
+    "titre": "Partita für Flöte in a-Moll, BWV 1013: II. Corrente"
+   },
+   {
+    "artistes": [
+     "Johann Sebastian Bach"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "9e2df6c8-b70e-318d-ba5f-2c345cf2506f",
+    "parente": {
+     "id": "f5b963a9-2382-4313-98cc-55be79ff787b",
+     "titre": "Partita für Flöte in a-Moll, BWV 1013"
+    },
+    "titre": "Partita für Flöte in a-Moll, BWV 1013: III. Sarabande"
+   },
+   {
+    "artistes": [
+     "Johann Sebastian Bach"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "69bec9a9-d970-3058-8508-b32df2273c42",
+    "parente": {
+     "id": "f5b963a9-2382-4313-98cc-55be79ff787b",
+     "titre": "Partita für Flöte in a-Moll, BWV 1013"
+    },
+    "titre": "Partita für Flöte in a-Moll, BWV 1013: IV. Bourrée anglaise"
+   },
+   {
+    "artistes": [
+     "Johann Sebastian Bach"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "14eaeb93-e121-4665-a9fd-4628733c16d8",
+    "parente": {
+     "id": "a9b9053b-cb1d-4973-9a23-df2f0dac6fb7",
+     "titre": "Sonata for Flute and Harpsichord in A major, BWV 1032"
+    },
+    "titre": "Sonata for Flute and Harpsichord in A major, BWV 1032: I. Vivace"
+   },
+   {
+    "artistes": [
+     "Johann Sebastian Bach"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "7f598699-70e7-4948-a83d-3bb7c203e6d9",
+    "parente": {
+     "id": "a9b9053b-cb1d-4973-9a23-df2f0dac6fb7",
+     "titre": "Sonata for Flute and Harpsichord in A major, BWV 1032"
+    },
+    "titre": "Sonata for Flute and Harpsichord in A major, BWV 1032: II. Largo e dolce"
+   },
+   {
+    "artistes": [
+     "Johann Sebastian Bach"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "9d5bc269-1d41-447c-9919-55974195b21a",
+    "parente": {
+     "id": "a9b9053b-cb1d-4973-9a23-df2f0dac6fb7",
+     "titre": "Sonata for Flute and Harpsichord in A major, BWV 1032"
+    },
+    "titre": "Sonata for Flute and Harpsichord in A major, BWV 1032: III. Allegro"
+   }
+  ],
+  "release": "bddf5041-d780-415a-aa97-1ac97b3aa4e9",
   "version": 14
  },
  "37583475": {
@@ -143715,15 +145446,25 @@
   "version": 14
  },
  "39013667": {
-  "annee_parution": null,
+  "annee_parution": 2006,
   "annees_enregistrement": null,
-  "durees": null,
+  "durees": [
+   497000,
+   567000,
+   122000,
+   121000,
+   345000,
+   399000,
+   600000,
+   369000,
+   207000
+  ],
   "images": [],
-  "maj": "2026-12-15",
-  "methode": "aucune",
+  "maj": "2026-12-28",
+  "methode": "edition",
   "nb_plages": 9,
   "oeuvres": null,
-  "release": null,
+  "release": "8ef2bd66-9f2a-43d3-a276-0ba8de86b052",
   "version": 14
  },
  "39023516": {
@@ -167136,7 +168877,7 @@
     "url": "https://coverartarchive.org/release/ba752905-2cfb-492d-950a-0c2686df2eb6/42296239106-1200.jpg"
    }
   ],
-  "maj": "2026-11-28",
+  "maj": "2026-12-28",
   "methode": "edition",
   "nb_plages": 21,
   "oeuvres": [
@@ -168259,15 +170000,382 @@
   "version": 14
  },
  "4780223": {
-  "annee_parution": null,
+  "annee_parution": 2004,
   "annees_enregistrement": null,
-  "durees": null,
+  "durees": [
+   380000,
+   299000,
+   178000,
+   81000,
+   248000,
+   63000,
+   83000,
+   407000,
+   331000,
+   109000,
+   280000,
+   90000,
+   283000,
+   247000,
+   568000,
+   74000,
+   408000,
+   51000,
+   61000
+  ],
   "images": [],
-  "maj": "2026-12-01",
-  "methode": "aucune",
+  "maj": "2026-12-28",
+  "methode": "edition",
   "nb_plages": 19,
-  "oeuvres": null,
-  "release": null,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Das Leipziger Concerto Vocale",
+     "Christophe Coin",
+     "Ensemble baroque de Limoges"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "b1395af0-258e-3e1e-a377-583c4e97c60a",
+    "parente": {
+     "id": "454e9807-c9a1-4680-9635-d579f17c7d14",
+     "titre": "Kantate, BWV 180 \"Schmücke dich, o liebe Seele\""
+    },
+    "roles": {
+     "Christophe Coin": "conductor",
+     "Das Leipziger Concerto Vocale": "choir vocals"
+    },
+    "titre": "Kantate, BWV 180 \"Schmücke dich, o liebe Seele\": I. Choral \"Schmücke dich, o liebe Seele\""
+   },
+   {
+    "artistes": [
+     "Christoph Prégardien",
+     "Christophe Coin",
+     "Ensemble baroque de Limoges"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "df6a366c-3044-35f2-ac6d-daa66dfd32af",
+    "parente": {
+     "id": "454e9807-c9a1-4680-9635-d579f17c7d14",
+     "titre": "Kantate, BWV 180 \"Schmücke dich, o liebe Seele\""
+    },
+    "roles": {
+     "Christoph Prégardien": "tenor vocals",
+     "Christophe Coin": "conductor"
+    },
+    "titre": "Kantate, BWV 180 \"Schmücke dich, o liebe Seele\": II. Aria (Tenor) \"Ermuntre dich: dein Heiland klopft\""
+   },
+   {
+    "artistes": [
+     "Barbara Schlick",
+     "Christophe Coin",
+     "Ensemble baroque de Limoges"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "0887c5e6-4406-3c71-a8df-73a24d515170",
+    "parente": {
+     "id": "454e9807-c9a1-4680-9635-d579f17c7d14",
+     "titre": "Kantate, BWV 180 \"Schmücke dich, o liebe Seele\""
+    },
+    "roles": {
+     "Barbara Schlick": "soprano vocals",
+     "Christophe Coin": "conductor"
+    },
+    "titre": "Kantate, BWV 180 \"Schmücke dich, o liebe Seele\": III. Recitativo e Choral (Sopran) \"Wie teuer sind des heilgen Mahles Gaben\""
+   },
+   {
+    "artistes": [
+     "Andreas Scholl",
+     "Christophe Coin",
+     "Ensemble baroque de Limoges"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "4acfb9b1-7aed-3398-95a9-7df604b4b18e",
+    "parente": {
+     "id": "454e9807-c9a1-4680-9635-d579f17c7d14",
+     "titre": "Kantate, BWV 180 \"Schmücke dich, o liebe Seele\""
+    },
+    "roles": {
+     "Andreas Scholl": "alto vocals",
+     "Christophe Coin": "conductor"
+    },
+    "titre": "Kantate, BWV 180 \"Schmücke dich, o liebe Seele\": IV. Recitativo (Alt) \"Mein Herz fühlt in sich Furcht und Freude\""
+   },
+   {
+    "artistes": [
+     "Barbara Schlick",
+     "Christophe Coin",
+     "Ensemble baroque de Limoges"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "a19424e1-46ec-3db2-8bdd-2cae35b31c88",
+    "parente": {
+     "id": "454e9807-c9a1-4680-9635-d579f17c7d14",
+     "titre": "Kantate, BWV 180 \"Schmücke dich, o liebe Seele\""
+    },
+    "roles": {
+     "Barbara Schlick": "soprano vocals",
+     "Christophe Coin": "conductor"
+    },
+    "titre": "Kantate, BWV 180 \"Schmücke dich, o liebe Seele\": V. Aria (Sopran) \"Lebens Sonne, Licht der Sinnen\""
+   },
+   {
+    "artistes": [
+     "Gotthold Schwarz",
+     "Christophe Coin",
+     "Ensemble baroque de Limoges"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "22b16d36-8da0-3ecc-b7e7-3d20528e782b",
+    "parente": {
+     "id": "454e9807-c9a1-4680-9635-d579f17c7d14",
+     "titre": "Kantate, BWV 180 \"Schmücke dich, o liebe Seele\""
+    },
+    "roles": {
+     "Christophe Coin": "conductor",
+     "Gotthold Schwarz": "bass vocals"
+    },
+    "titre": "Kantate, BWV 180 \"Schmücke dich, o liebe Seele\": VI. Recitativo (Bass) \"Herr, laß an mir dein treues Lieben\""
+   },
+   {
+    "artistes": [
+     "Das Leipziger Concerto Vocale",
+     "Christophe Coin",
+     "Ensemble baroque de Limoges"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "77f04f44-6c14-3c36-89fa-00eeb5ea7fc9",
+    "parente": {
+     "id": "454e9807-c9a1-4680-9635-d579f17c7d14",
+     "titre": "Kantate, BWV 180 \"Schmücke dich, o liebe Seele\""
+    },
+    "roles": {
+     "Christophe Coin": "conductor",
+     "Das Leipziger Concerto Vocale": "choir vocals"
+    },
+    "titre": "Kantate, BWV 180 \"Schmücke dich, o liebe Seele\": VII. Choral \"Jesu, wahres Brot des Lebens\""
+   },
+   {
+    "artistes": [
+     "Christophe Coin",
+     "Ensemble baroque de Limoges"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "93c1bd56-d11d-32f6-aa1c-da4c0ac5314d",
+    "parente": {
+     "id": "e43d7270-7672-4901-a86f-4345a2d21c12",
+     "titre": "Kantate, BWV 49 “Ich geh und suche mit Verlangen”"
+    },
+    "roles": {
+     "Christophe Coin": "conductor"
+    },
+    "titre": "Kantate, BWV 49 \"Ich geh und suche mit Verlangen\": I. Sinfonia"
+   },
+   {
+    "artistes": [
+     "Gotthold Schwarz",
+     "Christophe Coin",
+     "Ensemble baroque de Limoges"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "37c1f41a-770e-38c3-afe2-4e826054955e",
+    "parente": {
+     "id": "e43d7270-7672-4901-a86f-4345a2d21c12",
+     "titre": "Kantate, BWV 49 “Ich geh und suche mit Verlangen”"
+    },
+    "roles": {
+     "Christophe Coin": "conductor",
+     "Gotthold Schwarz": "bass vocals"
+    },
+    "titre": "Kantate, BWV 49 \"Ich geh und suche mit Verlangen\": II. Aria (Basso) \"Ich geh und suche mit Verlangen\""
+   },
+   {
+    "artistes": [
+     "Barbara Schlick",
+     "Gotthold Schwarz",
+     "Christophe Coin",
+     "Ensemble baroque de Limoges"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "60a46984-5c6b-3fe7-a72b-d96b8871a871",
+    "parente": {
+     "id": "e43d7270-7672-4901-a86f-4345a2d21c12",
+     "titre": "Kantate, BWV 49 “Ich geh und suche mit Verlangen”"
+    },
+    "roles": {
+     "Barbara Schlick": "soprano vocals",
+     "Christophe Coin": "conductor",
+     "Gotthold Schwarz": "bass vocals"
+    },
+    "titre": "Kantate, BWV 49 \"Ich geh und suche mit Verlangen\": IIIa. Récitatif. \"Mein Mahl ist zu bereit't / IIIb. Arioso. \"Komm, Schönste, komm und lass dich küssen"
+   },
+   {
+    "artistes": [
+     "Barbara Schlick",
+     "Christophe Coin",
+     "Ensemble baroque de Limoges"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "f0da1b66-5406-3a42-b7fb-99f7e6b04e8f",
+    "parente": {
+     "id": "e43d7270-7672-4901-a86f-4345a2d21c12",
+     "titre": "Kantate, BWV 49 “Ich geh und suche mit Verlangen”"
+    },
+    "roles": {
+     "Barbara Schlick": "soprano vocals",
+     "Christophe Coin": "conductor"
+    },
+    "titre": "Kantate, BWV 49 \"Ich geh und suche mit Verlangen\": IV. Aria (Soprano) \"Ich bin herrlich, ich bin schön\""
+   },
+   {
+    "artistes": [
+     "Barbara Schlick",
+     "Gotthold Schwarz",
+     "Christophe Coin",
+     "Ensemble baroque de Limoges"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "240551c3-05c4-371b-9a13-34da3a823d2e",
+    "parente": {
+     "id": "e43d7270-7672-4901-a86f-4345a2d21c12",
+     "titre": "Kantate, BWV 49 “Ich geh und suche mit Verlangen”"
+    },
+    "roles": {
+     "Barbara Schlick": "soprano vocals",
+     "Christophe Coin": "conductor",
+     "Gotthold Schwarz": "bass vocals"
+    },
+    "titre": "Kantate, BWV 49 \"Ich geh und suche mit Verlangen\": V. Recitativo (Soprano, Basso) \"Mein Glaube hat mich selbst so angezogen\""
+   },
+   {
+    "artistes": [
+     "Barbara Schlick",
+     "Gotthold Schwarz",
+     "Christophe Coin",
+     "Ensemble baroque de Limoges"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "01c3b70c-5bc5-34d9-bfc9-3f3afb68391b",
+    "parente": {
+     "id": "e43d7270-7672-4901-a86f-4345a2d21c12",
+     "titre": "Kantate, BWV 49 “Ich geh und suche mit Verlangen”"
+    },
+    "roles": {
+     "Barbara Schlick": "soprano vocals",
+     "Christophe Coin": "conductor",
+     "Gotthold Schwarz": "bass vocals"
+    },
+    "titre": "Kantate, BWV 49 \"Ich geh und suche mit Verlangen\": VIa. Duetto. \"Dich hab' ich je und je geliebet / VIb. Duetto. \"Wie bin ich doch so herzlich froh"
+   },
+   {
+    "artistes": [
+     "Das Leipziger Concerto Vocale",
+     "Christophe Coin",
+     "Ensemble baroque de Limoges"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "e5fbc3b9-c6c5-3dcd-b6f3-6e78a4222887",
+    "parente": {
+     "id": "40b609f3-5c88-4b30-b1c1-46806ffa8f3d",
+     "titre": "Kantate, BWV 115 \"Mache dich, mein Geist, bereit\""
+    },
+    "roles": {
+     "Christophe Coin": "conductor",
+     "Das Leipziger Concerto Vocale": "choir vocals"
+    },
+    "titre": "Kantate, BWV 115 \"Mache dich, mein Geist, bereit\": I. Choral \"Mache dich, mein Geist, bereit\""
+   },
+   {
+    "artistes": [
+     "Andreas Scholl",
+     "Christophe Coin",
+     "Ensemble baroque de Limoges"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "d0c261b6-0070-30eb-a1d1-849eaee223ed",
+    "parente": {
+     "id": "40b609f3-5c88-4b30-b1c1-46806ffa8f3d",
+     "titre": "Kantate, BWV 115 \"Mache dich, mein Geist, bereit\""
+    },
+    "roles": {
+     "Andreas Scholl": "alto vocals",
+     "Christophe Coin": "conductor"
+    },
+    "titre": "Kantate, BWV 115 \"Mache dich, mein Geist, bereit\": II. Aria (Alt) \"Ach schläfrige Seele, wie? ruhest du noch?\""
+   },
+   {
+    "artistes": [
+     "Andreas Scholl",
+     "Christophe Coin",
+     "Ensemble baroque de Limoges"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "0d93a376-8490-3abe-9aed-99c24adf0ca1",
+    "parente": {
+     "id": "40b609f3-5c88-4b30-b1c1-46806ffa8f3d",
+     "titre": "Kantate, BWV 115 \"Mache dich, mein Geist, bereit\""
+    },
+    "roles": {
+     "Andreas Scholl": "alto vocals",
+     "Christophe Coin": "conductor"
+    },
+    "titre": "Kantate, BWV 115 \"Mache dich, mein Geist, bereit\": III. Recitativo (Bass) \"Gott, so vor deine Seele wacht\""
+   },
+   {
+    "artistes": [
+     "Barbara Schlick",
+     "Christophe Coin",
+     "Ensemble baroque de Limoges"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "a47d0c07-ab95-3a5d-8a16-7f102dfcf58f",
+    "parente": {
+     "id": "40b609f3-5c88-4b30-b1c1-46806ffa8f3d",
+     "titre": "Kantate, BWV 115 \"Mache dich, mein Geist, bereit\""
+    },
+    "roles": {
+     "Barbara Schlick": "soprano vocals",
+     "Christophe Coin": "conductor"
+    },
+    "titre": "Kantate, BWV 115 \"Mache dich, mein Geist, bereit\": IV. Aria (Sopran) \"Bete aber auch dabei\""
+   },
+   {
+    "artistes": [
+     "Christoph Prégardien",
+     "Christophe Coin",
+     "Ensemble baroque de Limoges"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "513f59d0-b81e-398f-a76e-f4f9212c3226",
+    "parente": {
+     "id": "40b609f3-5c88-4b30-b1c1-46806ffa8f3d",
+     "titre": "Kantate, BWV 115 \"Mache dich, mein Geist, bereit\""
+    },
+    "roles": {
+     "Christoph Prégardien": "tenor vocals",
+     "Christophe Coin": "conductor"
+    },
+    "titre": "Kantate, BWV 115 \"Mache dich, mein Geist, bereit\": V. Recitativo (Tenor) \"Er sehnet sich nach unsrem Schreien\""
+   },
+   {
+    "artistes": [
+     "Das Leipziger Concerto Vocale",
+     "Christophe Coin",
+     "Ensemble baroque de Limoges"
+    ],
+    "compositeur": "Johann Sebastian Bach, Johann Burchard Freystein",
+    "id": "06d1c580-5957-3f6e-8ade-81d68552c825",
+    "parente": {
+     "id": "40b609f3-5c88-4b30-b1c1-46806ffa8f3d",
+     "titre": "Kantate, BWV 115 \"Mache dich, mein Geist, bereit\""
+    },
+    "roles": {
+     "Christophe Coin": "conductor",
+     "Das Leipziger Concerto Vocale": "choir vocals"
+    },
+    "titre": "Kantate, BWV 115 \"Mache dich, mein Geist, bereit\": VI. Choral \"Drum so laßt uns immerdar\""
+   }
+  ],
+  "release": "c9329928-c4ab-4f3f-bd5e-13fba005c497",
   "version": 14
  },
  "4780740": {
@@ -177445,15 +179553,134 @@
   "version": 14
  },
  "5585885": {
-  "annee_parution": null,
+  "annee_parution": 2004,
   "annees_enregistrement": null,
-  "durees": null,
+  "durees": [
+   374000,
+   417000,
+   585000,
+   704000,
+   522000,
+   475000,
+   466000,
+   520000,
+   101000
+  ],
   "images": [],
-  "maj": "2026-12-01",
-  "methode": "aucune",
+  "maj": "2026-12-28",
+  "methode": "edition",
   "nb_plages": 9,
-  "oeuvres": null,
-  "release": null,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Joseph Haydn"
+    ],
+    "compositeur": "Joseph Haydn",
+    "id": "66dafbcb-d260-4206-ae37-3150fa01f631",
+    "parente": {
+     "id": "248ebb3a-d700-4b24-ac4e-ac14be01d0ff",
+     "titre": "The Seven Last Words of Our Saviour on the Cross, Hob. XX:1B, op. 51"
+    },
+    "titre": "The Seven Last Words of Our Saviour on the Cross, op. 51: Introduzione"
+   },
+   {
+    "artistes": [
+     "Joseph Haydn"
+    ],
+    "compositeur": "Joseph Haydn",
+    "id": "c97c2e12-5882-3315-bd54-fe7cabd9a82f",
+    "parente": {
+     "id": "248ebb3a-d700-4b24-ac4e-ac14be01d0ff",
+     "titre": "The Seven Last Words of Our Saviour on the Cross, Hob. XX:1B, op. 51"
+    },
+    "titre": "The Seven Last Words of Our Saviour on the Cross, op. 51: Sonata I, Hob. III:50. Maestoso ed adagio - Largo"
+   },
+   {
+    "artistes": [
+     "Joseph Haydn"
+    ],
+    "compositeur": "Joseph Haydn",
+    "id": "8f8c3758-e377-3230-802a-3b0f4d561fab",
+    "parente": {
+     "id": "248ebb3a-d700-4b24-ac4e-ac14be01d0ff",
+     "titre": "The Seven Last Words of Our Saviour on the Cross, Hob. XX:1B, op. 51"
+    },
+    "titre": "The Seven Last Words of Our Saviour on the Cross, op. 51: Sonata II, Hob. III:51. Grave e Cantabile"
+   },
+   {
+    "artistes": [
+     "Joseph Haydn"
+    ],
+    "compositeur": "Joseph Haydn",
+    "id": "36b5833e-b5b3-394a-8714-461ca219719e",
+    "parente": {
+     "id": "248ebb3a-d700-4b24-ac4e-ac14be01d0ff",
+     "titre": "The Seven Last Words of Our Saviour on the Cross, Hob. XX:1B, op. 51"
+    },
+    "titre": "The Seven Last Words of Our Saviour on the Cross, op. 51: Sonata III, Hob. III:52. Grave"
+   },
+   {
+    "artistes": [
+     "Joseph Haydn"
+    ],
+    "compositeur": "Joseph Haydn",
+    "id": "af0615b9-17e2-3df1-a29e-e19ec3d0dea8",
+    "parente": {
+     "id": "248ebb3a-d700-4b24-ac4e-ac14be01d0ff",
+     "titre": "The Seven Last Words of Our Saviour on the Cross, Hob. XX:1B, op. 51"
+    },
+    "titre": "The Seven Last Words of Our Saviour on the Cross, op. 51: Sonata IV, Hob. III:53. Largo"
+   },
+   {
+    "artistes": [
+     "Joseph Haydn"
+    ],
+    "compositeur": "Joseph Haydn",
+    "id": "e013ce1b-1a61-3dee-bd32-836eec28e88d",
+    "parente": {
+     "id": "248ebb3a-d700-4b24-ac4e-ac14be01d0ff",
+     "titre": "The Seven Last Words of Our Saviour on the Cross, Hob. XX:1B, op. 51"
+    },
+    "titre": "The Seven Last Words of Our Saviour on the Cross, op. 51: Sonata V, Hob. III:54. Adagio"
+   },
+   {
+    "artistes": [
+     "Joseph Haydn"
+    ],
+    "compositeur": "Joseph Haydn",
+    "id": "4a08acb1-bfae-3d13-a834-a77decf15964",
+    "parente": {
+     "id": "248ebb3a-d700-4b24-ac4e-ac14be01d0ff",
+     "titre": "The Seven Last Words of Our Saviour on the Cross, Hob. XX:1B, op. 51"
+    },
+    "titre": "The Seven Last Words of Our Saviour on the Cross, op. 51: Sonata VI, Hob. III:55. Lento"
+   },
+   {
+    "artistes": [
+     "Joseph Haydn"
+    ],
+    "compositeur": "Joseph Haydn",
+    "id": "c8768927-db3a-3fc1-a305-4bd53a85b96a",
+    "parente": {
+     "id": "248ebb3a-d700-4b24-ac4e-ac14be01d0ff",
+     "titre": "The Seven Last Words of Our Saviour on the Cross, Hob. XX:1B, op. 51"
+    },
+    "titre": "The Seven Last Words of Our Saviour on the Cross, op. 51: Sonata VII, Hob. III:56. Largo"
+   },
+   {
+    "artistes": [
+     "Joseph Haydn"
+    ],
+    "compositeur": "Joseph Haydn",
+    "id": "1dda4990-c0fc-40ba-8942-527c4d1480ea",
+    "parente": {
+     "id": "248ebb3a-d700-4b24-ac4e-ac14be01d0ff",
+     "titre": "The Seven Last Words of Our Saviour on the Cross, Hob. XX:1B, op. 51"
+    },
+    "titre": "The Seven Last Words of Our Saviour on the Cross, op. 51: Il terremoto. Presto e con tutta la forza"
+   }
+  ],
+  "release": "40d1da3a-a125-4513-be99-8b8200ae0f30",
   "version": 14
  },
  "5623621": {
@@ -178762,15 +180989,31 @@
   "version": 14
  },
  "5793978": {
-  "annee_parution": null,
+  "annee_parution": 2005,
   "annees_enregistrement": [
    1996,
    1996
   ],
-  "durees": null,
+  "durees": [
+   282000,
+   148000,
+   123000,
+   197000,
+   111000,
+   298000,
+   148000,
+   183000,
+   218000,
+   236000,
+   86000,
+   278000,
+   203000,
+   311000,
+   381000
+  ],
   "images": [],
-  "maj": "2026-12-06",
-  "methode": "album",
+  "maj": "2026-12-28",
+  "methode": "edition",
   "nb_plages": 15,
   "oeuvres": [
    {
@@ -179081,7 +181324,7 @@
     "titre": "Kyrie in D minor, K. 368a/341"
    }
   ],
-  "release": "134c2e21-3fea-421e-9ff3-4d0a20501dad",
+  "release": "ec4e8cec-3e06-4c25-b9e2-3c1066312a30",
   "version": 14
  },
  "5805270": {
@@ -192359,15 +194602,137 @@
   "version": 14
  },
  "6716579": {
-  "annee_parution": null,
+  "annee_parution": 1984,
   "annees_enregistrement": null,
-  "durees": null,
+  "durees": [
+   635000,
+   584760,
+   586986,
+   741333,
+   430960,
+   523733
+  ],
   "images": [],
-  "maj": "2026-12-01",
-  "methode": "aucune",
+  "maj": "2026-12-28",
+  "methode": "edition",
   "nb_plages": 6,
-  "oeuvres": null,
-  "release": null,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Lily Laskine",
+     "Jean‐Pierre Rampal",
+     "Orchestre de chambre Jean‐François Paillard",
+     "Jean‐François Paillard"
+    ],
+    "compositeur": "Wolfgang Amadeus Mozart",
+    "id": "f33e1016-1f2e-3f3d-b206-090914f4dcca",
+    "parente": {
+     "id": "5fd685aa-1b10-4ae7-b0fe-ec172d55b1ab",
+     "titre": "Concerto in C major for Flute, Harp & Orchestra, K. 297c/299"
+    },
+    "roles": {
+     "Jean‐François Paillard": "conductor",
+     "Jean‐Pierre Rampal": "flute",
+     "Lily Laskine": "harp"
+    },
+    "titre": "Concerto in C major for Flute, Harp & Orchestra, K. 297c/299: I. Allegro"
+   },
+   {
+    "artistes": [
+     "Lily Laskine",
+     "Jean‐Pierre Rampal",
+     "Orchestre de chambre Jean‐François Paillard",
+     "Jean‐François Paillard"
+    ],
+    "compositeur": "Wolfgang Amadeus Mozart",
+    "id": "0dd63a26-8db5-3ae7-a62c-c33779046667",
+    "parente": {
+     "id": "5fd685aa-1b10-4ae7-b0fe-ec172d55b1ab",
+     "titre": "Concerto in C major for Flute, Harp & Orchestra, K. 297c/299"
+    },
+    "roles": {
+     "Jean‐François Paillard": "conductor",
+     "Jean‐Pierre Rampal": "flute",
+     "Lily Laskine": "harp"
+    },
+    "titre": "Concerto in C major for Flute, Harp & Orchestra, K. 297c/299: II. Andantino"
+   },
+   {
+    "artistes": [
+     "Lily Laskine",
+     "Jean‐Pierre Rampal",
+     "Orchestre de chambre Jean‐François Paillard",
+     "Jean‐François Paillard"
+    ],
+    "compositeur": "Wolfgang Amadeus Mozart",
+    "id": "a4354e12-7ce8-3492-a9d4-1d04130f3359",
+    "parente": {
+     "id": "5fd685aa-1b10-4ae7-b0fe-ec172d55b1ab",
+     "titre": "Concerto in C major for Flute, Harp & Orchestra, K. 297c/299"
+    },
+    "roles": {
+     "Jean‐François Paillard": "conductor",
+     "Jean‐Pierre Rampal": "flute",
+     "Lily Laskine": "harp"
+    },
+    "titre": "Concerto in C major for Flute, Harp & Orchestra, K. 297c/299: III. Rondeau. Allegro"
+   },
+   {
+    "artistes": [
+     "Jacques Lancelot",
+     "Orchestre de chambre Jean‐François Paillard",
+     "Jean‐François Paillard"
+    ],
+    "compositeur": "Wolfgang Amadeus Mozart",
+    "id": "38a76fcb-266a-3194-abcc-d0ac0232f91d",
+    "parente": {
+     "id": "d180cb96-0471-4626-bf85-d8083df7272e",
+     "titre": "Concerto for Clarinet in A major, K. 622"
+    },
+    "roles": {
+     "Jacques Lancelot": "clarinet",
+     "Jean‐François Paillard": "conductor"
+    },
+    "titre": "Concerto for Clarinet in A major, K. 622: I. Allegro"
+   },
+   {
+    "artistes": [
+     "Jacques Lancelot",
+     "Orchestre de chambre Jean‐François Paillard",
+     "Jean‐François Paillard"
+    ],
+    "compositeur": "Wolfgang Amadeus Mozart",
+    "id": "de68a3b9-dc71-31d4-8530-0490d5b45907",
+    "parente": {
+     "id": "d180cb96-0471-4626-bf85-d8083df7272e",
+     "titre": "Concerto for Clarinet in A major, K. 622"
+    },
+    "roles": {
+     "Jacques Lancelot": "clarinet",
+     "Jean‐François Paillard": "conductor"
+    },
+    "titre": "Concerto for Clarinet in A major, K. 622: II. Adagio"
+   },
+   {
+    "artistes": [
+     "Jacques Lancelot",
+     "Orchestre de chambre Jean‐François Paillard",
+     "Jean‐François Paillard"
+    ],
+    "compositeur": "Wolfgang Amadeus Mozart",
+    "id": "1a8fa962-e4d6-36b1-9832-e66bf707deb3",
+    "parente": {
+     "id": "d180cb96-0471-4626-bf85-d8083df7272e",
+     "titre": "Concerto for Clarinet in A major, K. 622"
+    },
+    "roles": {
+     "Jacques Lancelot": "clarinet",
+     "Jean‐François Paillard": "conductor"
+    },
+    "titre": "Concerto for Clarinet in A major, K. 622: III. Rondo. Allegro"
+   }
+  ],
+  "release": "e1c64e40-d222-4c88-b8a8-467d486710d6",
   "version": 14
  },
  "6751716": {
@@ -195708,15 +198073,27 @@
   "version": 14
  },
  "7012975": {
-  "annee_parution": null,
+  "annee_parution": 2002,
   "annees_enregistrement": [
    1984,
    1984
   ],
-  "durees": null,
-  "images": [],
-  "maj": "2026-12-06",
-  "methode": "album",
+  "durees": [
+   1585306,
+   507466,
+   407226,
+   337773
+  ],
+  "images": [
+   {
+    "miniature": "https://coverartarchive.org/release/a08dbc15-430a-4243-ad65-7dd4f8ca44d1/22303400186-250.jpg",
+    "original": "https://coverartarchive.org/release/a08dbc15-430a-4243-ad65-7dd4f8ca44d1/22303400186.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/a08dbc15-430a-4243-ad65-7dd4f8ca44d1/22303400186-1200.jpg"
+   }
+  ],
+  "maj": "2026-12-28",
+  "methode": "edition",
   "nb_plages": 4,
   "oeuvres": [
    {
@@ -195792,7 +198169,7 @@
     "titre": "Motet \"O Maria vernans rosa\""
    }
   ],
-  "release": "9b917a1f-7070-38b5-82e0-9cf0987de7ea",
+  "release": "a08dbc15-430a-4243-ad65-7dd4f8ca44d1",
   "version": 14
  },
  "7034057": {
@@ -197563,15 +199940,114 @@
   "version": 14
  },
  "7315210": {
-  "annee_parution": null,
+  "annee_parution": 2006,
   "annees_enregistrement": null,
-  "durees": null,
+  "durees": [
+   835000,
+   371000,
+   344000,
+   418000,
+   185000,
+   474000,
+   222000,
+   306000,
+   247000,
+   518000,
+   211000,
+   237000,
+   219000
+  ],
   "images": [],
-  "maj": "2026-12-11",
-  "methode": "aucune",
+  "maj": "2026-12-28",
+  "methode": "edition",
   "nb_plages": 13,
-  "oeuvres": null,
-  "release": null,
+  "oeuvres": [
+   null,
+   null,
+   {
+    "artistes": [
+     "Les Arts Florissants",
+     "William Christie"
+    ],
+    "compositeur": "Luigi Rossi",
+    "id": "24bf666b-20c9-4168-8f8e-028118e14c24",
+    "parente": null,
+    "roles": {
+     "William Christie": "conductor"
+    },
+    "titre": "Un Peccator pentito \"Spargete sospiri\""
+   },
+   null,
+   {
+    "artistes": [
+     "Les Arts Florissants",
+     "William Christie"
+    ],
+    "compositeur": "Michel Lambert",
+    "id": "d80cfe7b-92ba-46d9-97a9-90c8f6c4dace",
+    "parente": null,
+    "roles": {
+     "William Christie": "conductor"
+    },
+    "titre": "Vos mépris chaque jour"
+   },
+   null,
+   {
+    "artistes": [
+     "Les Arts Florissants",
+     "William Christie"
+    ],
+    "compositeur": "Jean‐Philippe Rameau",
+    "id": "cef8de95-3f20-4db8-aebc-13064fb45fd9",
+    "parente": {
+     "id": "2288bead-cf58-4dfc-89ad-e1916c2e9a08",
+     "titre": "Pygmalion"
+    },
+    "roles": {
+     "William Christie": "conductor"
+    },
+    "titre": "Pygmalion: Scène I. Fatal Amour, cruel vainqueur"
+   },
+   null,
+   null,
+   {
+    "artistes": [
+     "Xavier Sabata",
+     "Les Arts Florissants",
+     "William Christie"
+    ],
+    "compositeur": "George Frideric Handel",
+    "id": "7099027d-03ef-4e99-acc1-6c4e75bc6aee",
+    "parente": {
+     "id": "69df935c-dbd3-492f-a32b-b00cc607a9a4",
+     "titre": "Amadigi di Gaula, HWV 11"
+    },
+    "roles": {
+     "William Christie": "conductor",
+     "Xavier Sabata": "countertenor vocals"
+    },
+    "titre": "Amadigi di Gaula, HWV 11: Atto II"
+   },
+   {
+    "artistes": [
+     "Les Arts Florissants",
+     "William Christie"
+    ],
+    "compositeur": "Wolfgang Amadeus Mozart",
+    "id": "5e52f993-2584-357a-b91d-ceed5391c546",
+    "parente": {
+     "id": "4043d429-f845-4ed9-913a-a50e3c62dc52",
+     "titre": "Ascanio in Alba, K. 111: Act I"
+    },
+    "roles": {
+     "William Christie": "conductor"
+    },
+    "titre": "Ascanio in Alba, K. 111: Act I, Scene V. No. 17 Aria \"Al chiaror di que' bei rai\" (Venere)"
+   },
+   null,
+   null
+  ],
+  "release": "05c3755e-b2d3-407d-a250-25940a62d511",
   "version": 14
  },
  "7337962": {
@@ -202783,15 +205259,211 @@
   "version": 14
  },
  "8049334": {
-  "annee_parution": null,
+  "annee_parution": 2012,
   "annees_enregistrement": null,
-  "durees": null,
+  "durees": [
+   172000,
+   160000,
+   157000,
+   257000,
+   266000,
+   207000,
+   264000,
+   278000,
+   178000,
+   334000,
+   385000,
+   135000,
+   129000,
+   136000,
+   141000,
+   533000,
+   297000,
+   235000,
+   277453,
+   170520
+  ],
   "images": [],
-  "maj": "2026-12-01",
-  "methode": "aucune",
+  "maj": "2026-12-28",
+  "methode": "edition",
   "nb_plages": 20,
-  "oeuvres": null,
-  "release": null,
+  "oeuvres": [
+   {
+    "artistes": [
+     "André Isoir"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "2aa0c9bf-1a04-3929-a470-ba9f97d5f765",
+    "parente": {
+     "id": "e562bb8c-5981-4665-8d07-6bbbb0429a8d",
+     "titre": "Die Kunst der Fuge, BWV 1080"
+    },
+    "roles": {
+     "André Isoir": "organ"
+    },
+    "titre": "Die Kunst der Fuge, BWV 1080: I. Contrapunctus 1"
+   },
+   {
+    "artistes": [
+     "André Isoir"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "0e135e6c-a2bc-332a-9158-329d1987e7f5",
+    "parente": {
+     "id": "e562bb8c-5981-4665-8d07-6bbbb0429a8d",
+     "titre": "Die Kunst der Fuge, BWV 1080"
+    },
+    "roles": {
+     "André Isoir": "organ"
+    },
+    "titre": "Die Kunst der Fuge, BWV 1080: III. Contrapunctus 3"
+   },
+   {
+    "artistes": [
+     "André Isoir"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "97be078d-8c22-333c-b05c-aed79d4f3554",
+    "parente": {
+     "id": "e562bb8c-5981-4665-8d07-6bbbb0429a8d",
+     "titre": "Die Kunst der Fuge, BWV 1080"
+    },
+    "roles": {
+     "André Isoir": "organ"
+    },
+    "titre": "Die Kunst der Fuge, BWV 1080: II. Contrapunctus 2"
+   },
+   {
+    "artistes": [
+     "André Isoir"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "057dc676-e173-3951-a621-9790ea3cb3da",
+    "parente": {
+     "id": "e562bb8c-5981-4665-8d07-6bbbb0429a8d",
+     "titre": "Die Kunst der Fuge, BWV 1080"
+    },
+    "roles": {
+     "André Isoir": "organ"
+    },
+    "titre": "Die Kunst der Fuge, BWV 1080: IV. Contrapunctus 4"
+   },
+   {
+    "artistes": [
+     "André Isoir"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "d23f18e6-59e6-35b0-83f9-408901037c32",
+    "parente": {
+     "id": "e562bb8c-5981-4665-8d07-6bbbb0429a8d",
+     "titre": "Die Kunst der Fuge, BWV 1080"
+    },
+    "roles": {
+     "André Isoir": "organ"
+    },
+    "titre": "Die Kunst der Fuge, BWV 1080: VII. Contrapunctus 7 a 4 per Augmentationem et Diminutionem"
+   },
+   {
+    "artistes": [
+     "André Isoir"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "3b69ca74-fe97-3055-880c-d565d6a39654",
+    "parente": {
+     "id": "e562bb8c-5981-4665-8d07-6bbbb0429a8d",
+     "titre": "Die Kunst der Fuge, BWV 1080"
+    },
+    "roles": {
+     "André Isoir": "organ"
+    },
+    "titre": "Die Kunst der Fuge, BWV 1080: V. Contrapunctus 5"
+   },
+   {
+    "artistes": [
+     "André Isoir"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "345800f6-a046-303b-8334-c701cd2470d2",
+    "parente": {
+     "id": "e562bb8c-5981-4665-8d07-6bbbb0429a8d",
+     "titre": "Die Kunst der Fuge, BWV 1080"
+    },
+    "roles": {
+     "André Isoir": "organ"
+    },
+    "titre": "Die Kunst der Fuge, BWV 1080: VI. Contrapunctus 6 a 4 in Stylo Francese"
+   },
+   {
+    "artistes": [
+     "André Isoir"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "febfbd6f-3f59-3231-af71-dadc1ab1a619",
+    "parente": {
+     "id": "e562bb8c-5981-4665-8d07-6bbbb0429a8d",
+     "titre": "Die Kunst der Fuge, BWV 1080"
+    },
+    "roles": {
+     "André Isoir": "organ"
+    },
+    "titre": "Die Kunst der Fuge, BWV 1080: X. Contrapunctus 10 a 4 alla Decima"
+   },
+   {
+    "artistes": [
+     "André Isoir"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "eba29eca-65c8-3773-8d03-5633a49228f4",
+    "parente": {
+     "id": "e562bb8c-5981-4665-8d07-6bbbb0429a8d",
+     "titre": "Die Kunst der Fuge, BWV 1080"
+    },
+    "roles": {
+     "André Isoir": "organ"
+    },
+    "titre": "Die Kunst der Fuge, BWV 1080: IX. Contrapunctus 9 a 4 alla Duodecima"
+   },
+   {
+    "artistes": [
+     "André Isoir"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "07df2b8b-4edf-3643-9839-e4cbc2d39031",
+    "parente": {
+     "id": "e562bb8c-5981-4665-8d07-6bbbb0429a8d",
+     "titre": "Die Kunst der Fuge, BWV 1080"
+    },
+    "roles": {
+     "André Isoir": "organ"
+    },
+    "titre": "Die Kunst der Fuge, BWV 1080: VIII. Contrapunctus 8 a 3"
+   },
+   {
+    "artistes": [
+     "André Isoir"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "51174ec8-0b46-3fb8-a0ca-3fb7aafdc5fd",
+    "parente": {
+     "id": "e562bb8c-5981-4665-8d07-6bbbb0429a8d",
+     "titre": "Die Kunst der Fuge, BWV 1080"
+    },
+    "roles": {
+     "André Isoir": "organ"
+    },
+    "titre": "Die Kunst der Fuge, BWV 1080: XI. Contrapunctus 11 a 4"
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "release": "9dd3c60a-1bf6-433f-836b-d71cbc0db6c5",
   "version": 14
  },
  "804977": {
@@ -220463,15 +223135,260 @@
   "version": 14
  },
  "9671065": {
-  "annee_parution": null,
-  "annees_enregistrement": null,
-  "durees": null,
+  "annee_parution": 2011,
+  "annees_enregistrement": [
+   1996,
+   2006
+  ],
+  "durees": [
+   1292106,
+   537093,
+   526853,
+   516106,
+   238053,
+   226986,
+   313133,
+   863893,
+   767933,
+   632066,
+   729133,
+   571720,
+   499280
+  ],
   "images": [],
-  "maj": "2026-12-05",
-  "methode": "aucune",
+  "maj": "2026-12-28",
+  "methode": "edition",
   "nb_plages": 13,
-  "oeuvres": null,
-  "release": null,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Isabelle Faust",
+     "Jiří Bělohlávek",
+     "Pražská komorní filharmonie"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "42d81164-7e2f-3583-bba2-5e4e481ba4b1",
+    "parente": {
+     "id": "5364d796-ca6e-4b24-b605-f802d905583a",
+     "titre": "Concerto for Violin and Orchestra in D major, op. 61"
+    },
+    "roles": {
+     "Isabelle Faust": "violin",
+     "Jiří Bělohlávek": "conductor"
+    },
+    "titre": "Concerto for Violin and Orchestra in D major, op. 61: I. Allegro ma non troppo"
+   },
+   {
+    "artistes": [
+     "Isabelle Faust",
+     "Jiří Bělohlávek",
+     "Pražská komorní filharmonie"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "da878d11-c80d-381a-9b0f-a430c796a42d",
+    "parente": {
+     "id": "5364d796-ca6e-4b24-b605-f802d905583a",
+     "titre": "Concerto for Violin and Orchestra in D major, op. 61"
+    },
+    "roles": {
+     "Isabelle Faust": "violin",
+     "Jiří Bělohlávek": "conductor"
+    },
+    "titre": "Concerto for Violin and Orchestra in D major, op. 61: II. Larghetto"
+   },
+   {
+    "artistes": [
+     "Isabelle Faust",
+     "Jiří Bělohlávek",
+     "Pražská komorní filharmonie"
+    ],
+    "compositeur": "Ludwig van Beethoven",
+    "id": "5c95b848-5c05-315f-8e60-6b822212b3f4",
+    "parente": {
+     "id": "5364d796-ca6e-4b24-b605-f802d905583a",
+     "titre": "Concerto for Violin and Orchestra in D major, op. 61"
+    },
+    "roles": {
+     "Isabelle Faust": "violin",
+     "Jiří Bělohlávek": "conductor"
+    },
+    "titre": "Concerto for Violin and Orchestra in D major, op. 61: III. Rondo. Allegro"
+   },
+   {
+    "artistes": [
+     "Isabelle Faust",
+     "Alexander Melnikov"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "ef224602-9759-377b-9e24-451e9e678dbc",
+    "parente": {
+     "id": "677d749c-53b1-49e7-bfb2-6268850d2adb",
+     "titre": "Sonata (Duo) for Violin and Piano in A major, op. 162. D. 574"
+    },
+    "roles": {
+     "Alexander Melnikov": "piano",
+     "Isabelle Faust": "violin"
+    },
+    "titre": "Sonata (Duo) for Violin and Piano in A major, op. 162. D. 574: I. Allegro moderato"
+   },
+   {
+    "artistes": [
+     "Isabelle Faust",
+     "Alexander Melnikov"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "9c2877ac-d03e-3cd2-b58a-13b12b33c297",
+    "parente": {
+     "id": "677d749c-53b1-49e7-bfb2-6268850d2adb",
+     "titre": "Sonata (Duo) for Violin and Piano in A major, op. 162. D. 574"
+    },
+    "roles": {
+     "Alexander Melnikov": "piano",
+     "Isabelle Faust": "violin"
+    },
+    "titre": "Sonata (Duo) for Violin and Piano in A major, op. 162. D. 574: II. Scherzo: Presto. Trio"
+   },
+   {
+    "artistes": [
+     "Isabelle Faust",
+     "Alexander Melnikov"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "58e3570c-3f04-3cc2-a6a9-911bfa00683f",
+    "parente": {
+     "id": "677d749c-53b1-49e7-bfb2-6268850d2adb",
+     "titre": "Sonata (Duo) for Violin and Piano in A major, op. 162. D. 574"
+    },
+    "roles": {
+     "Alexander Melnikov": "piano",
+     "Isabelle Faust": "violin"
+    },
+    "titre": "Sonata (Duo) for Violin and Piano in A major, op. 162. D. 574: III. Andantino"
+   },
+   {
+    "artistes": [
+     "Isabelle Faust",
+     "Alexander Melnikov"
+    ],
+    "compositeur": "Franz Schubert",
+    "id": "19a2aed1-ae05-36d6-a6f2-e6e64d14161e",
+    "parente": {
+     "id": "677d749c-53b1-49e7-bfb2-6268850d2adb",
+     "titre": "Sonata (Duo) for Violin and Piano in A major, op. 162. D. 574"
+    },
+    "roles": {
+     "Alexander Melnikov": "piano",
+     "Isabelle Faust": "violin"
+    },
+    "titre": "Sonata (Duo) for Violin and Piano in A major, op. 162. D. 574: IV. Allegro vivace"
+   },
+   {
+    "artistes": [
+     "Isabelle Faust",
+     "Ewa Kupiec"
+    ],
+    "compositeur": "Bartók Béla",
+    "id": "98c3e089-e456-37ce-8c51-fc88b711af92",
+    "parente": {
+     "id": "acd9908a-ac66-447b-b0fb-2da770d24d6f",
+     "titre": "Sonata no. 1 for Violin and Piano, op. 21, Sz. 75, BB 84"
+    },
+    "roles": {
+     "Ewa Kupiec": "piano",
+     "Isabelle Faust": "violin"
+    },
+    "titre": "Sonata no. 1 for Violin and Piano, op. 21, Sz. 75, BB 84: I. Allegro appassionato"
+   },
+   {
+    "artistes": [
+     "Isabelle Faust",
+     "Ewa Kupiec"
+    ],
+    "compositeur": "Bartók Béla",
+    "id": "bc8716b5-7b05-3fd1-b6ac-63b767d6bcca",
+    "parente": {
+     "id": "acd9908a-ac66-447b-b0fb-2da770d24d6f",
+     "titre": "Sonata no. 1 for Violin and Piano, op. 21, Sz. 75, BB 84"
+    },
+    "roles": {
+     "Ewa Kupiec": "piano",
+     "Isabelle Faust": "violin"
+    },
+    "titre": "Sonata no. 1 for Violin and Piano, op. 21, Sz. 75, BB 84: II. Adagio"
+   },
+   {
+    "artistes": [
+     "Isabelle Faust",
+     "Ewa Kupiec"
+    ],
+    "compositeur": "Bartók Béla",
+    "id": "a044576c-48bd-39ea-86c7-036b5d4bcd26",
+    "parente": {
+     "id": "acd9908a-ac66-447b-b0fb-2da770d24d6f",
+     "titre": "Sonata no. 1 for Violin and Piano, op. 21, Sz. 75, BB 84"
+    },
+    "roles": {
+     "Ewa Kupiec": "piano",
+     "Isabelle Faust": "violin"
+    },
+    "titre": "Sonata no. 1 for Violin and Piano, op. 21, Sz. 75, BB 84: III. Allegro molto"
+   },
+   {
+    "artistes": [
+     "Isabelle Faust",
+     "Pražská komorní filharmonie",
+     "Jiří Bělohlávek"
+    ],
+    "compositeur": "Bohuslav Martinů",
+    "id": "278d45e4-ee1b-3fc7-8086-f14e698ad55f",
+    "parente": {
+     "id": "86057e34-d9c2-474d-a374-e8b6d9a55bee",
+     "titre": "Violin Concerto no. 2, H 293"
+    },
+    "roles": {
+     "Isabelle Faust": "violin",
+     "Jiří Bělohlávek": "conductor"
+    },
+    "titre": "Violin Concerto no. 2, H 293: I. Andante - Poco allegro - Moderato"
+   },
+   {
+    "artistes": [
+     "Isabelle Faust",
+     "Pražská komorní filharmonie",
+     "Jiří Bělohlávek"
+    ],
+    "compositeur": "Bohuslav Martinů",
+    "id": "75bc3b2b-1a06-3f39-9911-7945ec41fc21",
+    "parente": {
+     "id": "86057e34-d9c2-474d-a374-e8b6d9a55bee",
+     "titre": "Violin Concerto no. 2, H 293"
+    },
+    "roles": {
+     "Isabelle Faust": "violin",
+     "Jiří Bělohlávek": "conductor"
+    },
+    "titre": "Violin Concerto no. 2, H 293: II. Andante moderato"
+   },
+   {
+    "artistes": [
+     "Isabelle Faust",
+     "Pražská komorní filharmonie",
+     "Jiří Bělohlávek"
+    ],
+    "compositeur": "Bohuslav Martinů",
+    "id": "f0d24ace-0315-34b8-bf24-535b4213d6be",
+    "parente": {
+     "id": "86057e34-d9c2-474d-a374-e8b6d9a55bee",
+     "titre": "Violin Concerto no. 2, H 293"
+    },
+    "roles": {
+     "Isabelle Faust": "violin",
+     "Jiří Bělohlávek": "conductor"
+    },
+    "titre": "Violin Concerto no. 2, H 293: III. Poco allegro"
+   }
+  ],
+  "release": "ffd628b5-5929-4ed4-bc9e-d25da95cf284",
   "version": 14
  },
  "9729417": {

@@ -1,13 +1,13 @@
-Rapport des années d'enregistrement et des disques live, le 2026-12-27
+Rapport des années d'enregistrement et des disques live, le 2026-12-28
 
 Sources des années d'enregistrement (607 éditions) :
   saisie manuelle                    133
-  MB sur édition exacte              301
-  MB sur autre édition de l'album    15
-  notes Discogs                      55
+  MB sur édition exacte              311
+  MB sur autre édition de l'album    13
+  notes Discogs                      51
   titre                              3
   « à trouver »                      0
-  aucune année                       100
+  aucune année                       96
 
 1. Années tirées des notes Discogs (affichées ; à corriger dans le champ manuel si besoin)
 
@@ -101,12 +101,6 @@ Julien Lourau — Forget² (édition 11267710)
 Karen Lano — My Name Is Hope Webster (édition 2992592)
     2009   « Recorded in March 2009 »
 
-Louis Couperin, Blandine Verlet — Les Piéces De Clavessin De Mr. Louis Couperin - Tome I (édition 14892080)
-    1986   « Recorded October 1986 »
-
-Louis-Nicolas Clérambault, Les Demoiselles De Saint-Cyr, Emmanuel Mandrin — Chants Et Motets Pour La Royale Maison De Saint-Louis (édition 11908366)
-    1993   « Recorded 20-24 June 1993. »
-
 Manu Codjia, Daniel Humair, François Moutin — Songlines (édition 7884170)
     2006   « Recorded and mixed at Studio La Buissonne in Pernes-Les-Fontaines in September 2006 »
 
@@ -131,9 +125,6 @@ Miles Davis, Hank Mobley, Wynton Kelly, Paul Chambers, Jimmy Cobb — San Franci
 Miles Davis, Hank Mobley, Wynton Kelly, Paul Chambers, Jimmy Cobb — San Francisco, 1961 Miles Davis At The "Blackhawk" Vol. 2 (édition 12928243)
     1961   « Recorded at "The Blackhawk", San Francisco, April 14-15, 1961. / Recorded at "The Blackhawk", San Francisco, April 22, 1961. »
 
-Mirijam Contzen, Johann Sebastian Bach, Tibor Varga, Béla Bartók, Igor Stravinsky, Eugène Ysaÿe — Solo (édition 14462014)
-    2004   « Recording: January 12-14, 2004, Reitstadel Neumarkt »
-
 Paco De Lucía, John McLaughlin — Live At Montreux 1987 (édition 9250054)
     1987   « Recorded July 15th, 1987 »
 
@@ -151,9 +142,6 @@ Robert Wyatt — Cuckooland (édition 493612)
 
 Sarah McKenzie — We Could Be Lovers (édition 7597755)
     2014   « Recorded March 2014 »
-
-Sonya Yoncheva — Rebirth (édition 34724037)
-    2020   « Recording June 24-28 2020 at Salle de Musique, La Chauxj-de-Fonds (Switzerland) »
 
 Steve Dobrogosz — Golden Slumbers (édition 3019977)
     2009   « Recorded at Rainbow Studio, Oslo, May 5th, 2009 »
