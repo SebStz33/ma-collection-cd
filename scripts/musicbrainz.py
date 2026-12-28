@@ -29,6 +29,9 @@ Pour une édition exacte, on lit aussi les dates d'enregistrement des plages, qu
 MusicBrainz les a (« enregistré en Autriche, 1958-02 », dates des interprètes…) :
 on en garde la première et la dernière année.
 
+On garde aussi les liens d'écoute Qobuz et Apple Music de l'édition, à défaut ceux d'une autre
+édition du même album, à défaut retrouvés par le code-barre : voir liens_ecoute.py.
+
 Les résultats sont gardés dans data/musicbrainz.json (le « cache ») et relus tous
 les 30 jours. Aucun jeton n'est nécessaire. Règle de MusicBrainz : au plus une
 requête par seconde, et une application qui se présente dans le « User-Agent ».
@@ -42,6 +45,8 @@ import urllib.parse
 import urllib.request
 from datetime import date
 
+import liens_ecoute
+
 ADRESSE_API = "https://musicbrainz.org/ws/2"
 ADRESSE_IMAGES = "https://coverartarchive.org"
 NOM_APPLICATION = "MaCollectionCD/0.1 ( https://github.com/SebStz33/ma-collection-cd )"
@@ -52,7 +57,7 @@ PAUSE_ENTRE_REQUETES = 1.1  # secondes : un peu plus que la limite d'une par sec
 JOURS_AVANT_RAFRAICHISSEMENT = 30
 
 # Nombre maximal de disques cherchés par synchro, pour qu'elle reste courte
-# (environ 4 requêtes par disque). Le reste est fait les nuits suivantes.
+# (environ 4 requêtes par disque, plus 1 à 3 pour les liens d'écoute). Le reste est fait les nuits suivantes.
 DISQUES_PAR_SYNCHRO = 200
 
 # À augmenter quand la façon de chercher change : les disques cherchés avec une
@@ -78,7 +83,9 @@ DISQUES_PAR_SYNCHRO = 200
 #  demandé de nouvelle version : un seul disque concerné, relu avec --relire.)
 # Version 15 : enregistrement relié à la fois à l'œuvre entière et à un mouvement : on garde le mouvement
 #              (voir oeuvre_de_plage) ; seules les éditions trouvées avec œuvres sont revues.
-VERSION_RECHERCHE = 15
+# Version 16 : liens d'écoute Qobuz et Apple Music (voir liens_ecoute.py) ; toutes les éditions sont revues
+#              (ce qui couvre aussi la version 15).
+VERSION_RECHERCHE = 16
 
 # Au-delà de ce nombre d'enregistrements, le serveur MusicBrainz ne renvoie plus les relations (œuvres,
 # dates) dans la lecture d'une édition, pour ne pas saturer : on les lit alors par paquets de 100.
@@ -349,16 +356,18 @@ def lire_relations_par_paquets(identifiant):
 
 def lire_edition_mb(identifiant):
     """
-    Lit une édition MusicBrainz. Renvoie (œuvres, années, année de parution, durées, positions, titres) : la liste
+    Lit une édition MusicBrainz. Renvoie (œuvres, années, année de parution, durées, positions, titres, infos) : la liste
     des œuvres (ou None) de chaque plage, dans l'ordre, [première, dernière] année d'enregistrement (ou None),
     l'année de parution de l'édition (ou None), la durée de chaque plage en millisecondes (ou None)
-    et la position de chaque plage : (numéro du disque, numéro de la plage sur ce disque), puis le titre de chaque plage.
+    et la position de chaque plage : (numéro du disque, numéro de la plage sur ce disque), puis le titre de chaque plage,
+    enfin {"liens": liens d'écoute de l'édition, "groupe": identifiant de son album}.
     """
     edition = appeler("release/%s" % identifiant, {
-        "inc": "recordings+artist-credits+recording-level-rels+work-rels+work-level-rels+artist-rels+place-rels+area-rels",
+        "inc": "recordings+artist-credits+recording-level-rels+work-rels+work-level-rels+artist-rels+place-rels+area-rels"
+               "+url-rels+release-groups",
     })
     if not edition:
-        return None, None, None, None, None, None
+        return None, None, None, None, None, None, None
     plages = [plage for support in edition.get("media", []) for plage in support.get("tracks", [])]
     positions = [(support.get("position"), plage.get("position"))
                  for support in edition.get("media", []) for plage in support.get("tracks", [])]
@@ -376,7 +385,38 @@ def lire_edition_mb(identifiant):
     annee_parution = int(date_edition[:4]) if date_edition[:4].isdigit() else None
     durees = [plage.get("length") or (plage.get("recording") or {}).get("length") for plage in plages]
     return ([oeuvre_de_plage(plage) for plage in plages], ([min(annees), max(annees)] if annees else None),
-            annee_parution, durees, positions, [plage.get("title") or "" for plage in plages])
+            annee_parution, durees, positions, [plage.get("title") or "" for plage in plages],
+            {"liens": liens_ecoute.liens_de_relations(edition.get("relations")),
+             "groupe": (edition.get("release-group") or {}).get("id")})
+
+
+def liens_du_groupe(groupe):
+    """Liens d'écoute des éditions d'un album MusicBrainz (la version numérique les porte le plus souvent)."""
+    reponse = appeler("release", {"release-group": groupe, "inc": "url-rels", "limit": 100})
+    liens = {}
+    for edition in (reponse or {}).get("releases", []):
+        for plateforme, adresse in liens_ecoute.liens_de_relations(edition.get("relations")).items():
+            liens.setdefault(plateforme, adresse)
+    return liens
+
+
+def chercher_liens_ecoute(infos, codes_barres, precedents):
+    """
+    Liens d'écoute d'un disque ({"qobuz": …, "apple": …} ou None) : ceux de l'édition MusicBrainz, puis
+    ceux du même album, puis par le code-barre. Un lien déjà trouvé lors d'une synchro précédente est gardé.
+    """
+    liens = dict((infos or {}).get("liens") or {})
+    if liens_ecoute.manquantes(liens) and (infos or {}).get("groupe"):
+        try:
+            for plateforme, adresse in liens_du_groupe(infos["groupe"]).items():
+                liens.setdefault(plateforme, adresse)
+        except (urllib.error.URLError, ValueError, OSError) as erreur:
+            print("  Liens d'écoute de l'album %s non lus (%s)" % (infos["groupe"], erreur))
+    for plateforme, adresse in (precedents or {}).items():
+        liens.setdefault(plateforme, adresse)
+    if liens_ecoute.manquantes(liens):
+        liens = liens_ecoute.completer_par_code_barre(liens, codes_barres)
+    return liens or None
 
 
 def en_https(adresse):
@@ -772,7 +812,7 @@ def lire_disques_manuels(plages, manuel):
         details[str(cd)] = {"reference": reference, "release": release, "titre": titre, "plages_mb": 0}
         if not release or not str(cd).isdigit():
             continue
-        oeuvres_mb, annees_mb, _, durees_mb, positions_mb, _ = lire_edition_mb(release)
+        oeuvres_mb, annees_mb, _, durees_mb, positions_mb, _, _ = lire_edition_mb(release)
         images = lire_images(release)   # la pochette d'abord
         details[str(cd)]["image"] = {k: v for k, v in images[0].items() if k != "type"} if images else None
         rangs = [i for i, (d, _) in enumerate(positions_mb or []) if d == support]
@@ -835,6 +875,8 @@ def a_chercher(entree, nb_plages, sans_annee=False, meme_position=False, sans_du
         return True  # compilation : on lit en plus les artistes de l'enregistrement de chaque plage
     if version < 15 and entree.get("oeuvres"):
         return True  # œuvre entière + mouvement sur un même enregistrement : on garde désormais le mouvement
+    if version < 16:
+        return True  # liens d'écoute (Qobuz, Apple Music) : toutes les éditions sont revues
     age = (date.today() - date.fromisoformat(entree["maj"])).days
     return age >= JOURS_AVANT_RAFRAICHISSEMENT
 
@@ -842,8 +884,8 @@ def a_chercher(entree, nb_plages, sans_annee=False, meme_position=False, sans_du
 def chercher_automatiquement(release_id, master_id, plages, codes_barres, nb_plages, precedente):
     """Recherche automatique d'un disque sur MusicBrainz : renvoie son entrée du cache."""
     identifiant, methode = trouver_edition(release_id, master_id, nb_plages, codes_barres)
-    oeuvres, annees, annee_parution, durees, positions, titres = (
-        lire_edition_mb(identifiant) if identifiant else (None, None, None, None, None, None))
+    oeuvres, annees, annee_parution, durees, positions, titres, infos = (
+        lire_edition_mb(identifiant) if identifiant else (None, None, None, None, None, None, None))
     images = lire_images(identifiant) if methode in METHODES_EXACTES else []
     # Tracklist Discogs trop sommaire (une plage par disque) et édition exacte : on prend celle de
     # MusicBrainz. Une fois choisie, elle reste, même si la tracklist Discogs est complétée ensuite.
@@ -870,6 +912,9 @@ def chercher_automatiquement(release_id, master_id, plages, codes_barres, nb_pla
         "annee_parution": annee_parution if methode in METHODES_EXACTES else None,
         # Durées des plages : seulement pour l'édition exacte (une réédition peut avoir d'autres durées).
         "durees": durees if methode in METHODES_EXACTES and durees and any(durees) else None,
+        # Liens d'écoute : aussi pour une édition trouvée par l'album (même album, même enregistrement
+        # le plus souvent) et, par le code-barre, pour un disque absent de MusicBrainz.
+        "liens_ecoute": chercher_liens_ecoute(infos, codes_barres, precedente.get("liens_ecoute")),
     }
     if plages_mb:
         entree["plages"] = plages_mb

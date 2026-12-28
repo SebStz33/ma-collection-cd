@@ -131,6 +131,7 @@ const etat = {
   avecOeuvres: false,
   oeuvresIncompletes: false,
   avecFavoris: false,
+  avecEcoute: false,        // édition avec un lien d'écoute (Qobuz ou Apple Music)
   statut: "",               // "" (tous), "À écouter", "Favori"…, ou SANS_STATUT
   enregistrement: "",       // "" (tous), "Live", "Live et Studio", "Studio"…
   ajoutJours: null,         // 7 ou 30 : éditions ajoutées ces derniers jours (clic dans les statistiques)
@@ -143,7 +144,7 @@ const FILTRES_SEULS_VIDES = {
   categorie: "", genre: "", style: "", format: "", label: "", anneeMin: null, anneeMax: null,
   enregMin: null, enregMax: null,
   localisation: "", double: false, avecNotes: false, correspondanceMB: "", avecOeuvres: false, oeuvresIncompletes: false,
-  avecFavoris: false,
+  avecFavoris: false, avecEcoute: false,
   statut: "", enregistrement: "", ajoutJours: null, oeuvre: null,
 };
 // Recherche et filtres remis à zéro (clic dans l'index).
@@ -263,6 +264,15 @@ function estAdresseWeb(adresse) {
 
 function creerLien(adresse, texte) {
   return creer("a", { href: adresse, target: "_blank", rel: "noopener", texte: texte || adresse });
+}
+
+// Plateformes d'écoute en ligne, dans l'ordre d'affichage (liens trouvés par la synchro : scripts/liens_ecoute.py).
+const PLATEFORMES_ECOUTE = [["qobuz", "Qobuz"], ["apple", "Apple Music"]];
+
+/** Liens d'écoute de l'édition : [[nom de la plateforme, adresse]…], vide s'il n'y en a pas. */
+function liensEcoute(edition) {
+  const liens = edition.liens_ecoute || {};
+  return PLATEFORMES_ECOUTE.filter(([cle]) => /^https:\/\//.test(liens[cle] || "")).map(([cle, nom]) => [nom, liens[cle]]);
 }
 
 /**
@@ -817,6 +827,7 @@ function remplirFiltres() {
   libelleCase("filtre-oeuvres", "Avec œuvres identifiées", (e) => e.oeuvres.size > 0);
   libelleCase("filtre-oeuvres-incompletes", "Œuvres incomplètes", oeuvresIncompletes);
   libelleCase("filtre-favoris", "Avec pistes favorites", (e) => e.favoris.size > 0);
+  libelleCase("filtre-ecoute", "Avec lien d'écoute", (e) => liensEcoute(e).length > 0);
 
   // Les labels sont nombreux : liste de suggestions pour la saisie.
   const labels = [...compter(editions, EXTRACTEURS.label).keys()].sort(comparerTextes);
@@ -859,6 +870,7 @@ function lireControles() {
   etat.avecOeuvres = $("filtre-oeuvres").checked;
   etat.oeuvresIncompletes = $("filtre-oeuvres-incompletes").checked;
   etat.avecFavoris = $("filtre-favoris").checked;
+  etat.avecEcoute = $("filtre-ecoute").checked;
   etat.statut = $("filtre-statut").value;
   etat.enregistrement = $("filtre-enregistrement").value;
 }
@@ -884,6 +896,7 @@ function ecrireControles() {
   $("filtre-oeuvres").checked = etat.avecOeuvres;
   $("filtre-oeuvres-incompletes").checked = etat.oeuvresIncompletes;
   $("filtre-favoris").checked = etat.avecFavoris;
+  $("filtre-ecoute").checked = etat.avecEcoute;
   $("filtre-statut").value = etat.statut;
   $("filtre-enregistrement").value = etat.enregistrement;
   // Les croix ✕ suivent les valeurs écrites par le code.
@@ -893,7 +906,7 @@ function ecrireControles() {
 function nombreDeFiltresActifs() {
   return [etat.categorie, etat.genre, etat.style, etat.format, etat.label, etat.anneeMin, etat.anneeMax,
           etat.enregMin, etat.enregMax, etat.localisation, etat.double, etat.avecNotes, etat.correspondanceMB, etat.avecOeuvres, etat.oeuvresIncompletes,
-          etat.avecFavoris, etat.statut, etat.enregistrement, etat.ajoutJours, etat.oeuvre].filter(Boolean).length;
+          etat.avecFavoris, etat.avecEcoute, etat.statut, etat.enregistrement, etat.ajoutJours, etat.oeuvre].filter(Boolean).length;
 }
 
 /**
@@ -1087,6 +1100,7 @@ function correspond(edition) {
   if (etat.avecOeuvres && !edition.oeuvres.size) return false;
   if (etat.oeuvresIncompletes && !oeuvresIncompletes(edition)) return false;
   if (etat.avecFavoris && !edition.favoris.size) return false;
+  if (etat.avecEcoute && !liensEcoute(edition).length) return false;
   if (etat.statut && (edition.statut || SANS_STATUT) !== etat.statut) return false;
   if (etat.enregistrement && edition.enregistrement !== etat.enregistrement) return false;
   if (etat.oeuvre && !edition.oeuvres.has(etat.oeuvre.id)) return false;
@@ -3135,6 +3149,10 @@ function ouvrirFiche(edition, { position = null } = {}) {
       : edition.statut || edition.favoris.size ? creer("p", { classe: "boutons-fiche" },
         edition.statut ? creer("span", { classe: "etiquette-statut", texte: libelleStatut(edition.statut) }) : null,
         coeursDeLaFiche(edition)) : null,
+    // « Écouter » : un bouton par plateforme (sur iPhone, le lien ouvre l'appli Qobuz ou Musique).
+    liensEcoute(edition).length ? creer("p", { classe: "liens-ecoute" }, creer("span", { classe: "discret", texte: "Écouter" }),
+      liensEcoute(edition).map(([nom, adresse]) => creer("a", { classe: "bouton-ecoute", href: adresse, target: "_blank",
+        rel: "noopener", texte: nom + " ↗" }))) : null,
     creer("dl", {}, informations.map(([terme, valeur]) => [creer("dt", { texte: terme }), creer("dd", {}, valeur)])),
     edition.descriptions.length ? [
       creer("h3", { texte: "Description" }),
@@ -5688,7 +5706,7 @@ function brancherEvenements() {
   for (const id of ["role-recherche", "tri", "filtre-categorie", "filtre-genre", "filtre-style", "filtre-format",
                     "filtre-label", "filtre-annee-min", "filtre-annee-max", "filtre-enreg-min", "filtre-enreg-max", "filtre-localisation", "filtre-double",
                     "filtre-notes", "filtre-musicbrainz", "filtre-oeuvres", "filtre-oeuvres-incompletes", "filtre-favoris",
-                    "filtre-statut", "filtre-enregistrement"]) {
+                    "filtre-ecoute", "filtre-statut", "filtre-enregistrement"]) {
     $(id).addEventListener("change", () => { lireControles(); afficher(); });
   }
   $("filtre-label").addEventListener("input", () => { lireControles(); afficher(); });
