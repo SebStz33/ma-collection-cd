@@ -568,6 +568,8 @@ def construire_disque(element, champs_perso, dossiers, details, entree_mb):
     disque["musicbrainz"] = (
         "https://musicbrainz.org/release/%s" % entree_mb["release"] if entree_mb.get("release") else None
     )
+    # Liens d'écoute {"qobuz": adresse, "apple": adresse} ou None (voir liens_ecoute.py).
+    disque["liens_ecoute"] = entree_mb.get("liens_ecoute") or None
     # Comment l'édition a été trouvée : "edition", "code_barre", "album", "aucune" (None : pas encore cherché).
     disque["musicbrainz_methode"] = entree_mb.get("methode")
     # Rattachement manuel disque par disque : {"1": {"release", "titre", "plages_mb", "plages_discogs", "reliees"}}.

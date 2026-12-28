@@ -1,6 +1,6 @@
 # Mémo technique : ma collection de CD
 
-> À jour au 16/12/2026 (Service Worker v112, lots « copier le code-barre et le n° Discogs » et « parties favorites »).
+> À jour au 28/12/2026 (Service Worker v113, lot « liens d'écoute Qobuz et Apple Music »).
 > Si ces numéros ne correspondent plus au code, le mémo est en retard : le mettre à jour dans la même PR.
 
 Ce mémo explique le fonctionnement de l'outil et les gestes à faire. Il ne décrit pas l'utilisation
@@ -31,6 +31,7 @@ Discogs (ma collection, mes champs perso)        MusicBrainz (œuvres, pochettes
 |---|---|---|
 | `scripts/sync.py` | La synchro : lit Discogs, appelle MusicBrainz, écrit `data/collection.json` | Claude (code) |
 | `scripts/musicbrainz.py` | La recherche MusicBrainz : œuvres, pochettes, compositeurs, durées, années | Claude (code) |
+| `scripts/liens_ecoute.py` | Liens d'écoute Qobuz et Apple Music (MusicBrainz, puis code-barre) | Claude (code) |
 | `scripts/annees.py` | Calcule les années d'enregistrement, écrit le rapport des années | Claude (code) |
 | `scripts/proposer_rattachements.py` | Propose les disques MusicBrainz des CD d'un coffret (partie 3) | Claude (code) |
 | `scripts/test_musicbrainz.py` | Ancien test de correspondance, ne modifie rien | Claude (code) |
@@ -85,7 +86,7 @@ données sur le Mac.
 
 - Les **nouveaux disques**, et les fiches Discogs de plus de **30 jours** (`JOURS_AVANT_RAFRAICHISSEMENT`).
 - Sur MusicBrainz, seulement ce qui n'a pas encore été trouvé, sauf si l'on augmente `VERSION_RECHERCHE`
-  dans `musicbrainz.py` (14 aujourd'hui). Dans ce cas, toute la collection est recherchée une fois de plus,
+  dans `musicbrainz.py` (16 aujourd'hui). Dans ce cas, toute la collection est recherchée une fois de plus,
   ce qui prend une vingtaine de minutes.
 
 ### Les options du script
@@ -116,6 +117,18 @@ Pour chaque édition, `musicbrainz.py` cherche la parution MusicBrainz correspon
 par le master, par le code-barres…). Elle en tire les œuvres, les compositeurs, la pochette (Cover Art Archive),
 les années d'enregistrement, les durées (si Discogs n'en a pas) et « Live » d'après les notes.
 Dans un coffret, chaque plage est rapprochée par n° de CD et de plage, ou par intitulé.
+Quand un enregistrement est relié à plusieurs œuvres, le mouvement (œuvre qui a une « parente ») passe avant
+l'œuvre entière ; pour un pot-pourri de pièces distinctes, c'est la première (`oeuvre_de_plage`).
+
+### Les liens d'écoute (Qobuz, Apple Music)
+
+`liens_ecoute.py` donne à chaque édition au plus un lien Qobuz et un lien Apple Music (bloc « Écouter » de la fiche,
+filtre « Avec lien d'écoute »). Ordre : les liens de la parution MusicBrainz, sinon ceux des autres parutions du même
+album (la version numérique les porte presque toujours, la parution CD rarement), sinon par le code-barre Discogs :
+service public d'Apple (iTunes Lookup) ; pour Qobuz, numéro d'album = code-barre sur 14 chiffres sans le chiffre de
+contrôle, gardé seulement si la page Qobuz répond. Seuls les liens MusicBrainz de type « streaming » comptent (pas
+« purchase for download ») et une page boutique est ramenée au lecteur (même numéro). Un lien trouvé est gardé
+d'une synchro à l'autre (`liens_ecoute` dans `data/musicbrainz.json` et `data/collection.json`).
 
 ### Le rattachement manuel, CD par CD
 
