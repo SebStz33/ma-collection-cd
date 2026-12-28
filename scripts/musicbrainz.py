@@ -76,7 +76,9 @@ DISQUES_PAR_SYNCHRO = 200
 # Version 14 : rôle de chaque interprète (instrument, voix, direction) ; mêmes éditions revues.
 # (La tracklist MusicBrainz pour une tracklist Discogs trop sommaire, voir tracklist_sommaire, n'a pas
 #  demandé de nouvelle version : un seul disque concerné, relu avec --relire.)
-VERSION_RECHERCHE = 14
+# Version 15 : enregistrement relié à la fois à l'œuvre entière et à un mouvement : on garde le mouvement
+#              (voir oeuvre_de_plage) ; seules les éditions trouvées avec œuvres sont revues.
+VERSION_RECHERCHE = 15
 
 # Au-delà de ce nombre d'enregistrements, le serveur MusicBrainz ne renvoie plus les relations (œuvres,
 # dates) dans la lecture d'une édition, pour ne pas saturer : on les lit alors par paquets de 100.
@@ -199,6 +201,12 @@ def trouver_edition(release_id, master_id, nb_plages, codes_barres=()):
 # Œuvres des plages
 # ---------------------------------------------------------------------------
 
+def a_une_parente(oeuvre):
+    """Vrai si cette œuvre MusicBrainz est une partie d'une autre (relation « parts » vers l'arrière)."""
+    return any(r.get("type") == "parts" and r.get("direction") == "backward" and r.get("work")
+               for r in oeuvre.get("relations", []))
+
+
 def oeuvre_de_plage(plage_mb):
     """
     Œuvre jouée sur une plage MusicBrainz :
@@ -208,7 +216,10 @@ def oeuvre_de_plage(plage_mb):
     oeuvres = [r["work"] for r in relations if r.get("type") == "performance" and r.get("work")]
     if not oeuvres:
         return None
-    oeuvre = oeuvres[0]  # un pot-pourri peut en avoir plusieurs : on garde la première
+    # Plusieurs œuvres : un mouvement (une œuvre qui a une parente) passe avant l'œuvre entière, quand
+    # l'enregistrement est relié aux deux (« Liturgie, op. 31 » partiel + « Liturgie, op. 31 : II. ... »).
+    # Sinon (pot-pourri de pièces distinctes), on garde la première, comme avant.
+    oeuvre = next((o for o in oeuvres if a_une_parente(o)), oeuvres[0])
     # Compositeurs ; à défaut (fréquent pour une chanson), auteurs-compositeurs (« writer »).
     noms = {"composer": [], "writer": []}
     parente = None
@@ -822,6 +833,8 @@ def a_chercher(entree, nb_plages, sans_annee=False, meme_position=False, sans_du
         return True  # trouvé sans œuvres : l'association par position (CD + plage) peut aider
     if version < 14 and compilation and entree.get("oeuvres"):
         return True  # compilation : on lit en plus les artistes de l'enregistrement de chaque plage
+    if version < 15 and entree.get("oeuvres"):
+        return True  # œuvre entière + mouvement sur un même enregistrement : on garde désormais le mouvement
     age = (date.today() - date.fromisoformat(entree["maj"])).days
     return age >= JOURS_AVANT_RAFRAICHISSEMENT
 

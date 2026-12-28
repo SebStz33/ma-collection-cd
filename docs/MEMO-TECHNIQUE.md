@@ -85,7 +85,7 @@ données sur le Mac.
 
 - Les **nouveaux disques**, et les fiches Discogs de plus de **30 jours** (`JOURS_AVANT_RAFRAICHISSEMENT`).
 - Sur MusicBrainz, seulement ce qui n'a pas encore été trouvé, sauf si l'on augmente `VERSION_RECHERCHE`
-  dans `musicbrainz.py` (14 aujourd'hui). Dans ce cas, toute la collection est recherchée une fois de plus,
+  dans `musicbrainz.py` (15 aujourd'hui). Dans ce cas, toute la collection est recherchée une fois de plus,
   ce qui prend une vingtaine de minutes.
 
 ### Les options du script
@@ -116,6 +116,8 @@ Pour chaque édition, `musicbrainz.py` cherche la parution MusicBrainz correspon
 par le master, par le code-barres…). Elle en tire les œuvres, les compositeurs, la pochette (Cover Art Archive),
 les années d'enregistrement, les durées (si Discogs n'en a pas) et « Live » d'après les notes.
 Dans un coffret, chaque plage est rapprochée par n° de CD et de plage, ou par intitulé.
+Quand un enregistrement est relié à plusieurs œuvres, le mouvement (œuvre qui a une « parente ») passe avant
+l'œuvre entière ; pour un pot-pourri de pièces distinctes, c'est la première (`oeuvre_de_plage`).
 
 ### Le rattachement manuel, CD par CD
 
