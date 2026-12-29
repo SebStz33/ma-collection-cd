@@ -1,10 +1,10 @@
 Rapport des années d'enregistrement et des disques live, le 2026-12-29
 
-Sources des années d'enregistrement (607 éditions) :
-  saisie manuelle                    133
-  MB sur édition exacte              311
+Sources des années d'enregistrement (608 éditions) :
+  saisie manuelle                    134
+  MB sur édition exacte              312
   MB sur autre édition de l'album    13
-  notes Discogs                      51
+  notes Discogs                      50
   titre                              3
   « à trouver »                      0
   aucune année                       96
@@ -82,9 +82,6 @@ Jeanne Lee — Conspiracy (édition 27185319)
 
 Johann Sebastian Bach, Andreas Scholl, Barbara Schlick, Christoph Prégardien, Gotthold Schwarz, Concerto Vocale Leipzig, Ensemble Baroque De Limoges, Christophe Coin — Cantatas (édition 4780223)
     1993   « Recorded in November 1993 in the church of Ponitz (Thuringen, Germany) »
-
-Johann Sebastian Bach, Barbara Schlick, Andreas Scholl, Christoph Prégardien, Gotthold Schwarz, Ensemble Baroque De Limoges, Concerto Vocale Leipzig, Christophe Coin — Cantates BWV 180, 49, 115 (édition 4748253)
-    1993   « Recorded at Ponitz Church (Thüringen - Germany) in November 1993 »
 
 Johann Sebastian Bach, André Isoir — L'Art De La Fugue (édition 8049334)
     1999   « Enregistrement de 1999 »
