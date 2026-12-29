@@ -8550,12 +8550,15 @@
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-12-01",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1033129165"
+  },
+  "maj": "2026-12-29",
   "methode": "aucune",
   "nb_plages": 27,
   "oeuvres": null,
   "release": null,
-  "version": 14
+  "version": 16
  },
  "10602519": {
   "annee_parution": 2001,
@@ -16340,7 +16343,10 @@
     "url": "https://coverartarchive.org/release/18f09927-9554-495d-b383-fcc6d6fe11a2/22006347015-1200.jpg"
    }
   ],
-  "maj": "2026-12-27",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/416136803"
+  },
+  "maj": "2026-12-29",
   "manuel": {
    "1": "https://musicbrainz.org/release/18f09927-9554-495d-b383-fcc6d6fe11a2"
   },
@@ -16443,7 +16449,7 @@
    null
   ],
   "release": "18f09927-9554-495d-b383-fcc6d6fe11a2",
-  "version": 14
+  "version": 16
  },
  "1158558": {
   "annee_parution": 1998,
@@ -20507,12 +20513,13 @@
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-12-01",
+  "liens_ecoute": null,
+  "maj": "2026-12-29",
   "methode": "aucune",
   "nb_plages": 9,
   "oeuvres": null,
   "release": null,
-  "version": 14
+  "version": 16
  },
  "12515270": {
   "annee_parution": null,
@@ -43710,7 +43717,10 @@
     "url": "https://coverartarchive.org/release/550e22fb-cc0f-4b46-99ca-4c8c9587f8f6/39162410611-1200.jpg"
    }
   ],
-  "maj": "2026-11-28",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1440636097"
+  },
+  "maj": "2026-12-29",
   "methode": "code_barre",
   "nb_plages": 7,
   "oeuvres": [
@@ -43775,7 +43785,7 @@
    null
   ],
   "release": "550e22fb-cc0f-4b46-99ca-4c8c9587f8f6",
-  "version": 14
+  "version": 16
  },
  "13053502": {
   "annee_parution": 1995,
@@ -74526,12 +74536,13 @@
     "url": "https://coverartarchive.org/release/7c0cda80-e5b9-4a33-bbaa-6ceb9b777197/24380527656-1200.jpg"
    }
   ],
-  "maj": "2026-12-01",
+  "liens_ecoute": null,
+  "maj": "2026-12-29",
   "methode": "edition",
   "nb_plages": 10,
   "oeuvres": null,
   "release": "7c0cda80-e5b9-4a33-bbaa-6ceb9b777197",
-  "version": 14
+  "version": 16
  },
  "14748908": {
   "annee_parution": 2003,
@@ -78295,12 +78306,13 @@
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-12-01",
+  "liens_ecoute": null,
+  "maj": "2026-12-29",
   "methode": "aucune",
   "nb_plages": 28,
   "oeuvres": null,
   "release": null,
-  "version": 14
+  "version": 16
  },
  "16003225": {
   "annee_parution": 2010,
@@ -83449,7 +83461,11 @@
     "url": "https://coverartarchive.org/release/da0cca22-ddb1-4b5b-8021-cae686c37675/16942169182-500.jpg"
    }
   ],
-  "maj": "2026-11-29",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1641780996",
+   "qobuz": "https://open.qobuz.com/album/b0cksdkfprljb"
+  },
+  "maj": "2026-12-29",
   "methode": "edition",
   "nb_plages": 9,
   "oeuvres": [
@@ -83748,7 +83764,7 @@
    }
   ],
   "release": "da0cca22-ddb1-4b5b-8021-cae686c37675",
-  "version": 14
+  "version": 16
  },
  "1832455": {
   "annee_parution": 2003,
@@ -91736,29 +91752,29 @@
    },
    "14": {
     "image": {
-     "miniature": "https://coverartarchive.org/release/d84a925d-940e-3315-979b-ee562856e677/16803757522-250.jpg",
-     "original": "https://coverartarchive.org/release/d84a925d-940e-3315-979b-ee562856e677/16803757522.jpg",
-     "url": "https://coverartarchive.org/release/d84a925d-940e-3315-979b-ee562856e677/16803757522-1200.jpg"
+     "miniature": "https://coverartarchive.org/release/e093e379-1ad5-4c3b-bc1e-b19282108e33/6725571841-250.jpg",
+     "original": "https://coverartarchive.org/release/e093e379-1ad5-4c3b-bc1e-b19282108e33/6725571841.jpg",
+     "url": "https://coverartarchive.org/release/e093e379-1ad5-4c3b-bc1e-b19282108e33/6725571841-1200.jpg"
     },
     "plages_discogs": 18,
     "plages_mb": 18,
-    "reference": "https://musicbrainz.org/release/d84a925d-940e-3315-979b-ee562856e677#1",
-    "release": "d84a925d-940e-3315-979b-ee562856e677",
+    "reference": "https://musicbrainz.org/release/e093e379-1ad5-4c3b-bc1e-b19282108e33#1",
+    "release": "e093e379-1ad5-4c3b-bc1e-b19282108e33",
     "reliees": 18,
-    "titre": "6 Suiten für Violoncello solo, BWV 1007–1012"
+    "titre": "Six Suites for Solo Cello"
    },
    "15": {
     "image": {
-     "miniature": "https://coverartarchive.org/release/d84a925d-940e-3315-979b-ee562856e677/16803757522-250.jpg",
-     "original": "https://coverartarchive.org/release/d84a925d-940e-3315-979b-ee562856e677/16803757522.jpg",
-     "url": "https://coverartarchive.org/release/d84a925d-940e-3315-979b-ee562856e677/16803757522-1200.jpg"
+     "miniature": "https://coverartarchive.org/release/e093e379-1ad5-4c3b-bc1e-b19282108e33/6725571841-250.jpg",
+     "original": "https://coverartarchive.org/release/e093e379-1ad5-4c3b-bc1e-b19282108e33/6725571841.jpg",
+     "url": "https://coverartarchive.org/release/e093e379-1ad5-4c3b-bc1e-b19282108e33/6725571841-1200.jpg"
     },
     "plages_discogs": 18,
     "plages_mb": 18,
-    "reference": "https://musicbrainz.org/release/d84a925d-940e-3315-979b-ee562856e677#2",
-    "release": "d84a925d-940e-3315-979b-ee562856e677",
+    "reference": "https://musicbrainz.org/release/e093e379-1ad5-4c3b-bc1e-b19282108e33#2",
+    "release": "e093e379-1ad5-4c3b-bc1e-b19282108e33",
     "reliees": 18,
-    "titre": "6 Suiten für Violoncello solo, BWV 1007–1012"
+    "titre": "Six Suites for Solo Cello"
    },
    "16": {
     "image": {
@@ -92608,42 +92624,42 @@
    84000,
    163000,
    213000,
-   170000,
-   258000,
-   165000,
-   201000,
-   208000,
-   129000,
-   206000,
-   206000,
-   126000,
-   258000,
-   197000,
-   157000,
-   223000,
-   239000,
-   191000,
+   171000,
+   258666,
+   165160,
+   200840,
+   208493,
+   127333,
+   224000,
+   239506,
+   189666,
    300000,
-   235000,
-   196000,
-   256000,
-   272000,
-   226000,
-   307000,
-   306000,
-   168000,
-   421000,
+   234333,
+   200160,
+   420666,
    275000,
+   125000,
+   208333,
+   304840,
+   152560,
+   210160,
+   206173,
    126000,
-   209000,
-   305000,
-   163000,
-   301000,
-   343000,
-   229000,
-   227000,
-   278000,
-   245000,
+   257000,
+   196160,
+   161506,
+   256160,
+   272000,
+   225173,
+   306333,
+   306160,
+   168173,
+   302333,
+   343666,
+   230000,
+   227160,
+   279173,
+   244666,
    502000,
    125373,
    164293,
@@ -96471,15 +96487,16 @@
     "url": "https://coverartarchive.org/release/3848dbd0-0aea-4ac6-bd72-4d0c19995c37/17260048885-1200.jpg"
    }
   ],
-  "maj": "2026-12-11",
+  "liens_ecoute": null,
+  "maj": "2026-12-29",
   "manuel": {
    "1": "https://musicbrainz.org/release/2331d5ea-33e1-495d-a1c9-e5a93a0e20e2",
    "10": "https://musicbrainz.org/release/f37613e1-e088-42a9-b9eb-32e55e8e1b6e",
    "11": "https://musicbrainz.org/release/77a89b0e-1abe-44c3-ae3f-a8d0fc5a1aee",
    "12": "https://musicbrainz.org/release/dcf579c4-ff00-4c64-8bd0-7424eca6b417",
    "13": "https://musicbrainz.org/release/1b98c7d7-17fe-418e-a2e5-e655d8080676#2",
-   "14": "https://musicbrainz.org/release/d84a925d-940e-3315-979b-ee562856e677#1",
-   "15": "https://musicbrainz.org/release/d84a925d-940e-3315-979b-ee562856e677#2",
+   "14": "https://musicbrainz.org/release/e093e379-1ad5-4c3b-bc1e-b19282108e33#1",
+   "15": "https://musicbrainz.org/release/e093e379-1ad5-4c3b-bc1e-b19282108e33#2",
    "16": "https://musicbrainz.org/release/1dc31c6b-0681-427e-a540-7a00dce9dc2a",
    "17": "https://musicbrainz.org/release/59d10a4c-4ef6-443f-9616-f56744e92250",
    "18": "https://musicbrainz.org/release/06ecbd9a-0199-4e65-be63-7b7e903aa08f#1",
@@ -100114,96 +100131,6 @@
      "Pierre Fournier"
     ],
     "compositeur": "Johann Sebastian Bach",
-    "id": "c41d8e8f-b674-3df4-a02b-d50c942a98c8",
-    "parente": {
-     "id": "962293a0-9d0b-4978-9266-b143c090f511",
-     "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008"
-    },
-    "roles": {
-     "Pierre Fournier": "cello"
-    },
-    "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008: I. Prélude"
-   },
-   {
-    "artistes": [
-     "Pierre Fournier"
-    ],
-    "compositeur": "Johann Sebastian Bach",
-    "id": "cf2249c8-6b0d-3e73-b788-e76c203be13a",
-    "parente": {
-     "id": "962293a0-9d0b-4978-9266-b143c090f511",
-     "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008"
-    },
-    "roles": {
-     "Pierre Fournier": "cello"
-    },
-    "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008: II. Allemande"
-   },
-   {
-    "artistes": [
-     "Pierre Fournier"
-    ],
-    "compositeur": "Johann Sebastian Bach",
-    "id": "2de889d5-bb3b-3539-b1c3-5df2c6873406",
-    "parente": {
-     "id": "962293a0-9d0b-4978-9266-b143c090f511",
-     "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008"
-    },
-    "roles": {
-     "Pierre Fournier": "cello"
-    },
-    "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008: III. Courante"
-   },
-   {
-    "artistes": [
-     "Pierre Fournier"
-    ],
-    "compositeur": "Johann Sebastian Bach",
-    "id": "55776b45-fec3-34aa-ac9a-0e19309a9b11",
-    "parente": {
-     "id": "962293a0-9d0b-4978-9266-b143c090f511",
-     "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008"
-    },
-    "roles": {
-     "Pierre Fournier": "cello"
-    },
-    "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008: IV. Sarabande"
-   },
-   {
-    "artistes": [
-     "Pierre Fournier"
-    ],
-    "compositeur": "Johann Sebastian Bach",
-    "id": "346b7f0d-d10a-3afb-95b1-5001621633c9",
-    "parente": {
-     "id": "962293a0-9d0b-4978-9266-b143c090f511",
-     "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008"
-    },
-    "roles": {
-     "Pierre Fournier": "cello"
-    },
-    "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008: V. Menuet I & II"
-   },
-   {
-    "artistes": [
-     "Pierre Fournier"
-    ],
-    "compositeur": "Johann Sebastian Bach",
-    "id": "18a262ef-6f71-349d-8226-20c067b4a771",
-    "parente": {
-     "id": "962293a0-9d0b-4978-9266-b143c090f511",
-     "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008"
-    },
-    "roles": {
-     "Pierre Fournier": "cello"
-    },
-    "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008: VI. Gigue"
-   },
-   {
-    "artistes": [
-     "Pierre Fournier"
-    ],
-    "compositeur": "Johann Sebastian Bach",
     "id": "0d35af7e-073a-3c80-ae7f-e5eafb4e7765",
     "parente": {
      "id": "5579d9b9-b9d5-406f-83f5-dc082deef319",
@@ -100294,96 +100221,6 @@
      "Pierre Fournier"
     ],
     "compositeur": "Johann Sebastian Bach",
-    "id": "40c64c25-82c6-3b4e-ad34-e5f0a2421273",
-    "parente": {
-     "id": "d2b7d326-2885-4344-ad9a-779ea3fc97c3",
-     "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010"
-    },
-    "roles": {
-     "Pierre Fournier": "cello"
-    },
-    "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010: I. Prélude"
-   },
-   {
-    "artistes": [
-     "Pierre Fournier"
-    ],
-    "compositeur": "Johann Sebastian Bach",
-    "id": "83588d1b-6caf-357a-b39e-987a669f317e",
-    "parente": {
-     "id": "d2b7d326-2885-4344-ad9a-779ea3fc97c3",
-     "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010"
-    },
-    "roles": {
-     "Pierre Fournier": "cello"
-    },
-    "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010: II. Allemande"
-   },
-   {
-    "artistes": [
-     "Pierre Fournier"
-    ],
-    "compositeur": "Johann Sebastian Bach",
-    "id": "a7089ab5-ad0c-3092-a2ba-20a1942d2155",
-    "parente": {
-     "id": "d2b7d326-2885-4344-ad9a-779ea3fc97c3",
-     "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010"
-    },
-    "roles": {
-     "Pierre Fournier": "cello"
-    },
-    "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010: III. Courante"
-   },
-   {
-    "artistes": [
-     "Pierre Fournier"
-    ],
-    "compositeur": "Johann Sebastian Bach",
-    "id": "4e12d222-f4f4-38f2-8a43-e12b7ab2170b",
-    "parente": {
-     "id": "d2b7d326-2885-4344-ad9a-779ea3fc97c3",
-     "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010"
-    },
-    "roles": {
-     "Pierre Fournier": "cello"
-    },
-    "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010: IV. Sarabande"
-   },
-   {
-    "artistes": [
-     "Pierre Fournier"
-    ],
-    "compositeur": "Johann Sebastian Bach",
-    "id": "dccf7850-b88c-368d-a229-b753304221f6",
-    "parente": {
-     "id": "d2b7d326-2885-4344-ad9a-779ea3fc97c3",
-     "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010"
-    },
-    "roles": {
-     "Pierre Fournier": "cello"
-    },
-    "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010: V. Bourrées I & II"
-   },
-   {
-    "artistes": [
-     "Pierre Fournier"
-    ],
-    "compositeur": "Johann Sebastian Bach",
-    "id": "b3c01d8a-ebe2-3b6d-9398-12cbff05f96b",
-    "parente": {
-     "id": "d2b7d326-2885-4344-ad9a-779ea3fc97c3",
-     "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010"
-    },
-    "roles": {
-     "Pierre Fournier": "cello"
-    },
-    "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010: VI. Gigue"
-   },
-   {
-    "artistes": [
-     "Pierre Fournier"
-    ],
-    "compositeur": "Johann Sebastian Bach",
     "id": "2c832650-fc9d-37ba-afec-b91fe5c3f255",
     "parente": {
      "id": "4f7a63a9-8eea-4b5a-a931-d1b92ab09e3b",
@@ -100468,6 +100305,186 @@
      "Pierre Fournier": "cello"
     },
     "titre": "Suite für Violoncello solo no. 5 c-Moll, BWV 1011: VI. Gigue"
+   },
+   {
+    "artistes": [
+     "Pierre Fournier"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "c41d8e8f-b674-3df4-a02b-d50c942a98c8",
+    "parente": {
+     "id": "962293a0-9d0b-4978-9266-b143c090f511",
+     "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008"
+    },
+    "roles": {
+     "Pierre Fournier": "cello"
+    },
+    "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008: I. Prélude"
+   },
+   {
+    "artistes": [
+     "Pierre Fournier"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "cf2249c8-6b0d-3e73-b788-e76c203be13a",
+    "parente": {
+     "id": "962293a0-9d0b-4978-9266-b143c090f511",
+     "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008"
+    },
+    "roles": {
+     "Pierre Fournier": "cello"
+    },
+    "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008: II. Allemande"
+   },
+   {
+    "artistes": [
+     "Pierre Fournier"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "2de889d5-bb3b-3539-b1c3-5df2c6873406",
+    "parente": {
+     "id": "962293a0-9d0b-4978-9266-b143c090f511",
+     "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008"
+    },
+    "roles": {
+     "Pierre Fournier": "cello"
+    },
+    "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008: III. Courante"
+   },
+   {
+    "artistes": [
+     "Pierre Fournier"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "55776b45-fec3-34aa-ac9a-0e19309a9b11",
+    "parente": {
+     "id": "962293a0-9d0b-4978-9266-b143c090f511",
+     "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008"
+    },
+    "roles": {
+     "Pierre Fournier": "cello"
+    },
+    "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008: IV. Sarabande"
+   },
+   {
+    "artistes": [
+     "Pierre Fournier"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "346b7f0d-d10a-3afb-95b1-5001621633c9",
+    "parente": {
+     "id": "962293a0-9d0b-4978-9266-b143c090f511",
+     "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008"
+    },
+    "roles": {
+     "Pierre Fournier": "cello"
+    },
+    "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008: V. Menuet I & II"
+   },
+   {
+    "artistes": [
+     "Pierre Fournier"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "18a262ef-6f71-349d-8226-20c067b4a771",
+    "parente": {
+     "id": "962293a0-9d0b-4978-9266-b143c090f511",
+     "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008"
+    },
+    "roles": {
+     "Pierre Fournier": "cello"
+    },
+    "titre": "Suite für Violoncello solo no. 2 d-Moll, BWV 1008: VI. Gigue"
+   },
+   {
+    "artistes": [
+     "Pierre Fournier"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "40c64c25-82c6-3b4e-ad34-e5f0a2421273",
+    "parente": {
+     "id": "d2b7d326-2885-4344-ad9a-779ea3fc97c3",
+     "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010"
+    },
+    "roles": {
+     "Pierre Fournier": "cello"
+    },
+    "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010: I. Prélude"
+   },
+   {
+    "artistes": [
+     "Pierre Fournier"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "83588d1b-6caf-357a-b39e-987a669f317e",
+    "parente": {
+     "id": "d2b7d326-2885-4344-ad9a-779ea3fc97c3",
+     "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010"
+    },
+    "roles": {
+     "Pierre Fournier": "cello"
+    },
+    "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010: II. Allemande"
+   },
+   {
+    "artistes": [
+     "Pierre Fournier"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "a7089ab5-ad0c-3092-a2ba-20a1942d2155",
+    "parente": {
+     "id": "d2b7d326-2885-4344-ad9a-779ea3fc97c3",
+     "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010"
+    },
+    "roles": {
+     "Pierre Fournier": "cello"
+    },
+    "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010: III. Courante"
+   },
+   {
+    "artistes": [
+     "Pierre Fournier"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "4e12d222-f4f4-38f2-8a43-e12b7ab2170b",
+    "parente": {
+     "id": "d2b7d326-2885-4344-ad9a-779ea3fc97c3",
+     "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010"
+    },
+    "roles": {
+     "Pierre Fournier": "cello"
+    },
+    "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010: IV. Sarabande"
+   },
+   {
+    "artistes": [
+     "Pierre Fournier"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "dccf7850-b88c-368d-a229-b753304221f6",
+    "parente": {
+     "id": "d2b7d326-2885-4344-ad9a-779ea3fc97c3",
+     "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010"
+    },
+    "roles": {
+     "Pierre Fournier": "cello"
+    },
+    "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010: V. Bourrées I & II"
+   },
+   {
+    "artistes": [
+     "Pierre Fournier"
+    ],
+    "compositeur": "Johann Sebastian Bach",
+    "id": "b3c01d8a-ebe2-3b6d-9398-12cbff05f96b",
+    "parente": {
+     "id": "d2b7d326-2885-4344-ad9a-779ea3fc97c3",
+     "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010"
+    },
+    "roles": {
+     "Pierre Fournier": "cello"
+    },
+    "titre": "Suite für Violoncello solo no. 4 Es-Dur, BWV 1010: VI. Gigue"
    },
    {
     "artistes": [
@@ -104036,14 +104053,17 @@
      "Berliner Philharmoniker",
      "Ferdinand Leitner"
     ],
-    "compositeur": "Wilhelm Kempff",
-    "id": "ec5b513b-fbb4-4de8-910a-d05230051115",
-    "parente": null,
+    "compositeur": "Ludwig van Beethoven",
+    "id": "60da45e9-2479-3b95-91ba-45d27ee14897",
+    "parente": {
+     "id": "2dd17c0c-8b35-41a3-b23d-e47786277fb4",
+     "titre": "Concerto for Piano and Orchestra no. 4 in G major, op. 58"
+    },
     "roles": {
      "Ferdinand Leitner": "conductor",
      "Wilhelm Kempff": "piano"
     },
-    "titre": "Cadenza for the First Movement of Beethoven's Piano Concerto no. 4 (op. 58)"
+    "titre": "Concerto for Piano and Orchestra no. 4 in G major, op. 58: I. Allegro moderato"
    },
    {
     "artistes": [
@@ -104844,13 +104864,16 @@
      "Семён Бычков"
     ],
     "compositeur": "Camille Saint‐Saëns",
-    "id": "5b85f17e-6098-4228-8b17-78b9e9272d67",
-    "parente": null,
+    "id": "7d078026-e006-3fe1-b5d2-2a865f82ccef",
+    "parente": {
+     "id": "7342dc65-b59b-448f-bfa3-7b8002e470d5",
+     "titre": "Le Carnaval des animaux"
+    },
     "roles": {
      "Mischa Maisky": "cello",
      "Семён Бычков": "conductor"
     },
-    "titre": "Le Carnaval des animaux: XIII. Le Cygne"
+    "titre": "Le Carnaval des animaux : XIII. Le Cygne"
    },
    {
     "artistes": [
@@ -110410,7 +110433,7 @@
    }
   ],
   "release": "3848dbd0-0aea-4ac6-bd72-4d0c19995c37",
-  "version": 14
+  "version": 16
  },
  "2073609": {
   "annee_parution": 1985,
@@ -111380,7 +111403,10 @@
     "url": "https://coverartarchive.org/release/6180d314-c1c0-4e1f-a579-69ec745fabe8/19940732418-1200.jpg"
    }
   ],
-  "maj": "2026-12-01",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1452519962"
+  },
+  "maj": "2026-12-29",
   "methode": "edition",
   "nb_plages": 20,
   "oeuvres": [
@@ -111714,7 +111740,7 @@
    }
   ],
   "release": "6180d314-c1c0-4e1f-a579-69ec745fabe8",
-  "version": 14
+  "version": 16
  },
  "21242365": {
   "annee_parution": 1989,
@@ -125047,7 +125073,8 @@
     "url": "https://coverartarchive.org/release/02b4b1ea-b059-48e7-867a-41f35c4a173c/36019537747-1200.jpg"
    }
   ],
-  "maj": "2026-12-01",
+  "liens_ecoute": null,
+  "maj": "2026-12-29",
   "methode": "edition",
   "nb_plages": 15,
   "oeuvres": [
@@ -125203,15 +125230,18 @@
      "Vladimir Mostovoy"
     ],
     "compositeur": "Сергей Васильевич Рахманинов",
-    "id": "b0d23c87-c845-4989-b2c6-38803fcee6db",
-    "parente": null,
+    "id": "92a1e1c4-df01-4d16-b9c2-eb06c54f8dd4",
+    "parente": {
+     "id": "b0d23c87-c845-4989-b2c6-38803fcee6db",
+     "titre": "Всенощное бдение, op. 37"
+    },
     "roles": {
      "St. Petersburg Chamber Choir": "choir vocals",
      "Vladimir Mostovoy": "tenor vocals",
      "Николай Корнев": "conductor",
      "Ольга Бородина": "mezzo-soprano vocals"
     },
-    "titre": "Всенощное бдение, op. 37"
+    "titre": "Всенощное бдение, op. 37: 15. Взбранной Воеводе"
    },
    {
     "artistes": [
@@ -125219,13 +125249,16 @@
      "Николай Корнев"
     ],
     "compositeur": "Сергей Васильевич Рахманинов",
-    "id": "fad2ed54-95c8-42a8-be72-b7e968c5ecec",
-    "parente": null,
+    "id": "58068341-f9c7-3c45-899c-209f1ce784b7",
+    "parente": {
+     "id": "fad2ed54-95c8-42a8-be72-b7e968c5ecec",
+     "titre": "Liturgy of St. John Chrysostom, op. 31"
+    },
     "roles": {
      "St. Petersburg Chamber Choir": "choir vocals",
      "Николай Корнев": "conductor"
     },
-    "titre": "Liturgy of St. John Chrysostom, op. 31"
+    "titre": "Liturgy of St. John Chrysostom, op. 31: II. The First Antiphon: Bless the Lord, О My Soul"
    },
    {
     "artistes": [
@@ -125233,31 +125266,16 @@
      "Николай Корнев"
     ],
     "compositeur": "Сергей Васильевич Рахманинов",
-    "id": "fad2ed54-95c8-42a8-be72-b7e968c5ecec",
-    "parente": null,
+    "id": "dca85950-8e06-3cc2-a5b9-8e71968996f1",
+    "parente": {
+     "id": "fad2ed54-95c8-42a8-be72-b7e968c5ecec",
+     "titre": "Liturgy of St. John Chrysostom, op. 31"
+    },
     "roles": {
      "St. Petersburg Chamber Choir": "choir vocals",
      "Николай Корнев": "conductor"
     },
-    "titre": "Liturgy of St. John Chrysostom, op. 31"
-   },
-   {
-    "artistes": [
-     "Alexander Ranne",
-     "Sergey Tsipcalo",
-     "St. Petersburg Chamber Choir",
-     "Николай Корнев"
-    ],
-    "compositeur": "Сергей Васильевич Рахманинов",
-    "id": "fad2ed54-95c8-42a8-be72-b7e968c5ecec",
-    "parente": null,
-    "roles": {
-     "Alexander Ranne": "tenor vocals",
-     "Sergey Tsipcalo": "baritone vocals",
-     "St. Petersburg Chamber Choir": "choir vocals",
-     "Николай Корнев": "conductor"
-    },
-    "titre": "Liturgy of St. John Chrysostom, op. 31"
+    "titre": "Liturgy of St. John Chrysostom, op. 31: IV. The Third Antiphon: In Your Kingdom"
    },
    {
     "artistes": [
@@ -125267,15 +125285,39 @@
      "Николай Корнев"
     ],
     "compositeur": "Сергей Васильевич Рахманинов",
-    "id": "fad2ed54-95c8-42a8-be72-b7e968c5ecec",
-    "parente": null,
+    "id": "58345be1-a283-3cd3-8c1a-c087f682d596",
+    "parente": {
+     "id": "fad2ed54-95c8-42a8-be72-b7e968c5ecec",
+     "titre": "Liturgy of St. John Chrysostom, op. 31"
+    },
     "roles": {
      "Alexander Ranne": "tenor vocals",
      "Sergey Tsipcalo": "baritone vocals",
      "St. Petersburg Chamber Choir": "choir vocals",
      "Николай Корнев": "conductor"
     },
-    "titre": "Liturgy of St. John Chrysostom, op. 31"
+    "titre": "Liturgy of St. John Chrysostom, op. 31: VIII. Cherubic Hymn"
+   },
+   {
+    "artistes": [
+     "Alexander Ranne",
+     "Sergey Tsipcalo",
+     "St. Petersburg Chamber Choir",
+     "Николай Корнев"
+    ],
+    "compositeur": "Сергей Васильевич Рахманинов",
+    "id": "e50e1bf5-82f0-3121-987d-692bfc1135e2",
+    "parente": {
+     "id": "fad2ed54-95c8-42a8-be72-b7e968c5ecec",
+     "titre": "Liturgy of St. John Chrysostom, op. 31"
+    },
+    "roles": {
+     "Alexander Ranne": "tenor vocals",
+     "Sergey Tsipcalo": "baritone vocals",
+     "St. Petersburg Chamber Choir": "choir vocals",
+     "Николай Корнев": "conductor"
+    },
+    "titre": "Liturgy of St. John Chrysostom, op. 31: XI. The Eucharistic Prayer: A Mercy Of Peace"
    },
    {
     "artistes": [
@@ -125284,14 +125326,17 @@
      "Николай Корнев"
     ],
     "compositeur": "Сергей Васильевич Рахманинов",
-    "id": "fad2ed54-95c8-42a8-be72-b7e968c5ecec",
-    "parente": null,
+    "id": "8a489571-25b3-3e14-bd53-575def620a8a",
+    "parente": {
+     "id": "fad2ed54-95c8-42a8-be72-b7e968c5ecec",
+     "titre": "Liturgy of St. John Chrysostom, op. 31"
+    },
     "roles": {
      "Natalia Kornieva": "soprano vocals",
      "St. Petersburg Chamber Choir": "choir vocals",
      "Николай Корнев": "chorus master"
     },
-    "titre": "Liturgy of St. John Chrysostom, op. 31"
+    "titre": "Liturgy of St. John Chrysostom, op. 31: XII. We Praise Тhee"
    },
    {
     "artistes": [
@@ -125300,18 +125345,21 @@
      "Николай Корнев"
     ],
     "compositeur": "Сергей Васильевич Рахманинов",
-    "id": "fad2ed54-95c8-42a8-be72-b7e968c5ecec",
-    "parente": null,
+    "id": "5d53f1ef-6202-3682-b63b-668a87494b41",
+    "parente": {
+     "id": "fad2ed54-95c8-42a8-be72-b7e968c5ecec",
+     "titre": "Liturgy of St. John Chrysostom, op. 31"
+    },
     "roles": {
      "Alexander Ranne": "tenor vocals",
      "St. Petersburg Chamber Choir": "choir vocals",
      "Николай Корнев": "conductor"
     },
-    "titre": "Liturgy of St. John Chrysostom, op. 31"
+    "titre": "Liturgy of St. John Chrysostom, op. 31: XIII. Hymn to the Mother of God: It Is Truly Meet"
    }
   ],
   "release": "02b4b1ea-b059-48e7-867a-41f35c4a173c",
-  "version": 14
+  "version": 16
  },
  "26574995": {
   "annee_parution": 2023,
@@ -128780,7 +128828,8 @@
    643000
   ],
   "images": [],
-  "maj": "2026-12-28",
+  "liens_ecoute": null,
+  "maj": "2026-12-29",
   "manuel": {
    "1": "https://musicbrainz.org/release/b17a11c4-7803-4440-8a4b-818b158a263b#1"
   },
@@ -128915,7 +128964,7 @@
    }
   ],
   "release": "b17a11c4-7803-4440-8a4b-818b158a263b",
-  "version": 14
+  "version": 16
  },
  "30045247": {
   "annee_parution": null,
@@ -131214,12 +131263,13 @@
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-12-01",
+  "liens_ecoute": null,
+  "maj": "2026-12-29",
   "methode": "aucune",
   "nb_plages": 18,
   "oeuvres": null,
   "release": null,
-  "version": 14
+  "version": 16
  },
  "31546186": {
   "annee_parution": 2009,
@@ -142788,12 +142838,13 @@
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-12-01",
+  "liens_ecoute": null,
+  "maj": "2026-12-29",
   "methode": "aucune",
   "nb_plages": 13,
   "oeuvres": null,
   "release": null,
-  "version": 14
+  "version": 16
  },
  "37394148": {
   "annee_parution": null,
@@ -149655,7 +149706,8 @@
     "url": "https://coverartarchive.org/release/05ffffa2-66d5-32a5-994b-9922b620c46d/43075776514-1200.jpg"
    }
   ],
-  "maj": "2026-11-29",
+  "liens_ecoute": null,
+  "maj": "2026-12-29",
   "methode": "edition",
   "nb_plages": 16,
   "oeuvres": [
@@ -154824,25 +154876,25 @@
    },
    {
     "artistes": [
-     "Paul, O'Dette"
+     "Paul O'Dette"
     ],
     "compositeur": "[anonymous]",
     "id": "e30e66e3-f059-39e9-83ac-0d33f7c83a25",
     "parente": null,
     "roles": {
-     "Paul, O'Dette": "lute"
+     "Paul O'Dette": "lute"
     },
     "titre": "En me revenant"
    },
    {
     "artistes": [
-     "Paul, O'Dette"
+     "Paul O'Dette"
     ],
     "compositeur": "Jacques Gaultier",
     "id": "7fb5dbfa-3d86-3898-a5b1-223ec6769e45",
     "parente": null,
     "roles": {
-     "Paul, O'Dette": "lute"
+     "Paul O'Dette": "lute"
     },
     "titre": "Courante"
    },
@@ -154850,37 +154902,37 @@
    null,
    {
     "artistes": [
-     "Paul, O'Dette"
+     "Paul O'Dette"
     ],
     "compositeur": "[anonymous]",
     "id": "1ba873eb-4eab-3282-aac4-c214afefb7ad",
     "parente": null,
     "roles": {
-     "Paul, O'Dette": "lute"
+     "Paul O'Dette": "lute"
     },
     "titre": "Chacogne"
    },
    {
     "artistes": [
-     "Paul, O'Dette"
+     "Paul O'Dette"
     ],
     "compositeur": "Luc Despond",
     "id": "97ef510c-93dc-35ee-abff-7bde92ca4737",
     "parente": null,
     "roles": {
-     "Paul, O'Dette": "lute"
+     "Paul O'Dette": "lute"
     },
     "titre": "Filou"
    },
    {
     "artistes": [
-     "Paul, O'Dette"
+     "Paul O'Dette"
     ],
     "compositeur": "Daniel Bacheler",
     "id": "c1fc7b2b-7bdb-3033-ac89-a47809633800",
     "parente": null,
     "roles": {
-     "Paul, O'Dette": "lute"
+     "Paul O'Dette": "lute"
     },
     "titre": "Prelude"
    },
@@ -154888,125 +154940,125 @@
    null,
    {
     "artistes": [
-     "Paul, O'Dette"
+     "Paul O'Dette"
     ],
     "compositeur": "Robert Johnson",
     "id": "7e635ce9-e1d3-3439-8a29-fd58d36627b7",
     "parente": null,
     "roles": {
-     "Paul, O'Dette": "lute"
+     "Paul O'Dette": "lute"
     },
     "titre": "Pavin"
    },
    null,
    {
     "artistes": [
-     "Paul, O'Dette"
+     "Paul O'Dette"
     ],
     "compositeur": "Lorenzini di Roma",
     "id": "f33702c6-8f9e-3e71-9376-f87d0fef69e3",
     "parente": null,
     "roles": {
-     "Paul, O'Dette": "lute"
+     "Paul O'Dette": "lute"
     },
     "titre": "Fantasia"
    },
    {
     "artistes": [
-     "Paul, O'Dette"
+     "Paul O'Dette"
     ],
     "compositeur": "Diomedes Cato",
     "id": "56a3c6e1-bc3b-306b-b8ac-fd3f6f27c488",
     "parente": null,
     "roles": {
-     "Paul, O'Dette": "lute"
+     "Paul O'Dette": "lute"
     },
     "titre": "Fantasia sopra \"la Canzon degli Uccelli\""
    },
    {
     "artistes": [
-     "Paul, O'Dette"
+     "Paul O'Dette"
     ],
     "compositeur": "Cuthbert Hely",
     "id": "469ee78a-6030-3b7b-8f0f-1f55f4d9b47f",
     "parente": null,
     "roles": {
-     "Paul, O'Dette": "lute"
+     "Paul O'Dette": "lute"
     },
     "titre": "Fantasia"
    },
    null,
    {
     "artistes": [
-     "Paul, O'Dette"
+     "Paul O'Dette"
     ],
     "compositeur": "Robert Johnson",
     "id": "5b80071c-433f-3eea-87b2-f003b357a408",
     "parente": null,
     "roles": {
-     "Paul, O'Dette": "lute"
+     "Paul O'Dette": "lute"
     },
     "titre": "Fantasie"
    },
    {
     "artistes": [
-     "Paul, O'Dette"
+     "Paul O'Dette"
     ],
     "compositeur": "Jacob Polonais",
     "id": "bc30049f-e21b-3027-91a3-541d62f88ec1",
     "parente": null,
     "roles": {
-     "Paul, O'Dette": "lute"
+     "Paul O'Dette": "lute"
     },
     "titre": "Ballet"
    },
    {
     "artistes": [
-     "Paul, O'Dette"
+     "Paul O'Dette"
     ],
     "compositeur": "Julien Perrichon",
     "id": "ee39765f-9a5e-3c28-ba46-36811ce901e2",
     "parente": null,
     "roles": {
-     "Paul, O'Dette": "lute"
+     "Paul O'Dette": "lute"
     },
     "titre": "Courante"
    },
    {
     "artistes": [
-     "Paul, O'Dette"
+     "Paul O'Dette"
     ],
     "compositeur": "Jacob Polonais",
     "id": "fdddb786-f3e8-37dd-bbf5-4d15c706a07f",
     "parente": null,
     "roles": {
-     "Paul, O'Dette": "lute"
+     "Paul O'Dette": "lute"
     },
     "titre": "Courante sur le Courante de Perrichon"
    },
    null,
    {
     "artistes": [
-     "Paul, O'Dette"
+     "Paul O'Dette"
     ],
     "compositeur": "Cuthbert Hely",
     "id": "b88e3422-bafe-3fb8-9bad-aaca0264bfd6",
     "parente": null,
     "roles": {
-     "Paul, O'Dette": "lute"
+     "Paul O'Dette": "lute"
     },
     "titre": "Fantasia"
    },
    null,
    {
     "artistes": [
-     "Paul, O'Dette"
+     "Paul O'Dette"
     ],
     "compositeur": "Daniel Bacheler",
     "id": "5a9889ad-ec2b-36f3-8baa-040dcf9ca614",
     "parente": null,
     "roles": {
-     "Paul, O'Dette": "lute"
+     "Paul O'Dette": "lute"
     },
     "titre": "Pavin"
    },
@@ -155016,13 +155068,13 @@
    null,
    {
     "artistes": [
-     "Paul, O'Dette"
+     "Paul O'Dette"
     ],
     "compositeur": "Edward Herbert",
     "id": "a57fb608-e889-48d6-97bb-40f7cf166ce4",
     "parente": null,
     "roles": {
-     "Paul, O'Dette": "lute"
+     "Paul O'Dette": "lute"
     },
     "titre": "Lord Herbert of Cherbury's Lute Book: Pavan of the composition of Mee Herbert of Cherbury and Castle Island"
    },
@@ -165124,7 +165176,7 @@
    }
   ],
   "release": "05ffffa2-66d5-32a5-994b-9922b620c46d",
-  "version": 14
+  "version": 16
  },
  "4503392": {
   "annee_parution": 1997,
@@ -168685,7 +168737,10 @@
     "url": "https://coverartarchive.org/release/00346d00-ef39-49ca-926c-cb7aac830f4d/25801580738-1200.jpg"
    }
   ],
-  "maj": "2026-12-01",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1452154273"
+  },
+  "maj": "2026-12-29",
   "methode": "edition",
   "nb_plages": 9,
   "oeuvres": [
@@ -168835,7 +168890,7 @@
    }
   ],
   "release": "00346d00-ef39-49ca-926c-cb7aac830f4d",
-  "version": 14
+  "version": 16
  },
  "4658378": {
   "annee_parution": 2007,
@@ -170964,12 +171019,13 @@
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-12-01",
+  "liens_ecoute": null,
+  "maj": "2026-12-29",
   "methode": "aucune",
   "nb_plages": 14,
   "oeuvres": null,
   "release": null,
-  "version": 14
+  "version": 16
  },
  "4934077": {
   "annee_parution": 2005,
@@ -177678,12 +177734,13 @@
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-12-01",
+  "liens_ecoute": null,
+  "maj": "2026-12-29",
   "methode": "aucune",
   "nb_plages": 7,
   "oeuvres": null,
   "release": null,
-  "version": 14
+  "version": 16
  },
  "5575647": {
   "annee_parution": 1993,
@@ -181538,7 +181595,8 @@
   ],
   "durees": null,
   "images": [],
-  "maj": "2026-12-01",
+  "liens_ecoute": null,
+  "maj": "2026-12-29",
   "methode": "album",
   "nb_plages": 24,
   "oeuvres": [
@@ -181779,7 +181837,7 @@
    }
   ],
   "release": "0a47e7ba-eca9-4971-97d0-a8da36251a69",
-  "version": 14
+  "version": 16
  },
  "5965929": {
   "annee_parution": 1995,
@@ -198261,12 +198319,13 @@
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-12-01",
+  "liens_ecoute": null,
+  "maj": "2026-12-29",
   "methode": "aucune",
   "nb_plages": 14,
   "oeuvres": null,
   "release": null,
-  "version": 14
+  "version": 16
  },
  "716122": {
   "annee_parution": 1999,
@@ -209435,7 +209494,8 @@
     "url": "https://coverartarchive.org/release/386ad60a-d8d4-4c84-bd78-1296f7bea007/7938682813-500.jpg"
    }
   ],
-  "maj": "2026-11-29",
+  "liens_ecoute": null,
+  "maj": "2026-12-29",
   "methode": "edition",
   "nb_plages": 8,
   "oeuvres": [
@@ -209610,7 +209670,7 @@
    }
   ],
   "release": "386ad60a-d8d4-4c84-bd78-1296f7bea007",
-  "version": 14
+  "version": 16
  },
  "8492798": {
   "annee_parution": 1991,
@@ -210360,7 +210420,10 @@
     "url": "https://coverartarchive.org/release/4a66c001-c1a7-4503-8988-b6f55132343f/2901020314-500.jpg"
    }
   ],
-  "maj": "2026-12-01",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/459732161"
+  },
+  "maj": "2026-12-29",
   "methode": "edition",
   "nb_plages": 12,
   "oeuvres": [
@@ -210436,7 +210499,7 @@
    }
   ],
   "release": "4a66c001-c1a7-4503-8988-b6f55132343f",
-  "version": 14
+  "version": 16
  },
  "8551462": {
   "annee_parution": 2001,
@@ -225610,11 +225673,12 @@
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-12-01",
+  "liens_ecoute": null,
+  "maj": "2026-12-29",
   "methode": "aucune",
   "nb_plages": 5,
   "oeuvres": null,
   "release": null,
-  "version": 14
+  "version": 16
  }
 }
