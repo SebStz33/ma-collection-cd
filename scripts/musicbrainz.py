@@ -102,20 +102,30 @@ METHODES_EXACTES = ("edition", "code_barre")
 
 _derniere_requete = 0.0
 
+# MusicBrainz répond « 503 » quand il est surchargé ou quand l'adresse de la machine dépasse son quota (les
+# machines GitHub partagent leurs adresses). Dès le premier 503, on ralentit pour le reste de la synchro
+# (PAUSE_APRES_SURCHARGE entre deux requêtes), et on réessaie plus longtemps avant d'abandonner un disque.
+PAUSE_APRES_SURCHARGE = 3.0   # secondes
+ATTENTES_SURCHARGE = (10, 30, 60, 120, 120, 120)   # environ 8 minutes en tout
+_pause = PAUSE_ENTRE_REQUETES
+nb_surcharges = 0             # nombre de 503 reçus, affiché en fin de recherche
+
 
 def appeler(chemin, parametres, base=ADRESSE_API):
     """Appelle l'API MusicBrainz (ou la Cover Art Archive) et renvoie la réponse JSON (None si introuvable)."""
-    global _derniere_requete
+    global _derniere_requete, _pause, nb_surcharges
     parametres = dict(parametres, fmt="json") if base == ADRESSE_API else parametres
     adresse = "%s/%s" % (base, chemin)
     if parametres:
         adresse += "?" + urllib.parse.urlencode(parametres)
     requete = urllib.request.Request(adresse, headers={"User-Agent": NOM_APPLICATION})
-    # Erreur passagère du serveur (500, 502, 503, 504) ou réseau coupé : on patiente puis on réessaie,
+    # Erreur passagère du serveur (500, 502, 504) ou réseau coupé : on patiente puis on réessaie,
     # de plus en plus longtemps (5, 15, 30, 60 s), avant d'abandonner ce disque.
+    # Surcharge (503) : attentes plus longues (ATTENTES_SURCHARGE) et rythme ralenti pour la suite.
     attentes = (5, 15, 30, 60)
-    for tentative in range(len(attentes) + 1):
-        attente = PAUSE_ENTRE_REQUETES - (time.time() - _derniere_requete)
+    tentative = 0
+    while True:
+        attente = _pause - (time.time() - _derniere_requete)
         if attente > 0:
             time.sleep(attente)
         _derniere_requete = time.time()
@@ -125,13 +135,28 @@ def appeler(chemin, parametres, base=ADRESSE_API):
         except urllib.error.HTTPError as erreur:
             if erreur.code == 404:
                 return None
-            if erreur.code not in (500, 502, 503, 504) or tentative == len(attentes):
+            if erreur.code == 503:
+                nb_surcharges += 1
+                if base == ADRESSE_API and _pause < PAUSE_APRES_SURCHARGE:
+                    _pause = PAUSE_APRES_SURCHARGE
+                    print("  MusicBrainz surchargé (503) : une requête toutes les %g s pour la suite" % _pause)
+                if tentative >= len(ATTENTES_SURCHARGE):
+                    raise
+                # Le serveur peut indiquer lui-même combien de secondes attendre (en-tête Retry-After).
+                try:
+                    conseil = int(erreur.headers.get("Retry-After") or 0)
+                except ValueError:
+                    conseil = 0
+                time.sleep(max(ATTENTES_SURCHARGE[tentative], min(conseil, 300)))
+                tentative += 1
+                continue
+            if erreur.code not in (500, 502, 504) or tentative >= len(attentes):
                 raise
         except (urllib.error.URLError, TimeoutError, ConnectionError):
-            if tentative == len(attentes):
+            if tentative >= len(attentes):
                 raise
         time.sleep(attentes[tentative])
-    return None
+        tentative += 1
 
 
 # ---------------------------------------------------------------------------
@@ -1008,6 +1033,7 @@ def mettre_a_jour(fichier, disques, tout=False, sans_annee=(), compilations=(), 
 
     debut = time.time()
     liens_ecoute.duree_totale = 0.0
+    ignores = 0
     for numero, (release_id, master_id, plages, codes_barres) in enumerate(a_faire, start=1):
         if not tout and time.time() - debut > DUREE_MAX_RECHERCHE:
             numero -= 1
@@ -1027,6 +1053,7 @@ def mettre_a_jour(fichier, disques, tout=False, sans_annee=(), compilations=(), 
         except (urllib.error.URLError, ValueError, OSError) as erreur:
             # Un disque en erreur ne doit pas bloquer la synchro : il sera repris la prochaine fois.
             print("  Disque %s ignoré pour MusicBrainz (%s)" % (release_id, erreur))
+            ignores += 1
             continue
         cache[str(release_id)] = entree
         if time.time() - debut_disque > 60:
@@ -1040,8 +1067,9 @@ def mettre_a_jour(fichier, disques, tout=False, sans_annee=(), compilations=(), 
             ecrire_cache(fichier, cache)  # enregistré en route : rien de perdu si la synchro s'arrête
 
     if a_faire:
-        print("  Recherche MusicBrainz : %d min, dont %d s pour les liens d'écoute par code-barre (Apple, Qobuz)"
-              % ((time.time() - debut) // 60, liens_ecoute.duree_totale))
+        print("  Recherche MusicBrainz : %d min, dont %d s pour les liens d'écoute par code-barre (Apple, Qobuz) ; "
+              "%d disques ignorés ; %d réponses « surchargé » (503) de MusicBrainz"
+              % ((time.time() - debut) // 60, liens_ecoute.duree_totale, ignores, nb_surcharges))
 
     # On oublie les disques qui ne sont plus dans la collection.
     presents = {str(d[0]) for d in disques}
