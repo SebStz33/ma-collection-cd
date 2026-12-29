@@ -76,6 +76,11 @@ Sur github.com : onglet **Actions** › **Synchro Discogs et MusicBrainz** › *
   dans `musicbrainz.py`) et la synchro enregistre ce qui est fait ; la suivante reprend avec les disques restants.
   Le job GitHub, lui, est coupé à **90 minutes** (`timeout-minutes` dans `synchro.yml`) : un job coupé
   n'enregistre **rien**, d'où la marge de 30 minutes.
+- **MusicBrainz surchargé (503)** : MusicBrainz répond « 503 » quand il est surchargé ou quand l'adresse de la
+  machine GitHub (partagée avec d'autres) dépasse son quota. Dès le premier 503, la synchro passe à une requête
+  toutes les 3 s pour la suite (`PAUSE_APRES_SURCHARGE`) et réessaie jusqu'à 8 minutes environ avant d'ignorer un disque
+  (`ATTENTES_SURCHARGE`, en respectant l'en-tête Retry-After). Le bilan de fin donne le nombre de disques ignorés
+  et de 503 reçus.
 - **Suivre en direct** : ouvrir le run en cours (onglet Actions), puis l'étape « Lancer la synchro ». Les messages
   s'affichent au fur et à mesure (`python3 -u`) : « 25/200 », disques ignorés, disques lents (plus d'une minute),
   et à la fin la durée de la recherche MusicBrainz, dont le temps passé sur Apple et Qobuz (10 s d'attente au plus par page).
