@@ -71,7 +71,14 @@ Sur github.com : onglet **Actions** › **Synchro Discogs et MusicBrainz** › *
   - leur recherche MusicBrainz est refaite (en premier) même si elle était déjà faite.
   Sans cela, une correction faite sur Discogs (plages, crédits) ou sur MusicBrainz ne serait vue qu'au bout
   de 30 jours, ou jamais pour MusicBrainz. Les champs perso et les dossiers, eux, sont relus à chaque synchro.
-- Une synchro dure de 2 à 20 minutes. Deux synchros ne tournent jamais en même temps.
+- Une synchro dure de 2 à 20 minutes d'habitude, jusqu'à 1 h quand beaucoup d'éditions sont à relire sur MusicBrainz. Deux synchros ne tournent jamais en même temps.
+- **Durée limitée** : la recherche MusicBrainz s'arrête d'elle-même au bout d'**une heure** (`DUREE_MAX_RECHERCHE`
+  dans `musicbrainz.py`) et la synchro enregistre ce qui est fait ; la suivante reprend avec les disques restants.
+  Le job GitHub, lui, est coupé à **90 minutes** (`timeout-minutes` dans `synchro.yml`) : un job coupé
+  n'enregistre **rien**, d'où la marge de 30 minutes.
+- **Suivre en direct** : ouvrir le run en cours (onglet Actions), puis l'étape « Lancer la synchro ». Les messages
+  s'affichent au fur et à mesure (`python3 -u`) : « 25/200 », disques ignorés, disques lents (plus d'une minute),
+  et à la fin la durée de la recherche MusicBrainz, dont le temps passé sur Apple et Qobuz (10 s d'attente au plus par page).
 
 ### Quand la lancer à la main
 
