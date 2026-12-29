@@ -36,6 +36,8 @@ NOM_APPLICATION = "MaCollectionCD/0.1 ( https://github.com/SebStz33/ma-collectio
 PAUSE_ENTRE_REQUETES = 1.1  # secondes, par politesse envers Apple et Qobuz
 
 _derniere_requete = 0.0
+ATTENTE_MAX = 10   # secondes : au-delà, la page est considérée comme muette (lien non trouvé)
+duree_totale = 0.0 # temps passé dans ces recherches, affiché en fin de recherche MusicBrainz
 
 
 def lien_ecoute(adresse):
@@ -87,13 +89,16 @@ def lire(adresse):
         time.sleep(attente)
     _derniere_requete = time.time()
     requete = urllib.request.Request(adresse, headers={"User-Agent": NOM_APPLICATION})
+    global duree_totale
     try:
-        with urllib.request.urlopen(requete, timeout=30) as reponse:
+        with urllib.request.urlopen(requete, timeout=ATTENTE_MAX) as reponse:
             return reponse.status, reponse.read().decode("utf-8", "replace")
     except urllib.error.HTTPError as erreur:
         return erreur.code, ""
     except (urllib.error.URLError, TimeoutError, ConnectionError, OSError):
         return None, ""
+    finally:
+        duree_totale += time.time() - _derniere_requete
 
 
 def chiffres(code):

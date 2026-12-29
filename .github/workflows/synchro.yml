@@ -25,7 +25,10 @@ concurrency:
 jobs:
   synchro:
     runs-on: ubuntu-latest
-    timeout-minutes: 60    # la première recherche MusicBrainz prend une vingtaine de minutes
+    # La recherche MusicBrainz s'arrête d'elle-même au bout d'une heure (DUREE_MAX_RECHERCHE dans
+    # musicbrainz.py) et enregistre ce qui est fait : 30 minutes de marge pour Discogs et l'enregistrement.
+    # Un job coupé par cette limite n'enregistre rien.
+    timeout-minutes: 90
     steps:
       - name: Récupérer le dépôt
         uses: actions/checkout@v5
@@ -35,11 +38,13 @@ jobs:
           DISCOGS_TOKEN: ${{ secrets.DISCOGS_TOKEN }}   # le secret, jamais écrit en clair
           RELIRE: ${{ inputs.relire }}                  # vide pour la synchro du dimanche
         run: |
+          # python3 -u : les messages s'affichent au fur et à mesure dans le journal (sans -u, Python les garde
+          # en mémoire et ils sont perdus si le job est coupé).
           # Avec des n° d'éditions : ces éditions sont relues sur Discogs et MusicBrainz en plus de la synchro habituelle.
           if [ -n "$RELIRE" ]; then
-            python3 scripts/sync.py --relire "$RELIRE"
+            python3 -u scripts/sync.py --relire "$RELIRE"
           else
-            python3 scripts/sync.py
+            python3 -u scripts/sync.py
           fi
 
       - name: Enregistrer le résultat s'il a changé

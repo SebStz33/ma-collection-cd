@@ -60,6 +60,11 @@ JOURS_AVANT_RAFRAICHISSEMENT = 30
 # (environ 4 requêtes par disque, plus 1 à 3 pour les liens d'écoute). Le reste est fait les nuits suivantes.
 DISQUES_PAR_SYNCHRO = 200
 
+# Durée maximale de la recherche MusicBrainz (en secondes). Passé ce délai, on n'entame plus de nouveau
+# disque (sauf avec --tout) : la synchro enregistre ce qui est fait, et la suivante reprend avec les disques restants.
+# La limite du job GitHub (timeout-minutes dans synchro.yml) laisse 30 minutes de marge au-delà.
+DUREE_MAX_RECHERCHE = 60 * 60
+
 # À augmenter quand la façon de chercher change : les disques cherchés avec une
 # version plus ancienne sont alors cherchés à nouveau (après ceux jamais cherchés).
 # Version 2 : codes-barres, auteurs-compositeurs.
@@ -1001,9 +1006,17 @@ def mettre_a_jour(fichier, disques, tout=False, sans_annee=(), compilations=(), 
         a_faire = a_faire[:DISQUES_PAR_SYNCHRO]
     print("  %d disques à chercher sur MusicBrainz (les autres sont déjà connus)" % len(a_faire))
 
+    debut = time.time()
+    liens_ecoute.duree_totale = 0.0
     for numero, (release_id, master_id, plages, codes_barres) in enumerate(a_faire, start=1):
+        if not tout and time.time() - debut > DUREE_MAX_RECHERCHE:
+            numero -= 1
+            print("  Durée maximale atteinte (%d min) : %d/%d disques cherchés, les autres le seront à la "
+                  "prochaine synchro" % (DUREE_MAX_RECHERCHE // 60, numero, len(a_faire)))
+            break
         nb_plages = len(plages_a_associer(plages))
         manuel = manuels.get(str(release_id))
+        debut_disque = time.time()
         try:
             # Recherche automatique, même pour un coffret rattaché à la main : le rattachement manuel
             # la complète, CD par CD, sans effacer ce qu'elle a trouvé pour les autres CD.
@@ -1016,6 +1029,8 @@ def mettre_a_jour(fichier, disques, tout=False, sans_annee=(), compilations=(), 
             print("  Disque %s ignoré pour MusicBrainz (%s)" % (release_id, erreur))
             continue
         cache[str(release_id)] = entree
+        if time.time() - debut_disque > 60:
+            print("  Disque %s : %d s (lent)" % (release_id, time.time() - debut_disque))
         if manuel:
             print("  Disque %s rattaché à la main : %s" % (release_id, ", ".join(
                 "CD %s %s" % (cd, "%d/%d plages" % (d["reliees"], d["plages_discogs"]) if d["release"] else "introuvable sur MusicBrainz")
@@ -1023,6 +1038,10 @@ def mettre_a_jour(fichier, disques, tout=False, sans_annee=(), compilations=(), 
         if numero % 25 == 0 or numero == len(a_faire):
             print("  %d/%d" % (numero, len(a_faire)))
             ecrire_cache(fichier, cache)  # enregistré en route : rien de perdu si la synchro s'arrête
+
+    if a_faire:
+        print("  Recherche MusicBrainz : %d min, dont %d s pour les liens d'écoute par code-barre (Apple, Qobuz)"
+              % ((time.time() - debut) // 60, liens_ecoute.duree_totale))
 
     # On oublie les disques qui ne sont plus dans la collection.
     presents = {str(d[0]) for d in disques}
