@@ -8154,7 +8154,11 @@
     "url": "https://coverartarchive.org/release/4f2525cf-1bcc-3bff-905b-75a5aecc90ee/33830756504-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/832060615",
+   "qobuz": "https://open.qobuz.com/album/0871444819295"
+  },
+  "maj": "2026-12-31",
   "methode": "code_barre",
   "nb_plages": 8,
   "oeuvres": [
@@ -8548,7 +8552,7 @@
    }
   ],
   "release": "4f2525cf-1bcc-3bff-905b-75a5aecc90ee",
-  "version": 14
+  "version": 16
  },
  "10564650": {
   "annee_parution": null,
@@ -8608,7 +8612,8 @@
     "url": "https://coverartarchive.org/release/16c98579-84f3-415f-9469-c8dbce49a9a6/14169343624-500.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": null,
+  "maj": "2026-12-31",
   "methode": "code_barre",
   "nb_plages": 15,
   "oeuvres": [
@@ -8854,7 +8859,7 @@
    }
   ],
   "release": "16c98579-84f3-415f-9469-c8dbce49a9a6",
-  "version": 14
+  "version": 16
  },
  "1061615": {
   "annee_parution": 2002,
@@ -10723,7 +10728,10 @@
     "url": "https://coverartarchive.org/release/07d6595c-90f3-4bba-be5a-e419274ac138/7368628510-500.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/891755766"
+  },
+  "maj": "2026-12-31",
   "methode": "edition",
   "nb_plages": 6,
   "oeuvres": [
@@ -10837,7 +10845,7 @@
    }
   ],
   "release": "07d6595c-90f3-4bba-be5a-e419274ac138",
-  "version": 14
+  "version": 16
  },
  "10863087": {
   "annee_parution": 1989,
@@ -12128,7 +12136,10 @@
     "url": "https://coverartarchive.org/release/e70170b8-6002-431f-8966-d506670df9ef/15845306861-500.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/181445383"
+  },
+  "maj": "2026-12-31",
   "methode": "edition",
   "nb_plages": 11,
   "oeuvres": [
@@ -12241,7 +12252,7 @@
    }
   ],
   "release": "e70170b8-6002-431f-8966-d506670df9ef",
-  "version": 14
+  "version": 16
  },
  "1114244": {
   "annee_parution": 1993,
@@ -16212,7 +16223,8 @@
     "url": "https://coverartarchive.org/release/7c9dfcc3-54fb-4f63-ac79-068a746f6bfb/6573838336-500.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": null,
+  "maj": "2026-12-31",
   "methode": "code_barre",
   "nb_plages": 5,
   "oeuvres": [
@@ -16295,7 +16307,7 @@
    }
   ],
   "release": "7c9dfcc3-54fb-4f63-ac79-068a746f6bfb",
-  "version": 14
+  "version": 16
  },
  "11549459": {
   "annee_parution": 2011,
@@ -16473,7 +16485,8 @@
    204506
   ],
   "images": [],
-  "maj": "2026-12-05",
+  "liens_ecoute": null,
+  "maj": "2026-12-31",
   "methode": "code_barre",
   "nb_plages": 4,
   "oeuvres": [
@@ -16591,7 +16604,7 @@
    }
   ],
   "release": "088c8eba-f211-3f7a-b5e1-5b5bedf4f4af",
-  "version": 14
+  "version": 16
  },
  "11659766": {
   "annee_parution": null,
@@ -20892,7 +20905,10 @@
     "url": "https://coverartarchive.org/release/69bd13cd-4185-498b-af55-0f51625daaeb/23259823157-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/307210445"
+  },
+  "maj": "2026-12-31",
   "methode": "edition",
   "nb_plages": 12,
   "oeuvres": [
@@ -21006,7 +21022,7 @@
    }
   ],
   "release": "69bd13cd-4185-498b-af55-0f51625daaeb",
-  "version": 14
+  "version": 16
  },
  "12608534": {
   "annee_parution": 2018,
@@ -43194,7 +43210,11 @@
     "url": "https://coverartarchive.org/release/a411291d-dba6-32f0-beb5-9147605e33fe/1347865529371-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/316351910",
+   "qobuz": "https://open.qobuz.com/album/0074646512227"
+  },
+  "maj": "2026-12-31",
   "methode": "edition",
   "nb_plages": 7,
   "oeuvres": [
@@ -43333,7 +43353,7 @@
    }
   ],
   "release": "a411291d-dba6-32f0-beb5-9147605e33fe",
-  "version": 14
+  "version": 16
  },
  "12925616": {
   "annee_parution": 1996,
@@ -43860,7 +43880,10 @@
     "url": "https://coverartarchive.org/release/c6275a6c-0ffd-3fcb-a08a-6119ed13e97e/13170267809-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1452157480"
+  },
+  "maj": "2026-12-31",
   "methode": "edition",
   "nb_plages": 12,
   "oeuvres": [
@@ -44082,7 +44105,7 @@
    }
   ],
   "release": "c6275a6c-0ffd-3fcb-a08a-6119ed13e97e",
-  "version": 14
+  "version": 16
  },
  "13127292": {
   "annee_parution": 2007,
@@ -66419,7 +66442,10 @@
     "url": "https://coverartarchive.org/release/79a7e8bb-9a2d-4cd2-842a-e22ccfd000c8/15386956390-500.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1452174204"
+  },
+  "maj": "2026-12-31",
   "methode": "code_barre",
   "nb_plages": 26,
   "oeuvres": [
@@ -66815,7 +66841,7 @@
    }
   ],
   "release": "79a7e8bb-9a2d-4cd2-842a-e22ccfd000c8",
-  "version": 14
+  "version": 16
  },
  "13674060": {
   "annee_parution": 1995,
@@ -71062,7 +71088,10 @@
     "url": "https://coverartarchive.org/release/fd750aaa-1ec2-4245-96c1-d3cb2c68e47f/41863076786-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1442400004"
+  },
+  "maj": "2026-12-31",
   "methode": "edition",
   "nb_plages": 15,
   "oeuvres": [
@@ -71279,7 +71308,7 @@
      "Richard Irwin": "drums (drum set)",
      "Rob Fahie": "bass"
     },
-    "titre": "You'll Have to Swing It (Mr Paganini)"
+    "titre": "You’ll Have to Swing It (Mr Paganini)"
    },
    {
     "artistes": [
@@ -71333,9 +71362,12 @@
      "John Sadowy",
      "Pat Vetter"
     ],
-    "compositeur": "John Paul Jones, Jimmy Page, Robert Plant",
-    "id": "1f57e8de-2f26-36d2-8659-4905b47a72f7",
-    "parente": null,
+    "compositeur": "Jimmy McHugh",
+    "id": "2400c4d2-1bc7-3e06-a406-32dd7556fc2a",
+    "parente": {
+     "id": "8148fe5e-b0f2-4d3f-8022-205a5e71af8c",
+     "titre": "American Splendor"
+    },
     "roles": {
      "Andy Dacoulis": "guitar",
      "Jean Fréchette": "baritone saxophone",
@@ -71347,7 +71379,7 @@
      "Ron DiLauro": "trumpet",
      "Serge Arsenault": "trombone"
     },
-    "titre": "Fool in the Rain"
+    "titre": "On the Sunny Side of the Street"
    },
    {
     "artistes": [
@@ -71442,7 +71474,7 @@
    }
   ],
   "release": "fd750aaa-1ec2-4245-96c1-d3cb2c68e47f",
-  "version": 14
+  "version": 16
  },
  "14288141": {
   "annee_parution": null,
@@ -72605,12 +72637,13 @@
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-12-05",
+  "liens_ecoute": null,
+  "maj": "2026-12-31",
   "methode": "aucune",
   "nb_plages": 9,
   "oeuvres": null,
   "release": null,
-  "version": 14
+  "version": 16
  },
  "14489748": {
   "annee_parution": 1998,
@@ -76472,7 +76505,8 @@
     "url": "https://coverartarchive.org/release/b469dcc7-de95-4776-8798-86d9dcdc9ca5/27335864219-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": null,
+  "maj": "2026-12-31",
   "methode": "edition",
   "nb_plages": 6,
   "oeuvres": [
@@ -76574,7 +76608,7 @@
    }
   ],
   "release": "b469dcc7-de95-4776-8798-86d9dcdc9ca5",
-  "version": 14
+  "version": 16
  },
  "15703324": {
   "annee_parution": 2001,
@@ -80880,7 +80914,10 @@
     "url": "https://coverartarchive.org/release/936f07f9-25aa-4dbc-9d6b-422adc8f76f5/22830624037-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1452152338"
+  },
+  "maj": "2026-12-31",
   "methode": "code_barre",
   "nb_plages": 12,
   "oeuvres": [
@@ -81066,7 +81103,7 @@
    }
   ],
   "release": "936f07f9-25aa-4dbc-9d6b-422adc8f76f5",
-  "version": 14
+  "version": 16
  },
  "17046864": {
   "annee_parution": 2010,
@@ -84886,58 +84923,31 @@
   "version": 14
  },
  "18592480": {
-  "annee_parution": 1983,
+  "annee_parution": 2006,
   "annees_enregistrement": [
    1982,
    1982
   ],
   "durees": [
-   923000,
-   477000,
-   430000,
-   734000,
-   468000,
-   530000
+   924000,
+   478000,
+   422000,
+   741000,
+   469000,
+   534000
   ],
   "images": [
    {
-    "miniature": "https://coverartarchive.org/release/d42453f6-aebf-4e88-8c45-41e907db9f81/41184119507-250.jpg",
-    "original": "https://coverartarchive.org/release/d42453f6-aebf-4e88-8c45-41e907db9f81/41184119507.jpg",
+    "miniature": "https://coverartarchive.org/release/017d5ec7-77de-4312-9a19-58a0131d8d83/43490885187-250.jpg",
+    "original": "https://coverartarchive.org/release/017d5ec7-77de-4312-9a19-58a0131d8d83/43490885187.jpg",
     "type": "musicbrainz",
-    "url": "https://coverartarchive.org/release/d42453f6-aebf-4e88-8c45-41e907db9f81/41184119507-1200.jpg"
-   },
-   {
-    "miniature": "https://coverartarchive.org/release/d42453f6-aebf-4e88-8c45-41e907db9f81/41184120585-250.jpg",
-    "original": "https://coverartarchive.org/release/d42453f6-aebf-4e88-8c45-41e907db9f81/41184120585.jpg",
-    "type": "musicbrainz",
-    "url": "https://coverartarchive.org/release/d42453f6-aebf-4e88-8c45-41e907db9f81/41184120585-1200.jpg"
-   },
-   {
-    "miniature": "https://coverartarchive.org/release/d42453f6-aebf-4e88-8c45-41e907db9f81/41184120969-250.jpg",
-    "original": "https://coverartarchive.org/release/d42453f6-aebf-4e88-8c45-41e907db9f81/41184120969.jpg",
-    "type": "musicbrainz",
-    "url": "https://coverartarchive.org/release/d42453f6-aebf-4e88-8c45-41e907db9f81/41184120969-1200.jpg"
-   },
-   {
-    "miniature": "https://coverartarchive.org/release/d42453f6-aebf-4e88-8c45-41e907db9f81/33822783599-250.jpg",
-    "original": "https://coverartarchive.org/release/d42453f6-aebf-4e88-8c45-41e907db9f81/33822783599.jpg",
-    "type": "musicbrainz",
-    "url": "https://coverartarchive.org/release/d42453f6-aebf-4e88-8c45-41e907db9f81/33822783599-1200.jpg"
-   },
-   {
-    "miniature": "https://coverartarchive.org/release/d42453f6-aebf-4e88-8c45-41e907db9f81/33822784268-250.jpg",
-    "original": "https://coverartarchive.org/release/d42453f6-aebf-4e88-8c45-41e907db9f81/33822784268.jpg",
-    "type": "musicbrainz",
-    "url": "https://coverartarchive.org/release/d42453f6-aebf-4e88-8c45-41e907db9f81/33822784268-1200.jpg"
-   },
-   {
-    "miniature": "https://coverartarchive.org/release/d42453f6-aebf-4e88-8c45-41e907db9f81/33822784647-250.jpg",
-    "original": "https://coverartarchive.org/release/d42453f6-aebf-4e88-8c45-41e907db9f81/33822784647.jpg",
-    "type": "musicbrainz",
-    "url": "https://coverartarchive.org/release/d42453f6-aebf-4e88-8c45-41e907db9f81/33822784647-1200.jpg"
+    "url": "https://coverartarchive.org/release/017d5ec7-77de-4312-9a19-58a0131d8d83/43490885187-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1452668787"
+  },
+  "maj": "2026-12-31",
   "methode": "code_barre",
   "nb_plages": 6,
   "oeuvres": [
@@ -85050,8 +85060,8 @@
     "titre": "Concerto for Piano and Orchestra no. 23 in A major, K. 488: III. Allegro assai"
    }
   ],
-  "release": "d42453f6-aebf-4e88-8c45-41e907db9f81",
-  "version": 14
+  "release": "017d5ec7-77de-4312-9a19-58a0131d8d83",
+  "version": 16
  },
  "18627088": {
   "annee_parution": 2021,
@@ -87461,7 +87471,10 @@
     "url": "https://coverartarchive.org/release/969dd5f2-cac4-4d49-9e62-eed541b643ab/37301442733-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1452254692"
+  },
+  "maj": "2026-12-31",
   "methode": "code_barre",
   "nb_plages": 3,
   "oeuvres": [
@@ -87521,7 +87534,7 @@
    }
   ],
   "release": "969dd5f2-cac4-4d49-9e62-eed541b643ab",
-  "version": 14
+  "version": 16
  },
  "19882867": {
   "annee_parution": 1991,
@@ -110797,16 +110810,47 @@
   "version": 16
  },
  "20814784": {
-  "annee_parution": null,
+  "annee_parution": 1994,
   "annees_enregistrement": null,
-  "durees": null,
-  "images": [],
-  "maj": "2026-12-05",
-  "methode": "aucune",
+  "durees": [
+   177000,
+   356000,
+   374000,
+   322000,
+   317000,
+   118000,
+   176000,
+   398000,
+   383000,
+   442000,
+   295000,
+   408000,
+   197000,
+   439000,
+   412000,
+   235000,
+   397000,
+   121000,
+   351000,
+   306000,
+   395000,
+   134000
+  ],
+  "images": [
+   {
+    "miniature": "https://coverartarchive.org/release/abbcac79-61e2-4dfc-ab30-5f350c8d392d/46904329633-250.jpg",
+    "original": "https://coverartarchive.org/release/abbcac79-61e2-4dfc-ab30-5f350c8d392d/46904329633.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/abbcac79-61e2-4dfc-ab30-5f350c8d392d/46904329633-1200.jpg"
+   }
+  ],
+  "liens_ecoute": null,
+  "maj": "2026-12-31",
+  "methode": "edition",
   "nb_plages": 22,
   "oeuvres": null,
-  "release": null,
-  "version": 14
+  "release": "abbcac79-61e2-4dfc-ab30-5f350c8d392d",
+  "version": 16
  },
  "2084614": {
   "annee_parution": 1987,
@@ -117456,7 +117500,8 @@
     "url": "https://coverartarchive.org/release/e020288f-9d0a-4e8d-8ca3-bf073f7731cb/41803771437-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": null,
+  "maj": "2026-12-31",
   "methode": "edition",
   "nb_plages": 27,
   "oeuvres": [
@@ -117524,7 +117569,7 @@
    null
   ],
   "release": "e020288f-9d0a-4e8d-8ca3-bf073f7731cb",
-  "version": 14
+  "version": 16
  },
  "22909949": {
   "annee_parution": 2008,
@@ -121816,7 +121861,8 @@
     "url": "https://coverartarchive.org/release/3874e929-cc29-4834-b72f-8c09e983ac1a/15539801233-500.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": null,
+  "maj": "2026-12-31",
   "methode": "edition",
   "nb_plages": 7,
   "oeuvres": [
@@ -121955,7 +122001,7 @@
    }
   ],
   "release": "3874e929-cc29-4834-b72f-8c09e983ac1a",
-  "version": 14
+  "version": 16
  },
  "25280053": {
   "annee_parution": null,
@@ -129073,7 +129119,10 @@
    230000
   ],
   "images": [],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1794243655"
+  },
+  "maj": "2026-12-31",
   "methode": "edition",
   "nb_plages": 12,
   "oeuvres": [
@@ -129179,7 +129228,7 @@
    }
   ],
   "release": "b1bd6514-2e98-47d3-9bb1-3ffaa4f0d77a",
-  "version": 14
+  "version": 16
  },
  "30200936": {
   "annee_parution": null,
@@ -129254,7 +129303,10 @@
     "url": "https://coverartarchive.org/release/68568e48-336e-3914-ac90-ea0ea3b757ec/19688282483-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1452585845"
+  },
+  "maj": "2026-12-31",
   "methode": "edition",
   "nb_plages": 21,
   "oeuvres": [
@@ -129569,7 +129621,7 @@
    }
   ],
   "release": "68568e48-336e-3914-ac90-ea0ea3b757ec",
-  "version": 14
+  "version": 16
  },
  "30321050": {
   "annee_parution": 2023,
@@ -130335,7 +130387,8 @@
     "url": "https://coverartarchive.org/release/68a0be78-7170-4f02-82c5-5602caa669a0/12318035894-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": null,
+  "maj": "2026-12-31",
   "methode": "edition",
   "nb_plages": 10,
   "oeuvres": [
@@ -130538,7 +130591,7 @@
    }
   ],
   "release": "68a0be78-7170-4f02-82c5-5602caa669a0",
-  "version": 14
+  "version": 16
  },
  "3107065": {
   "annee_parution": 2011,
@@ -131224,7 +131277,8 @@
     "url": "https://coverartarchive.org/release/93801349-740f-4ece-8b02-dda85369e5f3/24567643399-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": null,
+  "maj": "2026-12-31",
   "methode": "edition",
   "nb_plages": 6,
   "oeuvres": [
@@ -131321,7 +131375,7 @@
    }
   ],
   "release": "93801349-740f-4ece-8b02-dda85369e5f3",
-  "version": 14
+  "version": 16
  },
  "31263949": {
   "annee_parution": null,
@@ -131899,7 +131953,10 @@
     "url": "https://coverartarchive.org/release/dd824a40-72b4-40ec-a384-16a09473d75a/15387596587-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1452227141"
+  },
+  "maj": "2026-12-31",
   "methode": "edition",
   "nb_plages": 25,
   "oeuvres": [
@@ -132259,7 +132316,7 @@
    }
   ],
   "release": "dd824a40-72b4-40ec-a384-16a09473d75a",
-  "version": 14
+  "version": 16
  },
  "31898653": {
   "annee_parution": 1987,
@@ -141775,7 +141832,10 @@
     "url": "https://coverartarchive.org/release/df27468b-faa2-4cf8-933f-27bc50273ff7/15845296918-500.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/193120349"
+  },
+  "maj": "2026-12-31",
   "methode": "edition",
   "nb_plages": 9,
   "oeuvres": [
@@ -141869,7 +141929,7 @@
    }
   ],
   "release": "df27468b-faa2-4cf8-933f-27bc50273ff7",
-  "version": 14
+  "version": 16
  },
  "35981860": {
   "annee_parution": 1995,
@@ -142965,7 +143025,10 @@
    220906
   ],
   "images": [],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1452553528"
+  },
+  "maj": "2026-12-31",
   "methode": "code_barre",
   "nb_plages": 8,
   "oeuvres": [
@@ -143036,7 +143099,7 @@
     "roles": {
      "Maria João Pires": "piano"
     },
-    "titre": "Fantasia for Piano in D minor, K. 397/385g"
+    "titre": "Fantasia in D minor, K. 397/385g"
    },
    {
     "artistes": [
@@ -143085,7 +143148,7 @@
    }
   ],
   "release": "3def760a-88b3-4e24-a5e3-cc77c26f5410",
-  "version": 14
+  "version": 16
  },
  "37566582": {
   "annee_parution": 2009,
@@ -145439,24 +145502,27 @@
    1987
   ],
   "durees": [
-   331493,
+   332266,
    534493,
-   242440,
+   248573,
    446600,
    499133,
    262933,
-   103866,
+   111266,
    912293
   ],
   "images": [
    {
-    "miniature": "https://coverartarchive.org/release/58c5d63f-3097-47e0-9676-1071a4f586c8/32966830890-250.jpg",
-    "original": "https://coverartarchive.org/release/58c5d63f-3097-47e0-9676-1071a4f586c8/32966830890.jpg",
+    "miniature": "https://coverartarchive.org/release/95c17836-7a17-3535-af4b-20a5dda44681/30523042920-250.jpg",
+    "original": "https://coverartarchive.org/release/95c17836-7a17-3535-af4b-20a5dda44681/30523042920.jpg",
     "type": "musicbrainz",
-    "url": "https://coverartarchive.org/release/58c5d63f-3097-47e0-9676-1071a4f586c8/32966830890-1200.jpg"
+    "url": "https://coverartarchive.org/release/95c17836-7a17-3535-af4b-20a5dda44681/30523042920-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1452578860"
+  },
+  "maj": "2026-12-31",
   "methode": "code_barre",
   "nb_plages": 8,
   "oeuvres": [
@@ -145590,8 +145656,8 @@
     "titre": "Totentanz, S. 126/2"
    }
   ],
-  "release": "58c5d63f-3097-47e0-9676-1071a4f586c8",
-  "version": 14
+  "release": "95c17836-7a17-3535-af4b-20a5dda44681",
+  "version": 16
  },
  "39013667": {
   "annee_parution": 2006,
@@ -165503,6 +165569,303 @@
   "release": "05ffffa2-66d5-32a5-994b-9922b620c46d",
   "version": 16
  },
+ "4457897": {
+  "annee_parution": 2006,
+  "annees_enregistrement": [
+   2006,
+   2006
+  ],
+  "durees": [
+   733000,
+   1127000,
+   196000,
+   191000,
+   77000,
+   236000,
+   106000,
+   38000,
+   23000,
+   72000,
+   249000,
+   190000,
+   88000,
+   42000,
+   210000,
+   264000
+  ],
+  "images": [
+   {
+    "miniature": "https://coverartarchive.org/release/2c3414d7-5533-471c-87ce-b7f7a64a0d67/3782150634-250.jpg",
+    "original": "https://coverartarchive.org/release/2c3414d7-5533-471c-87ce-b7f7a64a0d67/3782150634.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/2c3414d7-5533-471c-87ce-b7f7a64a0d67/3782150634-1200.jpg"
+   },
+   {
+    "miniature": "https://coverartarchive.org/release/2c3414d7-5533-471c-87ce-b7f7a64a0d67/41368354010-250.jpg",
+    "original": "https://coverartarchive.org/release/2c3414d7-5533-471c-87ce-b7f7a64a0d67/41368354010.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/2c3414d7-5533-471c-87ce-b7f7a64a0d67/41368354010-1200.jpg"
+   }
+  ],
+  "liens_ecoute": null,
+  "maj": "2026-12-31",
+  "methode": "edition",
+  "nb_plages": 25,
+  "oeuvres": [
+   {
+    "artistes": [
+     "Los Angeles Philharmonic",
+     "Esa‐Pekka Salonen"
+    ],
+    "compositeur": "Модест Петрович Мусоргский",
+    "id": "4cf054c4-bc24-312b-81de-9636f2f0b356",
+    "parente": null,
+    "roles": {
+     "Esa‐Pekka Salonen": "conductor"
+    },
+    "titre": "St. John’s Night on the Bare Mountain"
+   },
+   {
+    "artistes": [
+     "Los Angeles Philharmonic",
+     "Esa‐Pekka Salonen"
+    ],
+    "compositeur": "Bartók Béla",
+    "id": "618b8203-7c95-49bc-afbf-5b2a03682508",
+    "parente": null,
+    "roles": {
+     "Esa‐Pekka Salonen": "conductor"
+    },
+    "titre": "The Miraculous Mandarin Suite, op. 19"
+   },
+   {
+    "artistes": [
+     "Los Angeles Philharmonic",
+     "Esa‐Pekka Salonen"
+    ],
+    "compositeur": "Игорь Фёдорович Стравинский",
+    "id": "40fd0ab1-ccc7-347a-91ff-6b5d9fa40cd4",
+    "parente": {
+     "id": "56d71673-5103-46b1-8c0f-d81d19eaced8",
+     "titre": "Le Sacre du printemps: I. L’Adoration de la terre"
+    },
+    "roles": {
+     "Esa‐Pekka Salonen": "conductor"
+    },
+    "titre": "Le Sacre du printemps: I. L’Adoration de la terre: I. Introduction"
+   },
+   {
+    "artistes": [
+     "Los Angeles Philharmonic",
+     "Esa‐Pekka Salonen"
+    ],
+    "compositeur": "Игорь Фёдорович Стравинский",
+    "id": "29e4d499-4ec2-3879-9839-b57fd977298d",
+    "parente": {
+     "id": "56d71673-5103-46b1-8c0f-d81d19eaced8",
+     "titre": "Le Sacre du printemps: I. L’Adoration de la terre"
+    },
+    "roles": {
+     "Esa‐Pekka Salonen": "conductor"
+    },
+    "titre": "Le Sacre du printemps: I. L’Adoration de la terre: II. Les Augures printaniers – Danses des adolescentes"
+   },
+   {
+    "artistes": [
+     "Los Angeles Philharmonic",
+     "Esa‐Pekka Salonen"
+    ],
+    "compositeur": "Игорь Фёдорович Стравинский",
+    "id": "1ff0d8a2-5a40-3f09-87f8-66331f1b044b",
+    "parente": {
+     "id": "56d71673-5103-46b1-8c0f-d81d19eaced8",
+     "titre": "Le Sacre du printemps: I. L’Adoration de la terre"
+    },
+    "roles": {
+     "Esa‐Pekka Salonen": "conductor"
+    },
+    "titre": "Le Sacre du printemps: I. L’Adoration de la terre: III. Jeu du rapt"
+   },
+   {
+    "artistes": [
+     "Los Angeles Philharmonic",
+     "Esa‐Pekka Salonen"
+    ],
+    "compositeur": "Игорь Фёдорович Стравинский",
+    "id": "4090b576-d60f-3e9b-a587-dd79648e0ec7",
+    "parente": {
+     "id": "56d71673-5103-46b1-8c0f-d81d19eaced8",
+     "titre": "Le Sacre du printemps: I. L’Adoration de la terre"
+    },
+    "roles": {
+     "Esa‐Pekka Salonen": "conductor"
+    },
+    "titre": "Le Sacre du printemps: I. L’Adoration de la terre: IV. Rondes printanières"
+   },
+   {
+    "artistes": [
+     "Los Angeles Philharmonic",
+     "Esa‐Pekka Salonen"
+    ],
+    "compositeur": "Игорь Фёдорович Стравинский",
+    "id": "a37aedd7-08df-35c6-9a97-29cb61192d45",
+    "parente": {
+     "id": "56d71673-5103-46b1-8c0f-d81d19eaced8",
+     "titre": "Le Sacre du printemps: I. L’Adoration de la terre"
+    },
+    "roles": {
+     "Esa‐Pekka Salonen": "conductor"
+    },
+    "titre": "Le Sacre du printemps: I. L’Adoration de la terre: V. Jeux des cités rivales"
+   },
+   {
+    "artistes": [
+     "Los Angeles Philharmonic",
+     "Esa‐Pekka Salonen"
+    ],
+    "compositeur": "Игорь Фёдорович Стравинский",
+    "id": "c8700d76-b8b8-37eb-80f2-e3e9ee24dc30",
+    "parente": {
+     "id": "56d71673-5103-46b1-8c0f-d81d19eaced8",
+     "titre": "Le Sacre du printemps: I. L’Adoration de la terre"
+    },
+    "roles": {
+     "Esa‐Pekka Salonen": "conductor"
+    },
+    "titre": "Le Sacre du printemps: I. L’Adoration de la terre: VI. Cortège du Sage"
+   },
+   {
+    "artistes": [
+     "Los Angeles Philharmonic",
+     "Esa‐Pekka Salonen"
+    ],
+    "compositeur": "Игорь Фёдорович Стравинский",
+    "id": "87aea44d-eb59-3656-ad88-9e060d28dab9",
+    "parente": {
+     "id": "56d71673-5103-46b1-8c0f-d81d19eaced8",
+     "titre": "Le Sacre du printemps: I. L’Adoration de la terre"
+    },
+    "roles": {
+     "Esa‐Pekka Salonen": "conductor"
+    },
+    "titre": "Le Sacre du printemps: I. L’Adoration de la terre: VII. Le Sage"
+   },
+   {
+    "artistes": [
+     "Los Angeles Philharmonic",
+     "Esa‐Pekka Salonen"
+    ],
+    "compositeur": "Игорь Фёдорович Стравинский",
+    "id": "48e140f4-d75f-3990-8c5b-f9c07ad11670",
+    "parente": {
+     "id": "56d71673-5103-46b1-8c0f-d81d19eaced8",
+     "titre": "Le Sacre du printemps: I. L’Adoration de la terre"
+    },
+    "roles": {
+     "Esa‐Pekka Salonen": "conductor"
+    },
+    "titre": "Le Sacre du printemps: I. L’Adoration de la terre: VIII. Danse de la terre"
+   },
+   {
+    "artistes": [
+     "Los Angeles Philharmonic",
+     "Esa‐Pekka Salonen"
+    ],
+    "compositeur": "Игорь Фёдорович Стравинский",
+    "id": "4608f8ba-7df2-3f36-b0d6-5999fefb7aca",
+    "parente": {
+     "id": "6cfef07d-7152-4c86-8db7-614f73767549",
+     "titre": "Le Sacre du printemps: II. Le Sacrifice"
+    },
+    "roles": {
+     "Esa‐Pekka Salonen": "conductor"
+    },
+    "titre": "Le Sacre du printemps: II. Le Sacrifice: I. Introduction"
+   },
+   {
+    "artistes": [
+     "Los Angeles Philharmonic",
+     "Esa‐Pekka Salonen"
+    ],
+    "compositeur": "Игорь Фёдорович Стравинский",
+    "id": "dc312a3c-c83f-348e-95b1-7617fcc62541",
+    "parente": {
+     "id": "6cfef07d-7152-4c86-8db7-614f73767549",
+     "titre": "Le Sacre du printemps: II. Le Sacrifice"
+    },
+    "roles": {
+     "Esa‐Pekka Salonen": "conductor"
+    },
+    "titre": "Le Sacre du printemps: II. Le Sacrifice: II. Cercles mystérieux des adolescentes"
+   },
+   {
+    "artistes": [
+     "Los Angeles Philharmonic",
+     "Esa‐Pekka Salonen"
+    ],
+    "compositeur": "Игорь Фёдорович Стравинский",
+    "id": "eedc0a88-6b55-3ed2-aacf-f93f7cb26272",
+    "parente": {
+     "id": "6cfef07d-7152-4c86-8db7-614f73767549",
+     "titre": "Le Sacre du printemps: II. Le Sacrifice"
+    },
+    "roles": {
+     "Esa‐Pekka Salonen": "conductor"
+    },
+    "titre": "Le Sacre du printemps: II. Le Sacrifice: III. Glorification de l’élue"
+   },
+   {
+    "artistes": [
+     "Los Angeles Philharmonic",
+     "Esa‐Pekka Salonen"
+    ],
+    "compositeur": "Игорь Фёдорович Стравинский",
+    "id": "e6e27966-53bf-39c1-b1a2-ddde5ac1e4aa",
+    "parente": {
+     "id": "6cfef07d-7152-4c86-8db7-614f73767549",
+     "titre": "Le Sacre du printemps: II. Le Sacrifice"
+    },
+    "roles": {
+     "Esa‐Pekka Salonen": "conductor"
+    },
+    "titre": "Le Sacre du printemps: II. Le Sacrifice: IV. Evocation des ancêtres"
+   },
+   {
+    "artistes": [
+     "Los Angeles Philharmonic",
+     "Esa‐Pekka Salonen"
+    ],
+    "compositeur": "Игорь Фёдорович Стравинский",
+    "id": "a2d06e4c-9988-3aca-a244-23bafb74a99c",
+    "parente": {
+     "id": "6cfef07d-7152-4c86-8db7-614f73767549",
+     "titre": "Le Sacre du printemps: II. Le Sacrifice"
+    },
+    "roles": {
+     "Esa‐Pekka Salonen": "conductor"
+    },
+    "titre": "Le Sacre du printemps: II. Le Sacrifice: V. Action rituelle des ancêtres"
+   },
+   {
+    "artistes": [
+     "Los Angeles Philharmonic",
+     "Esa‐Pekka Salonen"
+    ],
+    "compositeur": "Игорь Фёдорович Стравинский",
+    "id": "75ab293f-86d2-324e-85ed-afbc873b74b3",
+    "parente": {
+     "id": "6cfef07d-7152-4c86-8db7-614f73767549",
+     "titre": "Le Sacre du printemps: II. Le Sacrifice"
+    },
+    "roles": {
+     "Esa‐Pekka Salonen": "conductor"
+    },
+    "titre": "Le Sacre du printemps: II. Le Sacrifice: VI. Danse sacrale (L’Élue)"
+   }
+  ],
+  "release": "2c3414d7-5533-471c-87ce-b7f7a64a0d67",
+  "version": 16
+ },
  "4503392": {
   "annee_parution": 1997,
   "annees_enregistrement": [
@@ -171175,7 +171538,10 @@
     "url": "https://coverartarchive.org/release/c6cce39f-791e-3c65-914b-0fb09ca0e38e/42123580196-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/180134529"
+  },
+  "maj": "2026-12-31",
   "methode": "code_barre",
   "nb_plages": 12,
   "oeuvres": [
@@ -171350,7 +171716,7 @@
    }
   ],
   "release": "c6cce39f-791e-3c65-914b-0fb09ca0e38e",
-  "version": 14
+  "version": 16
  },
  "493104": {
   "annee_parution": null,
@@ -173245,7 +173611,8 @@
     "url": "https://coverartarchive.org/release/f344ad5c-8bd5-4ec3-bb6a-8853d8d5f61e/40916078378-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": null,
+  "maj": "2026-12-31",
   "methode": "edition",
   "nb_plages": 12,
   "oeuvres": [
@@ -173443,7 +173810,7 @@
    }
   ],
   "release": "f344ad5c-8bd5-4ec3-bb6a-8853d8d5f61e",
-  "version": 14
+  "version": 16
  },
  "504509": {
   "annee_parution": 1992,
@@ -181862,7 +182229,8 @@
     "url": "https://coverartarchive.org/release/9364001f-b583-4944-9857-854b61b13fc9/28484470778-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": null,
+  "maj": "2026-12-31",
   "methode": "code_barre",
   "nb_plages": 13,
   "oeuvres": [
@@ -181889,7 +182257,7 @@
    null
   ],
   "release": "9364001f-b583-4944-9857-854b61b13fc9",
-  "version": 14
+  "version": 16
  },
  "5895041": {
   "annee_parution": 2006,
@@ -183156,7 +183524,10 @@
     "url": "https://coverartarchive.org/release/7165388f-c955-4eb6-8831-2aac698f1c93/20848001009-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1452133736"
+  },
+  "maj": "2026-12-31",
   "methode": "edition",
   "nb_plages": 6,
   "oeuvres": [
@@ -183308,7 +183679,7 @@
    }
   ],
   "release": "7165388f-c955-4eb6-8831-2aac698f1c93",
-  "version": 14
+  "version": 16
  },
  "6293750": {
   "annee_parution": 2001,
@@ -198603,12 +198974,13 @@
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-12-05",
+  "liens_ecoute": null,
+  "maj": "2026-12-31",
   "methode": "aucune",
   "nb_plages": 14,
   "oeuvres": null,
   "release": null,
-  "version": 14
+  "version": 16
  },
  "7095518": {
   "annee_parution": 1998,
@@ -200505,7 +200877,10 @@
     "url": "https://coverartarchive.org/release/fbc3d024-2ce4-4f28-b8c9-2d4febba165b/19740466574-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1509850864"
+  },
+  "maj": "2026-12-31",
   "methode": "edition",
   "nb_plages": 6,
   "oeuvres": [
@@ -200619,7 +200994,7 @@
    }
   ],
   "release": "fbc3d024-2ce4-4f28-b8c9-2d4febba165b",
-  "version": 14
+  "version": 16
  },
  "7382636": {
   "annee_parution": 2004,
@@ -201349,7 +201724,10 @@
     "url": "https://coverartarchive.org/release/be078f4d-ac9f-4feb-ba4e-b5a5fafe669b/4933424837-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1761631265"
+  },
+  "maj": "2026-12-31",
   "methode": "code_barre",
   "nb_plages": 13,
   "oeuvres": [
@@ -201586,7 +201964,7 @@
    }
   ],
   "release": "be078f4d-ac9f-4feb-ba4e-b5a5fafe669b",
-  "version": 14
+  "version": 16
  },
  "7557380": {
   "annee_parution": 2000,
@@ -209684,7 +210062,11 @@
     "url": "https://coverartarchive.org/release/509e175c-d1f0-3659-b11c-775929f8ff0b/42736763628-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1452351488",
+   "qobuz": "https://open.qobuz.com/album/0002894102602"
+  },
+  "maj": "2026-12-31",
   "methode": "edition",
   "nb_plages": 9,
   "oeuvres": [
@@ -209825,7 +210207,7 @@
    }
   ],
   "release": "509e175c-d1f0-3659-b11c-775929f8ff0b",
-  "version": 14
+  "version": 16
  },
  "8429177": {
   "annee_parution": 2002,
@@ -210480,12 +210862,13 @@
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-12-05",
+  "liens_ecoute": null,
+  "maj": "2026-12-31",
   "methode": "aucune",
   "nb_plages": 15,
   "oeuvres": null,
   "release": null,
-  "version": 14
+  "version": 16
  },
  "8534769": {
   "annee_parution": 1989,
@@ -210529,7 +210912,8 @@
     "url": "https://coverartarchive.org/release/60afc612-bd46-44fd-abb7-0463d103824b/10827181622-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": null,
+  "maj": "2026-12-31",
   "methode": "code_barre",
   "nb_plages": 14,
   "oeuvres": [
@@ -210745,7 +211129,7 @@
    }
   ],
   "release": "60afc612-bd46-44fd-abb7-0463d103824b",
-  "version": 14
+  "version": 16
  },
  "8547592": {
   "annee_parution": 2008,
@@ -212118,7 +212502,10 @@
     "url": "https://coverartarchive.org/release/ad353304-c81c-4e7e-bc73-117d82c23f2b/34997606620-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1452169392"
+  },
+  "maj": "2026-12-31",
   "methode": "code_barre",
   "nb_plages": 29,
   "oeuvres": [
@@ -212544,7 +212931,7 @@
    }
   ],
   "release": "ad353304-c81c-4e7e-bc73-117d82c23f2b",
-  "version": 14
+  "version": 16
  },
  "8767620": {
   "annee_parution": 1994,
@@ -212569,7 +212956,11 @@
     "url": "https://coverartarchive.org/release/523cf6a3-b871-4ecb-8147-131efbd6b444/18983867862-500.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1046187510",
+   "qobuz": "https://open.qobuz.com/album/0886445517880"
+  },
+  "maj": "2026-12-31",
   "methode": "code_barre",
   "nb_plages": 10,
   "oeuvres": [
@@ -212740,7 +213131,7 @@
    }
   ],
   "release": "523cf6a3-b871-4ecb-8147-131efbd6b444",
-  "version": 14
+  "version": 16
  },
  "8935729": {
   "annee_parution": 2018,
@@ -212771,7 +213162,10 @@
     "url": "https://coverartarchive.org/release/12cabc26-cb13-4b80-9f07-5d8820e8f348/35214713068-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1452568228"
+  },
+  "maj": "2026-12-31",
   "methode": "code_barre",
   "nb_plages": 13,
   "oeuvres": [
@@ -212966,7 +213360,7 @@
    }
   ],
   "release": "12cabc26-cb13-4b80-9f07-5d8820e8f348",
-  "version": 14
+  "version": 16
  },
  "8938457": {
   "annee_parution": 1999,
@@ -214544,7 +214938,8 @@
     "url": "https://coverartarchive.org/release/a0bb2d20-1b46-490f-8a17-d823603fa36a/36882251595-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": null,
+  "maj": "2026-12-31",
   "methode": "code_barre",
   "nb_plages": 10,
   "oeuvres": [
@@ -214676,7 +215071,7 @@
    }
   ],
   "release": "a0bb2d20-1b46-490f-8a17-d823603fa36a",
-  "version": 14
+  "version": 16
  },
  "9068950": {
   "annee_parution": 2000,
@@ -222178,7 +222573,8 @@
     "url": "https://coverartarchive.org/release/0947fb51-95d4-47ac-9bc3-64c117d5a331/40714710309-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": null,
+  "maj": "2026-12-31",
   "methode": "edition",
   "nb_plages": 8,
   "oeuvres": [
@@ -222304,7 +222700,7 @@
    }
   ],
   "release": "0947fb51-95d4-47ac-9bc3-64c117d5a331",
-  "version": 14
+  "version": 16
  },
  "9542096": {
   "annee_parution": 1992,
@@ -222352,7 +222748,11 @@
     "url": "https://coverartarchive.org/release/fd11570a-fdf5-3186-8700-6126c6098e3d/23117322658-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/168376392",
+   "qobuz": "https://open.qobuz.com/album/0886443874428"
+  },
+  "maj": "2026-12-31",
   "methode": "code_barre",
   "nb_plages": 6,
   "oeuvres": [
@@ -222556,7 +222956,7 @@
    }
   ],
   "release": "fd11570a-fdf5-3186-8700-6126c6098e3d",
-  "version": 14
+  "version": 16
  },
  "9575602": {
   "annee_parution": 2008,
