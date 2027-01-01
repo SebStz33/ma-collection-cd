@@ -78588,12 +78588,15 @@
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/565953262"
+  },
+  "maj": "2027-01-01",
   "methode": "aucune",
   "nb_plages": 48,
   "oeuvres": null,
   "release": null,
-  "version": 14
+  "version": 16
  },
  "16234070": {
   "annee_parution": 1997,
@@ -83471,12 +83474,13 @@
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-12-05",
+  "liens_ecoute": null,
+  "maj": "2027-01-01",
   "methode": "aucune",
   "nb_plages": 10,
   "oeuvres": null,
   "release": null,
-  "version": 14
+  "version": 16
  },
  "1829371": {
   "annee_parution": 1982,
@@ -113451,7 +113455,10 @@
     "url": "https://coverartarchive.org/release/a0bda6a2-8b2f-45d5-ab4e-3355deeb4c4a/19255421604-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1442465061"
+  },
+  "maj": "2027-01-01",
   "methode": "edition",
   "nb_plages": 18,
   "oeuvres": [
@@ -113621,7 +113628,7 @@
    }
   ],
   "release": "a0bda6a2-8b2f-45d5-ab4e-3355deeb4c4a",
-  "version": 14
+  "version": 16
  },
  "21724831": {
   "annee_parution": 1997,
@@ -114280,7 +114287,8 @@
    308000
   ],
   "images": [],
-  "maj": "2026-12-05",
+  "liens_ecoute": null,
+  "maj": "2027-01-01",
   "methode": "edition",
   "nb_plages": 11,
   "oeuvres": [
@@ -114389,7 +114397,7 @@
    }
   ],
   "release": "d3848245-fc23-4f8e-ba63-fb8189bd00a2",
-  "version": 14
+  "version": 16
  },
  "2231391": {
   "annee_parution": 1995,
@@ -114865,7 +114873,10 @@
     "url": "https://coverartarchive.org/release/63cad342-5e18-45f4-a8f4-fba489283e27/43577969773-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1444171168"
+  },
+  "maj": "2027-01-01",
   "methode": "edition",
   "nb_plages": 7,
   "oeuvres": [
@@ -114935,7 +114946,7 @@
    }
   ],
   "release": "63cad342-5e18-45f4-a8f4-fba489283e27",
-  "version": 14
+  "version": 16
  },
  "22442587": {
   "annee_parution": 1997,
@@ -129235,12 +129246,13 @@
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-12-05",
+  "liens_ecoute": null,
+  "maj": "2027-01-01",
   "methode": "aucune",
   "nb_plages": 11,
   "oeuvres": null,
   "release": null,
-  "version": 14
+  "version": 16
  },
  "3031014": {
   "annee_parution": 1988,
@@ -149484,7 +149496,8 @@
     "url": "https://coverartarchive.org/release/d070b2a6-653f-4367-943c-6c62dfc3abd4/44671593878-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": null,
+  "maj": "2027-01-01",
   "methode": "edition",
   "nb_plages": 11,
   "oeuvres": [
@@ -149708,7 +149721,7 @@
    }
   ],
   "release": "d070b2a6-653f-4367-943c-6c62dfc3abd4",
-  "version": 14
+  "version": 16
  },
  "4432254": {
   "annee_parution": 2007,
@@ -178157,7 +178170,8 @@
     "url": "https://coverartarchive.org/release/6d5eb70d-4dae-4df4-a526-ceb19a94c2f5/31562174557-1200.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": null,
+  "maj": "2027-01-01",
   "methode": "edition",
   "nb_plages": 9,
   "oeuvres": [
@@ -178295,7 +178309,7 @@
    null
   ],
   "release": "6d5eb70d-4dae-4df4-a526-ceb19a94c2f5",
-  "version": 14
+  "version": 16
  },
  "5478181": {
   "annee_parution": 1995,
@@ -205419,7 +205433,8 @@
     "url": "https://coverartarchive.org/release/b107e97b-35c3-453a-8e30-72fecd1147e8/15940576906-500.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": null,
+  "maj": "2027-01-01",
   "methode": "edition",
   "nb_plages": 16,
   "oeuvres": [
@@ -205585,7 +205600,7 @@
    }
   ],
   "release": "b107e97b-35c3-453a-8e30-72fecd1147e8",
-  "version": 14
+  "version": 16
  },
  "8001642": {
   "annee_parution": 1994,
@@ -206044,16 +206059,42 @@
   "version": 14
  },
  "8004395": {
-  "annee_parution": null,
+  "annee_parution": 2012,
   "annees_enregistrement": null,
-  "durees": null,
-  "images": [],
-  "maj": "2026-12-05",
-  "methode": "aucune",
+  "durees": [
+   333093,
+   275546,
+   287373,
+   178173,
+   505866,
+   162653,
+   79080,
+   152906,
+   125146,
+   247293,
+   188440,
+   388960,
+   342946,
+   322213,
+   279480
+  ],
+  "images": [
+   {
+    "miniature": "https://coverartarchive.org/release/201d63be-6db3-4ca5-9410-c4a57c4b0fef/34131678870-250.jpg",
+    "original": "https://coverartarchive.org/release/201d63be-6db3-4ca5-9410-c4a57c4b0fef/34131678870.jpg",
+    "type": "musicbrainz",
+    "url": "https://coverartarchive.org/release/201d63be-6db3-4ca5-9410-c4a57c4b0fef/34131678870-1200.jpg"
+   }
+  ],
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/494857280"
+  },
+  "maj": "2027-01-01",
+  "methode": "edition",
   "nb_plages": 15,
   "oeuvres": null,
-  "release": null,
-  "version": 14
+  "release": "201d63be-6db3-4ca5-9410-c4a57c4b0fef",
+  "version": 16
  },
  "8049334": {
   "annee_parution": 2012,
@@ -209527,12 +209568,13 @@
   "annees_enregistrement": null,
   "durees": null,
   "images": [],
-  "maj": "2026-12-05",
+  "liens_ecoute": null,
+  "maj": "2027-01-01",
   "methode": "aucune",
   "nb_plages": 10,
   "oeuvres": null,
   "release": null,
-  "version": 14
+  "version": 16
  },
  "8337754": {
   "annee_parution": 1988,
@@ -226118,7 +226160,10 @@
     "url": "https://coverartarchive.org/release/596917e3-3698-4999-957e-b7398f1b65f2/11782362829-500.jpg"
    }
   ],
-  "maj": "2026-12-05",
+  "liens_ecoute": {
+   "apple": "https://music.apple.com/fr/album/1590251008"
+  },
+  "maj": "2027-01-01",
   "methode": "edition",
   "nb_plages": 11,
   "oeuvres": [
@@ -226322,7 +226367,7 @@
    }
   ],
   "release": "596917e3-3698-4999-957e-b7398f1b65f2",
-  "version": 14
+  "version": 16
  },
  "9753841": {
   "annee_parution": null,
